@@ -9,13 +9,13 @@
 
 .gm-hero.pd-hero {
   overflow: visible;
-  /* Match Figma atmosphere: deep navy + soft indigo blooms (not flat black) */
+  /* Match Figma atmosphere: deeper navy + sharper indigo blooms */
   background:
-    radial-gradient(ellipse 48% 52% at 26% 40%, rgba(92, 82, 232, 0.38), transparent 64%),
-    radial-gradient(ellipse 42% 48% at 78% 32%, rgba(92, 82, 232, 0.26), transparent 62%),
-    radial-gradient(ellipse 70% 55% at 55% -5%, rgba(55, 48, 120, 0.55), transparent 58%),
-    radial-gradient(ellipse 90% 80% at 50% 100%, rgba(8, 8, 14, 0.9), transparent 55%),
-    #12111a;
+    radial-gradient(ellipse 46% 50% at 24% 38%, rgba(110, 98, 245, 0.48), transparent 62%),
+    radial-gradient(ellipse 40% 46% at 80% 30%, rgba(92, 82, 232, 0.34), transparent 60%),
+    radial-gradient(ellipse 65% 50% at 52% -8%, rgba(70, 60, 150, 0.62), transparent 56%),
+    radial-gradient(ellipse 90% 80% at 50% 110%, rgba(6, 6, 12, 0.95), transparent 52%),
+    #0e0d16;
 }
 
 .gm-hero.pd-hero::before {
@@ -25,12 +25,12 @@
   z-index: 0;
   pointer-events: none;
   background-image:
-    linear-gradient(rgba(150, 175, 255, 0.085) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(150, 175, 255, 0.085) 1px, transparent 1px);
-  background-size: 48px 48px;
-  -webkit-mask-image: radial-gradient(ellipse 88% 78% at 48% 42%, #000 18%, transparent 76%);
-  mask-image: radial-gradient(ellipse 88% 78% at 48% 42%, #000 18%, transparent 76%);
-  opacity: 0.95;
+    linear-gradient(rgba(165, 185, 255, 0.14) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(165, 185, 255, 0.14) 1px, transparent 1px);
+  background-size: 44px 44px;
+  -webkit-mask-image: radial-gradient(ellipse 92% 82% at 46% 40%, #000 22%, transparent 78%);
+  mask-image: radial-gradient(ellipse 92% 82% at 46% 40%, #000 22%, transparent 78%);
+  opacity: 1;
 }
 
 .gm-hero__bg {
