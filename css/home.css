@@ -94,190 +94,55 @@
   padding-bottom: 36px;
 }
 
+/*
+ * Hero phones — cat front; slots/tiger smaller + lower (per user ref).
+ * Box origin (813,348) size 497×484
+ */
 .hero__phones {
+  --hp-w: 497;
+  --hp-h: 484;
   position: relative;
   z-index: 2;
-  width: 100%;
-  max-width: 510px;
-  aspect-ratio: 510 / 440;
-  height: auto;
+  width: min(100%, 497px);
+  aspect-ratio: 497 / 484;
   margin-inline: auto;
+  pointer-events: none;
+  isolation: isolate;
 }
 
-.hero__phones-cluster {
+.hero-phone {
+  position: absolute;
   display: block;
-  width: 100%;
-  height: auto;
+  margin: 0;
+  padding: 0;
+  border: 0;
   max-width: none;
+  height: auto;
+  object-fit: fill;
   pointer-events: none;
+  user-select: none;
+  filter: drop-shadow(0 24px 44px rgba(0, 0, 0, 0.5));
 }
 
-.phone {
-  position: absolute;
-  width: 168px;
-  height: 300px;
-  border-radius: 16px;
-  overflow: hidden;
-  background: #101018;
-}
-
-.phone img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center top;
-}
-
-.phone--asset {
-  background: transparent;
-  box-shadow: 0 22px 50px rgba(0, 0, 0, 0.5);
-}
-
-.phone--asset img {
-  object-fit: contain;
-}
-
-/* Figma stack: cat front-left, slots mid-right, tiger far-right */
-.phone--left {
-  /* slots — middle layer */
-  left: 50%;
-  top: 50%;
-  transform: translate(-18%, -52%) rotate(4deg);
-  z-index: 2;
-  box-shadow: 0 22px 50px rgba(0, 0, 0, 0.5);
-}
-
-.phone--right {
-  /* tiger — back right */
-  left: 50%;
-  top: 50%;
-  transform: translate(28%, -46%) rotate(11deg);
-  z-index: 1;
-  box-shadow: 0 22px 50px rgba(0, 0, 0, 0.48);
-}
-
-.phone--front {
-  /* cat — primary front-left with lavender border */
-  position: absolute;
-  left: 50%;
-  top: 50%;
+.hero-phone--cat {
+  left: 0;
+  top: calc(94 / var(--hp-h) * 100%);
+  width: calc(228 / var(--hp-w) * 100%);
   z-index: 3;
-  width: 210px;
-  height: 372px;
-  border-radius: 18px;
-  transform: translate(-78%, -56%) rotate(-2deg);
-  box-shadow:
-    0 0 0 2.5px rgba(139, 131, 246, 0.9),
-    0 28px 64px rgba(0, 0, 0, 0.62);
 }
 
-.phone__ui {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  padding: 12px 12px 14px;
-  background: linear-gradient(180deg, transparent 42%, rgba(0, 0, 0, 0.78) 78%);
-  pointer-events: none;
+.hero-phone--slots {
+  left: calc(198 / var(--hp-w) * 100%);
+  top: calc(122 / var(--hp-h) * 100%);
+  width: calc(172 / var(--hp-w) * 100%);
+  z-index: 2;
 }
 
-.phone__user {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  margin-bottom: 8px;
-}
-
-.phone__avatar {
-  width: 28px;
-  height: 28px;
-  border-radius: 50%;
-  background: linear-gradient(135deg, #8b83f6, #b9f94a);
-  flex-shrink: 0;
-}
-
-.phone__user-meta {
-  display: flex;
-  flex-direction: column;
-  gap: 1px;
-  min-width: 0;
-  flex: 1;
-}
-
-.phone__user-name {
-  display: flex;
-  align-items: center;
-  gap: 4px;
-  color: #fff;
-  font-size: 0.7rem;
-  font-weight: 700;
-  line-height: 1.1;
-}
-
-.phone__badge {
-  display: inline-grid;
-  place-items: center;
-  width: 12px;
-  height: 12px;
-  border-radius: 50%;
-  background: #3b82f6;
-  color: #fff;
-  font-size: 0.5rem;
-  line-height: 1;
-}
-
-.phone__follow {
-  margin-left: auto;
-  padding: 4px 10px;
-  border-radius: 6px;
-  background: rgba(255, 255, 255, 0.95);
-  color: #111;
-  font-size: 0.65rem;
-  font-weight: 700;
-}
-
-.phone__line {
-  color: rgba(255, 255, 255, 0.92);
-  font-size: 0.72rem;
-  font-weight: 700;
-  line-height: 1.2;
-}
-
-.phone__line--muted {
-  margin-top: 2px;
-  color: rgba(255, 255, 255, 0.7);
-  font-size: 0.62rem;
-  font-weight: 500;
-}
-
-.phone__progress {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  margin-top: 10px;
-}
-
-.phone__bar {
-  flex: 1;
-  height: 3px;
-  border-radius: 99px;
-  background: rgba(255, 255, 255, 0.25);
-  overflow: hidden;
-}
-
-.phone__bar > span {
-  display: block;
-  width: 42%;
-  height: 100%;
-  background: #fff;
-}
-
-.phone__time {
-  color: rgba(255, 255, 255, 0.75);
-  font-size: 0.58rem;
-  font-family: var(--gs-font-mono);
-  white-space: nowrap;
+.hero-phone--tiger {
+  left: calc(335 / var(--hp-w) * 100%);
+  top: calc(145 / var(--hp-h) * 100%);
+  width: calc(148 / var(--hp-w) * 100%);
+  z-index: 1;
 }
 
 .hero__caption {
@@ -365,28 +230,43 @@
     padding: 0;
   }
 
-  /* Figma phone cluster: origin (805,400), size 510×440 */
+  /* Lock phones to Figma 1440 artboard */
   .hero__phones {
     position: absolute;
-    left: calc(50% - 720px + 805px);
-    top: 400px;
-    width: 510px;
-    height: 440px;
+    left: calc(50% - 720px + 813px);
+    top: 348px;
+    width: 497px;
+    height: 484px;
     max-width: none;
     aspect-ratio: auto;
     margin: 0;
-    pointer-events: none;
     z-index: 2;
   }
 
-  .hero__phones-cluster {
-    width: 510px;
-    height: 440px;
+  .hero-phone--cat {
+    left: 0;
+    top: 94px;
+    width: 228px;
+    height: 390px;
+  }
+
+  .hero-phone--slots {
+    left: 198px;
+    top: 122px;
+    width: 172px;
+    height: 310px;
+  }
+
+  .hero-phone--tiger {
+    left: 335px;
+    top: 145px;
+    width: 148px;
+    height: 266px;
   }
 
   .hero__caption {
-    left: calc(50% - 720px + 140px);
-    top: 850px;
+    left: calc(50% - 720px + 141px);
+    top: 819px;
     bottom: auto;
     font-size: 0.78rem;
     font-weight: 600;
@@ -394,22 +274,19 @@
   }
 }
 
-/* 1200–1439: scale the same Figma stage down */
+/* 1200–1439: same Figma phone stack & caption, scaled by viewport/1440 */
 @media (min-width: 1200px) and (max-width: 1439px) {
   .hero {
+    --hero-s: calc(100vw / 1440);
     padding: calc(var(--gs-header-h) + 80px) 0 0;
-    min-height: 0;
+    min-height: calc(900px * var(--hero-s));
     overflow: visible;
   }
 
   .hero__grid {
     display: block;
-    position: relative;
-    width: 100%;
-    max-width: 1160px;
-    margin: 0 auto;
-    min-height: clamp(520px, 58vw, 632px);
-    transform-origin: top center;
+    position: static;
+    min-height: calc(632px * var(--hero-s));
   }
 
   .hero__copy {
@@ -458,33 +335,50 @@
 
   .hero__visual {
     position: static;
+    display: block;
     min-height: 0;
     max-width: none;
+    width: auto;
     padding: 0;
   }
 
   .hero__phones {
     position: absolute;
-    right: 0;
-    top: 8%;
-    width: min(46%, 480px);
-    aspect-ratio: 510 / 440;
-    height: auto;
+    left: calc(50% - (720px - 813px) * var(--hero-s));
+    top: calc(348px * var(--hero-s));
+    width: calc(497px * var(--hero-s));
+    height: calc(484px * var(--hero-s));
+    max-width: none;
+    aspect-ratio: auto;
     margin: 0;
     z-index: 2;
-    pointer-events: none;
   }
 
-  .hero__phones-cluster {
-    width: 100%;
-    height: auto;
+  .hero-phone--cat {
+    left: 0;
+    top: calc(94 / 484 * 100%);
+    width: calc(228 / 497 * 100%);
+  }
+
+  .hero-phone--slots {
+    left: calc(198 / 497 * 100%);
+    top: calc(122 / 484 * 100%);
+    width: calc(172 / 497 * 100%);
+  }
+
+  .hero-phone--tiger {
+    left: calc(335 / 497 * 100%);
+    top: calc(145 / 484 * 100%);
+    width: calc(148 / 497 * 100%);
   }
 
   .hero__caption {
-    left: 0;
-    bottom: 24px;
-    top: auto;
+    left: calc(50% - (720px - 141px) * var(--hero-s));
+    top: calc(819px * var(--hero-s));
+    bottom: auto;
     font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
   }
 }
 
@@ -512,12 +406,7 @@
     max-width: 400px;
     left: auto;
     top: auto;
-    aspect-ratio: 510 / 440;
-  }
-
-  .hero__phones-cluster {
-    width: 100%;
-    height: auto;
+    aspect-ratio: 497 / 484;
   }
 
   .hero__caption {
@@ -2795,12 +2684,7 @@
     width: min(100%, 340px);
     max-width: 340px;
     margin-inline: auto;
-    aspect-ratio: 510 / 440;
-  }
-
-  .hero__phones-cluster {
-    width: 100%;
-    height: auto;
+    aspect-ratio: 497 / 484;
   }
 
   .hero__caption {
