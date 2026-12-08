@@ -2,8 +2,8 @@
 
 /* Hero */
 .gm-hero {
-  /* Figma stats bar starts ~y900; prior bottom pad left hero ~96px short */
-  padding: calc(var(--gs-header-h) + 88px) 0 179px;
+  /* Figma stats bar starts ~y900 */
+  padding: calc(var(--gs-header-h) + 88px) 0 171px;
   /* Float cards stick past the phone — don't clip them vertically */
   overflow-x: clip;
   overflow-y: visible;
@@ -15,26 +15,8 @@
 }
 
 .gm-hero__bg {
-  position: absolute;
-  /* Keep collage below sticky header so it doesn't bleed into nav */
-  top: var(--gs-header-h);
-  right: 0;
-  bottom: 0;
-  z-index: 0;
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  grid-auto-rows: 1fr;
-  gap: 10px;
-  left: 46%;
-  width: min(56%, 760px);
-  opacity: 0.22;
-  filter: blur(2px) saturate(1.02);
-  transform: rotate(-2deg) scale(1.04);
-  transform-origin: left center;
-  pointer-events: none;
-  overflow: hidden;
-  mask-image: linear-gradient(90deg, transparent 0%, #000 22%, #000 82%, transparent 100%);
-  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 22%, #000 82%, transparent 100%);
+  /* Collage is baked into gapmap-hero-visual; keep this layer off to avoid double plates */
+  display: none;
 }
 
 .gm-hero__bg img {
@@ -47,22 +29,23 @@
 .gm-hero__grid {
   position: relative;
   z-index: 1;
-  display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-  gap: 32px;
-  align-items: start;
+  display: block;
+  min-height: 560px;
 }
 
 .gm-hero__copy {
-  max-width: 660px;
-  min-height: 430px;
+  position: relative;
+  z-index: 2;
+  max-width: 620px;
+  min-height: 480px;
   display: flex;
   flex-direction: column;
 }
 
 .gm-hero__title {
-  margin-top: 24px;
-  font-size: clamp(4rem, 10.4vw, 9.4rem);
+  margin-top: 20px;
+  font-size: clamp(4.2rem, 11vw, 9.8rem);
+  line-height: 0.9;
   display: flex;
 }
 
@@ -110,26 +93,45 @@
 
 /* Phone */
 .gm-visual {
-  position: relative;
-  justify-self: end;
-  width: min(100%, 520px);
+  position: absolute;
+  top: 8px;
+  right: -24px;
+  width: 620px;
   display: flex;
-  justify-content: center;
+  justify-content: flex-end;
   align-items: flex-start;
-  padding-top: 12px;
-  /* Keep phone + float cards fully inside the column (Figma overlays) */
+  padding-top: 0;
+  z-index: 1;
   overflow: visible;
+  pointer-events: none;
 }
 
 .gm-visual__shot {
   display: block;
-  width: 100%;
-  max-width: 460px;
+  width: 580px;
+  max-width: 100%;
   height: auto;
-  aspect-ratio: 460 / 540;
   object-fit: contain;
   flex-shrink: 0;
+  pointer-events: auto;
   filter: drop-shadow(0 28px 55px rgba(0, 0, 0, 0.45));
+}
+
+@media (max-width: 1199px) {
+  .gm-hero__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    min-height: 0;
+  }
+
+  .gm-visual {
+    position: relative;
+    top: auto;
+    right: auto;
+    width: min(100%, 580px);
+    margin: 28px auto 0;
+    pointer-events: auto;
+  }
 }
 
 .gm-phone {
