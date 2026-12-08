@@ -102,18 +102,6 @@ body.pd {
   -webkit-mask-image: radial-gradient(ellipse 85% 80% at 50% 45%, #000 25%, transparent 78%);
 }
 
-.pd-hero::after {
-  content: '';
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: var(--gs-header-h);
-  height: 1px;
-  z-index: 2;
-  background: linear-gradient(90deg, transparent, rgba(123, 108, 255, 0.7) 20%, rgba(123, 108, 255, 0.7) 80%, transparent);
-  pointer-events: none;
-}
-
 .pd-hero__cta {
   display: flex;
   flex-wrap: wrap;
@@ -121,12 +109,35 @@ body.pd {
   margin-top: 30px;
 }
 
+.pd-btn-chev {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
 .pd-btn-chev::after {
-  content: '›';
-  font-size: 1.35em;
-  line-height: 0.8;
-  margin-left: 6px;
-  font-weight: 500;
+  content: '';
+  width: 0.55em;
+  height: 0.9em;
+  margin-left: 2px;
+  background: currentColor;
+  -webkit-mask: url("../assets/icons/icon-chevron-right.svg") center / contain no-repeat;
+  mask: url("../assets/icons/icon-chevron-right.svg") center / contain no-repeat;
+}
+
+.btn__chev,
+.gs-chev {
+  display: inline-flex;
+  width: 0.7em;
+  height: 1em;
+  margin-left: 0.2em;
+  vertical-align: -0.05em;
+}
+
+.btn__chev svg,
+.gs-chev svg {
+  width: 100%;
+  height: 100%;
 }
 
 .btn--indigo {
@@ -179,7 +190,7 @@ body.pd {
 .pd-stats {
   background: var(--pd-indigo);
   color: var(--gs-white);
-  padding: 34px 0 30px;
+  padding: 52px 0;
 }
 
 .pd-stats__grid {
@@ -218,7 +229,7 @@ body.pd {
 
 /* Sections */
 .pd-section {
-  padding: 84px 0;
+  padding: 104px 0;
   background: #fff;
   color: var(--pd-ink);
 }

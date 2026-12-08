@@ -2,7 +2,7 @@
   min-height: 60vh;
   padding: 72px 0 96px;
   background:
-    radial-gradient(ellipse 50% 40% at 20% 0%, rgba(107, 92, 255, 0.22), transparent 60%),
+    radial-gradient(ellipse 50% 40% at 20% 0%, rgba(92, 82, 232, 0.22), transparent 60%),
     var(--gs-bg);
 }
 

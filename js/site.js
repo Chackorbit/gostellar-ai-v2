@@ -53,7 +53,7 @@
       '<header class="header" id="site-header">' +
       '  <div class="container header__inner">' +
       '    <a class="logo" href="index.html" aria-label="GoStellar AI home">GoStellar<span class="logo__ai">AI</span></a>' +
-      '    <nav class="header__nav" aria-label="Primary">' +
+      '    <nav class="header__nav' + (isHomePage() ? ' header__nav--home' : '') + '" aria-label="Primary">' +
       navLinks('header__link', active, items) +
       '    </nav>' +
       '    <div class="header__actions">' +
@@ -126,6 +126,8 @@
 
   if (headerMount) headerMount.outerHTML = headerHTML()
   if (footerMount) footerMount.outerHTML = footerHTML()
+
+  if (window.GS) window.GS.hydrate(document)
 
   var header = document.getElementById('site-header')
   var toggle = document.querySelector('[data-menu-toggle]')

@@ -11,15 +11,15 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="css/global.css?v=3" />
-    <link rel="stylesheet" href="css/header.css" />
-    <link rel="stylesheet" href="css/footer.css" />
-    <link rel="stylesheet" href="css/home.css?v=3" />
+    <link rel="stylesheet" href="css/global.css?v=6" />
+    <link rel="stylesheet" href="css/header.css?v=2" />
+    <link rel="stylesheet" href="css/footer.css?v=10" />
+    <link rel="stylesheet" href="css/home.css?v=44" />
   </head>
-  <body>
+  <body class="page-home">
     <div id="header-mount"></div>
 
     <main>
@@ -44,44 +44,28 @@
           <div class="hero__visual">
             <div class="phone phone--left" aria-hidden="true">
               <img
-                src="assets/images/hero/phone-back-slots.png"
+                src="assets/images/hero/phone-back-slots.png?v=2"
                 alt=""
-                width="237"
-                height="416"
+                width="200"
+                height="360"
               />
             </div>
             <div class="phone phone--right" aria-hidden="true">
               <img
-                src="assets/images/hero/phone-back-tiger.png"
+                src="assets/images/hero/phone-back-tiger.png?v=2"
                 alt=""
-                width="234"
-                height="421"
+                width="170"
+                height="310"
               />
             </div>
-            <div class="phone phone--front">
+            <div class="phone phone--front phone--asset">
               <img
-                src="assets/images/hero/phone-front-cat.png"
+                src="assets/images/hero/phone-front-cat.png?v=3"
                 alt="Lucky Days ad creative featuring a white cat in sunglasses"
-                width="236"
-                height="417"
+                width="242"
+                height="428"
+                fetchpriority="high"
               />
-              <div class="phone__ui" aria-hidden="true">
-                <div class="phone__user">
-                  <span class="phone__avatar"></span>
-                  <span class="phone__user-meta">
-                    <span class="phone__user-name"
-                      >LD Lucky Days <span class="phone__badge">✓</span></span
-                    >
-                  </span>
-                  <span class="phone__follow">Follow</span>
-                </div>
-                <p class="phone__line">Play. Score. Cash Out.</p>
-                <p class="phone__line phone__line--muted">Exciting. Fast withdrawals. No limits.</p>
-                <div class="phone__progress">
-                  <div class="phone__bar"><span></span></div>
-                  <span class="phone__time">0:33 / 00:15</span>
-                </div>
-              </div>
             </div>
             <p class="hero__caption">ADS WE MADE · EACH BUILT ON ONE CUSTOMER THEME</p>
           </div>
@@ -104,494 +88,84 @@
               <span>Faster ad delivery</span>
             </div>
           </div>
-          <a class="stats__case" href="lucky-days.html">Lucky Days case study ›</a>
+          <a class="stats__case" href="lucky-days.html">Lucky Days case study <span class="gs-chev" data-icon="icon-chevron-right" data-icon-size="12" aria-hidden="true"></span></a>
         </div>
       </section>
 
       <section class="how" id="how-it-works">
-        <div class="container">
-          <p class="how__kicker">01 · HOW IT WORKS</p>
-          <h2 class="how__title">
-            <span class="how__title-line">CUSTOMER SIGNALS IN.</span>
-            <span class="how__title-line how__title-line--accent">WINNING ADS OUT.</span>
-          </h2>
-          <p class="how__lead">
-            AI reads both sides of your market with equal weight. The opportunity shows up where
-            they meet.
-          </p>
-
-          <div class="how__cards">
-            <article class="how__card how__card--light">
-              <h3>CUSTOMER INSIGHTS</h3>
-              <p class="how__desc">What customers need, fear and want, in their own words.</p>
-              <div class="how__block">
-                <p class="how__label">AI Reads</p>
-                <ul class="how__pills">
-                  <li>
-                    <svg class="ico" viewBox="0 0 20 20" aria-hidden="true">
-                      <circle cx="10" cy="10" r="10" fill="#e02b27" />
-                      <path d="M8 6.8v6.4l5.4-3.2z" fill="#fff" />
-                    </svg>
-                    Youtube
-                  </li>
-                  <li>
-                    <svg class="ico" viewBox="0 0 20 20" aria-hidden="true">
-                      <circle cx="10" cy="10" r="9.5" fill="#fff" stroke="#dadce0" />
-                      <path
-                        d="M14.6 10.1c0-.3 0-.6-.1-.9H10v1.7h2.6a2.2 2.2 0 0 1-1 1.5v1.2h1.6c.9-.9 1.4-2.1 1.4-3.5z"
-                        fill="#4285f4"
-                      />
-                      <path
-                        d="M10 15c1.3 0 2.4-.4 3.2-1.2l-1.6-1.2c-.4.3-1 .5-1.6.5-1.3 0-2.3-.9-2.7-2H5.7v1.300A5 5 0 0 0 10 15z"
-                        fill="#34a853"
-                      />
-                      <path
-                        d="M7.300 11.100a3 3 0 0 1 0-2.200V7.600H5.700a5 5 0 0 0 0 4.800z"
-                        fill="#fbbc05"
-                      />
-                      <path
-                        d="M10 6.900c.7 0 1.400.3 1.900.7l1.400-1.400A5 5 0 0 0 5.700 7.600l1.600 1.300c.4-1.200 1.400-2 2.700-2z"
-                        fill="#ea4335"
-                      />
-                    </svg>
-                    Google
-                  </li>
-                  <li>
-                    <svg class="ico" viewBox="0 0 20 20" aria-hidden="true">
-                      <circle cx="10" cy="10" r="10" fill="#ff4500" />
-                      <ellipse cx="10" cy="11.200" rx="5" ry="3.400" fill="#fff" />
-                      <circle cx="6.200" cy="8.800" r="1.200" fill="#fff" />
-                      <circle cx="13.800" cy="8.800" r="1.200" fill="#fff" />
-                      <circle cx="8.300" cy="11" r=".9" fill="#ff4500" />
-                      <circle cx="11.700" cy="11" r=".9" fill="#ff4500" />
-                      <path
-                        d="M8.300 12.800c.9.600 2.500.6 3.400 0"
-                        stroke="#ff4500"
-                        stroke-width=".8"
-                        fill="none"
-                        stroke-linecap="round"
-                      />
-                      <circle cx="13.600" cy="5.200" r="1" fill="#fff" />
-                    </svg>
-                    Reddit threads
-                  </li>
-                  <li>
-                    <svg class="ico" viewBox="0 0 20 20" aria-hidden="true">
-                      <circle cx="10" cy="10" r="10" fill="#3b82f6" />
-                      <path
-                        d="M5.800 6.600h8.400a.8.8 0 0 1 .8.8v4.200a.8.8 0 0 1-.8.8H9.400l-2.600 2v-2H5.800a.8.8 0 0 1-.8-.8V7.400a.8.8 0 0 1 .8-.8z"
-                        fill="#fff"
-                      />
-                    </svg>
-                    Social comments
-                  </li>
-                  <li>
-                    <svg class="ico" viewBox="0 0 20 20" aria-hidden="true">
-                      <circle cx="10" cy="10" r="10" fill="#111" />
-                      <text
-                        x="10"
-                        y="12.500"
-                        text-anchor="middle"
-                        font-family="Archivo, sans-serif"
-                        font-size="10"
-                        font-weight="800"
-                        fill="#fff"
-                      >
-                        a
-                      </text>
-                      <path
-                        d="M5.500 14.200c2.800 1.600 6.200 1.600 9 0"
-                        stroke="#ff9900"
-                        stroke-width="1.200"
-                        fill="none"
-                        stroke-linecap="round"
-                      />
-                    </svg>
-                    Amazon reviews
-                  </li>
-                </ul>
-              </div>
-              <div class="how__block">
-                <p class="how__label how__label--chart">AI Analyses</p>
-                <ul class="how__pills how__pills--checks">
-                  <li><span class="chk" aria-hidden="true"></span>Pain points</li>
-                  <li><span class="chk" aria-hidden="true"></span>Desires</li>
-                  <li><span class="chk" aria-hidden="true"></span>Objections</li>
-                </ul>
-              </div>
-            </article>
-
-            <article class="how__card how__card--lime">
-              <h3>WHAT CUSTOMERS WANT. WHAT COMPETITORS MISS</h3>
-              <div class="how__chart">
-                <span class="how__axis-y">CUSTOMER INTEREST</span>
-                <div class="how__matrix" aria-hidden="true">
-                  <div class="how__cell how__cell--hot">
-                    <svg viewBox="0 0 24 24" class="ico-lg">
-                      <circle cx="12" cy="12" r="9" fill="none" stroke="#5a4be0" stroke-width="2" />
-                      <circle cx="12" cy="12" r="5" fill="none" stroke="#5a4be0" stroke-width="2" />
-                      <circle cx="12" cy="12" r="1.600" fill="#5a4be0" />
-                    </svg>
-                    <span>OPPORTUNITY</span>
-                  </div>
-                  <div class="how__cell">
-                    <svg viewBox="0 0 24 24" class="ico-lg">
-                      <circle cx="8" cy="8" r="2.600" fill="none" stroke="#6b6e7a" stroke-width="1.800" />
-                      <circle cx="16.500" cy="9" r="2.200" fill="none" stroke="#6b6e7a" stroke-width="1.800" />
-                      <path d="M3.500 18c.4-3 2.200-4.500 4.500-4.500s4.100 1.500 4.500 4.500M13.500 17c.3-2.200 1.500-3.300 3-3.300s2.700 1.100 3 3.300" fill="none" stroke="#6b6e7a" stroke-width="1.800" stroke-linecap="round" />
-                    </svg>
-                    <span>CROWDED</span>
-                  </div>
-                  <div class="how__cell">
-                    <svg viewBox="0 0 24 24" class="ico-lg">
-                      <path d="M12 21v-9M12 12c0-4 2.500-6 7-6 0 4-2.500 6-7 6zM12 15c0-3-2-4.500-6-4.500 0 3 2 4.500 6 4.500z" fill="none" stroke="#4d8f2a" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round" />
-                    </svg>
-                    <span>NICHE</span>
-                  </div>
-                  <div class="how__cell">
-                    <svg viewBox="0 0 24 24" class="ico-lg">
-                      <path d="M4 10v4h3l6 4V6L7 10zM16.500 9.500a4 4 0 0 1 0 5" fill="none" stroke="#6b6e7a" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round" />
-                    </svg>
-                    <span>IGNORE</span>
-                  </div>
-                </div>
-              </div>
-            </article>
-
-            <article class="how__card how__card--dark">
-              <h3>COMPETITOR INSIGHTS</h3>
-              <p class="how__desc">What competitors say, which formats they use and where they're over-used.</p>
-              <div class="how__block">
-                <p class="how__label">AI Reads</p>
-                <div class="how__terminal">
-                  <span>COMPETITOR ADS:</span>
-                  <span>VISUAL, AUDIO, ON-SCREEN TEXT</span>
-                </div>
-              </div>
-              <div class="how__block">
-                <p class="how__label how__label--chart">AI Analyses</p>
-                <ul class="how__pills how__pills--checks">
-                  <li><span class="chk" aria-hidden="true"></span>Messaging themes</li>
-                  <li><span class="chk" aria-hidden="true"></span>Hooks &amp; CTAs</li>
-                </ul>
-              </div>
-            </article>
-          </div>
+        <div class="container container--figma">
+          <img class="home-figma-shot" src="assets/images/figma/home-sec-how-it-works.png?v=2" alt="#how-it-works" width="1440" height="1083" loading="eager" />
         </div>
       </section>
 
       <section class="bridge" aria-label="Product bridge">
-        <div class="container">
-          <div class="bridge__banner">
-            <h2 class="bridge__title">
-              UNCOVER THE GAP.
-              <span>BUILD THE HOOK.</span>
-              TEST THE OPPORTUNITY.
-            </h2>
-            <a class="btn btn--purple btn--md" href="gapmap.html">Find Customer Pain Points</a>
-          </div>
-
-          <div class="bridge__cards">
-            <article class="bridge-card">
-              <header class="bridge-card__head">DEMAND INTELLIGENCE</header>
-              <div class="bridge-card__body">
-                <h3><span class="bridge-card__a">GAP</span> MAP</h3>
-                <p class="bridge-card__lead">
-                  Find What the Market Wants — and Competitors Overlook.
-                </p>
-                <p class="bridge-card__text">
-                  Uncover unmet customer needs, messaging gaps, and differentiated positioning
-                  opportunities.
-                </p>
-                <a class="btn btn--purple btn--sm" href="gapmap.html"
-                  >Explore GapMap <span aria-hidden="true">›</span></a
-                >
-              </div>
-            </article>
-
-            <article class="bridge-card">
-              <header class="bridge-card__head">COMPETITIVE INTELLIGENCE</header>
-              <div class="bridge-card__body">
-                <h3>AD<span class="bridge-card__a">TRACE</span></h3>
-                <p class="bridge-card__lead">
-                  See What Competitors Run — and What They Keep Running.
-                </p>
-                <p class="bridge-card__text">
-                  Analyze advertising patterns, creative hooks, campaign longevity, and emerging
-                  competitive approaches.
-                </p>
-                <a class="btn btn--purple btn--sm" href="adtrace.html"
-                  >Explore AdTrace <span aria-hidden="true">›</span></a
-                >
-              </div>
-            </article>
-          </div>
+        <div class="container container--figma">
+          <img class="home-figma-shot" src="assets/images/figma/home-sec-bridge.png?v=2" alt="bridge" width="1440" height="1625" loading="eager" />
         </div>
       </section>
 
       <section class="case-spot" aria-label="Lucky Days case study highlight">
-        <div class="container case-spot__grid">
-          <div class="case-spot__visual">
-            <div class="case-spot__float" aria-hidden="true">
-              <span>Ad Impressions</span>
-              <strong>2.4M <em>+18.4%</em></strong>
-              <div class="case-spot__bars"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-            </div>
-            <div class="case-spot__phone">
-              <img
-                src="assets/images/figma/24_img_5450_ffac_0a2ab627b356d4a09ab77363f17b8df4.png"
-                alt="Lucky Days ad creative on a phone"
-              />
-            </div>
-          </div>
-          <div class="case-spot__copy">
-            <p>
-              Figures are examples from one of our client projects: We analysed 11,000+ customer
-              comments and 500+ competitor ads, found the high-opportunity themes and delivered a
-              new set of ads.
-            </p>
-            <div class="case-spot__stats">
-              <div><strong>+30%</strong><span>Higher click-through rate</span></div>
-              <div><strong>50%</strong><span>Lower production costs</span></div>
-              <div><strong>2.5x</strong><span>Faster ad delivery</span></div>
-            </div>
-            <h2 class="case-spot__label">Lucky Days study</h2>
-            <blockquote class="case-spot__quote">
-              “GoStellarAI gave us clear, customer-backed insights we hadn’t seen before, and
-              delivered high-performing ads in record time.”
-            </blockquote>
-            <p class="case-spot__attr">MARKETING TEAM · LUCKY DAYS</p>
-            <a class="btn btn--purple btn--md" href="lucky-days.html"
-              >Read the Full Case Study <span aria-hidden="true">›</span></a
-            >
-          </div>
-        </div>
-        <div class="marquee" aria-hidden="true">
-          <div class="marquee__track">
-            <span>GoStellarAI</span><span>GoStellarAI</span><span>GoStellarAI</span
-            ><span>GoStellarAI</span><span>GoStellarAI</span><span>GoStellarAI</span
-            ><span>GoStellarAI</span><span>GoStellarAI</span>
-          </div>
-        </div>
-        <div class="container">
-          <p class="solutions-kicker">03 · INSIDE THE SOLUTIONS · IGAMING SAMPLE RUNS</p>
+        <div class="container container--figma">
+          <img class="home-figma-shot" src="assets/images/figma/home-sec-case-spot.png?v=2" alt="case-spot" width="1440" height="918" loading="eager" />
         </div>
       </section>
 
       <section class="gap" id="gapmap">
-        <div class="container">
-          <div class="sec-head">
-            <div class="sec-head__main">
-              <h2 class="sec-title">
-                <span class="sec-title__a">THE GAP</span><span class="sec-title__b">MAP.</span>
-                <small class="sec-title__tag">WHAT CUSTOMERS WANT</small>
-              </h2>
-              <p class="sec-sub">See what customers are asking for and competitors are missing.</p>
-              <p class="sec-body">
-                <strong>Figures are examples from one of our client projects:</strong>
-                11,469 comments read against 584 competitor ads from 7 competitors. Every theme
-                scored, then turned into hooks.
-              </p>
-            </div>
-            <a class="btn btn--purple btn--md sec-head__cta" href="gapmap.html"
-              >Explore The Gap Map <span aria-hidden="true">›</span></a
-            >
-          </div>
-
-          <div class="gap__grid">
-            <div class="gap__themes">
-              <article class="theme">
-                <h3 class="theme__title">NO CATCH.<br />READ IT IN ONE LINE.</h3>
-                <p class="theme__quote">“Is this actually legit, or is there a catch?”</p>
-                <div class="theme__score">
-                  <span class="theme__bar" style="--w: 87%"><i></i></span>
-                  <strong>8.74</strong>
-                </div>
-              </article>
-              <article class="theme">
-                <h3 class="theme__title">TRY IT FIRST.<br />DECIDE LATER.</h3>
-                <p class="theme__quote">“Is there a free trial so I can test it first?”</p>
-                <div class="theme__score">
-                  <span class="theme__bar" style="--w: 78%"><i></i></span>
-                  <strong>7.78</strong>
-                </div>
-              </article>
-              <article class="theme">
-                <h3 class="theme__title">SKIP THE SEARCH.<br />GET YOUR FAVOURITE.</h3>
-                <p class="theme__quote">“I just want my usual one.”</p>
-                <div class="theme__score">
-                  <span class="theme__bar" style="--w: 77%"><i></i></span>
-                  <strong>7.74</strong>
-                </div>
-              </article>
-            </div>
-
-            <div class="omap" role="img" aria-label="Opportunity map: customer demand versus competitor saturation across 20 themes">
-              <div class="omap__top">
-                <h3>OPPORTUNITY MAP</h3>
-                <span>20 THEMES · IGAMING</span>
-              </div>
-              <div class="omap__plot">
-                <span class="omap__y">CUSTOMER DEMAND</span>
-                <span class="omap__x">COMPETITOR SATURATION</span>
-                <div class="omap__area">
-                  <div class="omap__zone"></div>
-                  <span class="dot dot--hot" style="left: 11%; top: 17%">1</span>
-                  <span class="dot dot--hot" style="left: 36%; top: 30%">2</span>
-                  <span class="dot dot--hot" style="left: 3%; top: 33%">3</span>
-
-                  <span class="dot dot--b dot--purple" style="left: 23%; top: 53%; --s: 14px"></span>
-                  <span class="dot dot--b dot--purple" style="left: 3%; top: 63%; --s: 8px"></span>
-                  <span class="dot dot--b" style="left: 79%; top: 49%; --s: 14px"></span>
-                  <span class="dot dot--b" style="left: 95%; top: 54%; --s: 12px"></span>
-                  <span class="dot dot--b" style="left: 56%; top: 62%; --s: 20px"></span>
-                  <span class="dot dot--b" style="left: 31%; top: 72%; --s: 22px"></span>
-                  <span class="dot dot--b" style="left: 8%; top: 84%; --s: 12px"></span>
-                  <span class="dot dot--b" style="left: 73%; top: 82%; --s: 26px"></span>
-                  <span class="dot dot--b" style="left: 93%; top: 77%; --s: 14px"></span>
-                  <span class="dot dot--b" style="left: 51%; top: 93%; --s: 8px"></span>
-
-                  <div class="omap__card">
-                    <p>Trust, no hidden catches</p>
-                    <dl>
-                      <div><dt>Demand</dt><dd>9.43</dd></div>
-                      <div><dt>Saturation</dt><dd>0.07</dd></div>
-                      <div class="omap__gap"><dt>Gap score</dt><dd>8.74</dd></div>
-                    </dl>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="why">
-            <p class="why__kicker">WHY IT MATTERS</p>
-            <p class="why__title">Ads must match how people describe their needs, in their own words.</p>
-            <p class="why__body">
-              The biggest openings sit in
-              <mark>🔑 problem-led questions, comparisons and product education.</mark>
-            </p>
-          </div>
+        <div class="container container--figma">
+          <img class="home-figma-shot" src="assets/images/figma/home-sec-gapmap.png?v=2" alt="#gapmap" width="1440" height="1063" loading="eager" />
         </div>
       </section>
 
       <section class="trace" id="adtrace">
-        <div class="container">
-          <div class="sec-head">
-            <div class="sec-head__main">
-              <h2 class="sec-title">
-                <span class="sec-title__b">AD</span><span class="sec-title__a">TRACE.</span>
-                <small class="sec-title__tag">CREATIVE ANATOMY</small>
-              </h2>
-              <p class="sec-sub">See what's working for your competitors.</p>
-              <p class="sec-body">
-                <strong>Figures are examples from one of our client projects:</strong>
-                500+ creatives read from five competitors' casino ads on Meta. What they're made of,
-                and what keeps running.
-              </p>
-            </div>
-            <a class="btn btn--purple btn--md sec-head__cta" href="adtrace.html"
-              >Explore AdTrace <span aria-hidden="true">›</span></a
-            >
-          </div>
+        <div class="container container--figma">
+          <img class="home-figma-shot" src="assets/images/figma/home-sec-adtrace.png?v=2" alt="#adtrace" width="1440" height="1911" loading="eager" />
+        </div>
+      </section>
 
-          <div class="reels">
-            <figure class="reel">
-              <img src="assets/images/figma/20_img_a7ed_a836_f740b64cdc3e0bc775c3f45b118a5926.png" alt="Lucky Days slot ad: You can almost hear this" width="327" height="484" loading="lazy" />
-              <div class="reel__ui" aria-hidden="true"><span class="reel__play"></span><span class="reel__bar"><i style="width: 38%"></i></span><span class="reel__more"></span></div>
-            </figure>
-            <figure class="reel">
-              <img src="assets/images/figma/21_img_26e5_f4f0_bc62886295088b82eea4a5e222658b61.png" alt="Lucky Days live casino ad: Live now" width="326" height="483" loading="lazy" />
-              <div class="reel__ui" aria-hidden="true"><span class="reel__play"></span><span class="reel__bar"><i style="width: 22%"></i></span><span class="reel__more"></span></div>
-            </figure>
-            <figure class="reel">
-              <img src="assets/images/figma/22_img_b8d8_fd43_a550d74927719ed29b9356af4b30f1fc.png" alt="Lucky Days card table ad: Licensed and secure" width="328" height="489" loading="lazy" />
-              <div class="reel__ui" aria-hidden="true"><span class="reel__play"></span><span class="reel__bar"><i style="width: 12%"></i></span><span class="reel__more"></span></div>
-            </figure>
-            <figure class="reel">
-              <img src="assets/images/figma/23_img_6684_0bda_4bead2eda0e345d828f652d93e6ab052.png" alt="Lucky Days mobile ad: Whenever you're ready" width="326" height="483" loading="lazy" />
-              <div class="reel__ui" aria-hidden="true"><span class="reel__play"></span><span class="reel__bar"><i style="width: 54%"></i></span><span class="reel__more"></span></div>
-            </figure>
+      <section class="ai-prod" id="ai-production" aria-label="AI Productions">
+        <div class="container container--figma">
+          <img class="home-figma-shot" src="assets/images/figma/home-sec-ai-production.png?v=2" alt="#ai-production" width="1440" height="1359" loading="eager" />
+        </div>
+      </section>
+
+      <section class="prod-benefits" aria-label="Production benefits">
+        <div class="container prod-benefits__grid">
+          <div>
+            <strong>BUILT ON EVIDENCE</strong>
+            <p>Every ad traces back to a customer theme.</p>
+          </div>
+          <div>
+            <strong>VIDEO AND STATIC</strong>
+            <p>Formats your competitors under-use.</p>
+          </div>
+          <div>
+            <strong>ALWAYS A NEXT ROUND</strong>
+            <p>New angles briefed before the old ones tire.</p>
           </div>
         </div>
       </section>
 
       <section class="pricing" id="pricing">
-        <div class="container">
-          <p class="how__kicker">02 · PRICING</p>
-          <h2 class="how__title">
-            <span class="how__title-line">PICK WHERE</span>
-            <span class="how__title-line how__title-line--accent">YOU WANT TO START.</span>
-          </h2>
-          <p class="how__lead">
-            Start with the insight, add the creative, or run it all under your own brand.
-          </p>
+        <div class="container container--figma">
+          <img class="home-figma-shot" src="assets/images/figma/home-sec-pricing.png?v=2" alt="#pricing" width="1440" height="1223" loading="eager" />
+        </div>
+      </section>
 
-          <div class="pricing__grid">
-            <article class="price price--featured">
-              <p class="price__eyebrow">START WITH →</p>
-              <h3 class="price__title">The Gap Map + AdTrace</h3>
-              <p class="price__text">
-                Full customer demand and competitor creative analysis, scored and turned into hooks
-                you can brief straight away.
-              </p>
-              <a class="price__btn price__btn--light" href="#book-demo">GET A QUOTE <span aria-hidden="true">›</span></a>
-            </article>
-            <article class="price">
-              <p class="price__eyebrow">START WITH →</p>
-              <h3 class="price__title">AdTrace Lite</h3>
-              <p class="price__text">
-                A focused read of what your closest competitors run on Meta, and which creatives
-                keep earning spend.
-              </p>
-              <a class="price__btn" href="#book-demo">GET A QUOTE <span aria-hidden="true">›</span></a>
-            </article>
-            <article class="price">
-              <p class="price__eyebrow">START WITH →</p>
-              <h3 class="price__title">White-label</h3>
-              <p class="price__text">
-                Run GapMap and AdTrace under your agency brand, with reports and creative delivered
-                to your clients.
-              </p>
-              <a class="price__btn" href="#book-demo">TALK TO US <span aria-hidden="true">›</span></a>
-            </article>
-          </div>
+      <section class="audiences" id="audiences" aria-label="Who it's for">
+        <div class="container container--figma">
+          <img class="home-figma-shot" src="assets/images/figma/home-sec-audiences.png?v=2" alt="#audiences" width="1440" height="1732" loading="eager" />
         </div>
       </section>
 
       <section class="demo" id="book-demo">
-        <div class="container demo__grid">
-          <div class="demo__copy">
-            <p class="demo__eyebrow">LIVE DEMO</p>
-            <h2 class="demo__title">
-              <span>DON'T GUESS</span>
-              <span>WHAT CUSTOMERS</span>
-              <span>WANT <em>KNOW IT.</em></span>
-            </h2>
-            <p class="demo__sub">See how we find the Gaps and Create the Ads.</p>
-            <p class="demo__text">
-              A 30-minute walkthrough of GapMap and AdTrace on a live project: the customer themes
-              behind the numbers, the competitor creatives behind the trends, and the ads we built
-              from both.
-            </p>
-            <a class="btn btn--purple btn--md" href="mailto:info@gostellarai.com?subject=Book%20a%20Demo%20Call">Book a Demo Call <span aria-hidden="true">›</span></a>
-            <p class="demo__note">See the reports. Explore the creative. Ask us anything.</p>
-          </div>
-
-          <div class="collage" aria-hidden="true">
-            <img class="collage__p collage__p--a" src="assets/images/figma/24_img_5450_ffac_0a2ab627b356d4a09ab77363f17b8df4.png" alt="" loading="lazy" />
-            <img class="collage__p collage__p--b" src="assets/images/figma/25_img_5b52_e599_3f96ca284c9e9f642ad0553c5f25dc2f.png" alt="" loading="lazy" />
-            <img class="collage__p collage__p--c" src="assets/images/figma/17_img_8f85_6060_873c47d4cc66c9c7e590d645178a6d04.png" alt="" loading="lazy" />
-            <img class="collage__p collage__p--d" src="assets/images/figma/16_img_add0_d4e6_aa3b1efccc7a4bce412bab37820b4842.png" alt="" loading="lazy" />
-            <span class="chip chip--a">Leads Generated: <b>12.5K</b> <i>↑</i></span>
-            <span class="chip chip--b">Ad Impressions: <b>3.2M</b> <i>↑</i></span>
-            <span class="chip chip--c">Video Views: <b>2.4M</b> <i>↑</i></span>
-          </div>
+        <div class="container container--figma">
+          <img class="home-figma-shot" src="assets/images/figma/home-sec-book-demo.png?v=2" alt="#book-demo" width="1440" height="858" loading="eager" />
         </div>
       </section>
     </main>
 
     <div id="footer-mount"></div>
-    <script src="js/site.js?v=2"></script>
+    <script src="js/components.js?v=2"></script>
+    <script src="js/site.js?v=3"></script>
   </body>
 </html>

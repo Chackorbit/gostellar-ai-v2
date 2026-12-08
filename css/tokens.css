@@ -1,15 +1,15 @@
 :root {
   /* Brand — matched to Figma reference */
-  --gs-purple: #7b6cff;
-  --gs-purple-deep: #6a5af0;
-  --gs-purple-soft: #9b8fff;
-  --gs-lime: #c8ff57;
-  --gs-lime-soft: #d6ff7a;
+  --gs-purple: #5c52e8;
+  --gs-purple-deep: #4a41d6;
+  --gs-purple-soft: #8b83f6;
+  --gs-lime: #b9f94a;
+  --gs-lime-soft: #c9fb72;
 
   /* Surfaces */
-  --gs-bg: #0b0c12;
-  --gs-bg-elevated: #12131a;
-  --gs-bg-card-dark: #141622;
+  --gs-bg: #17161e;
+  --gs-bg-elevated: #1c1b24;
+  --gs-bg-card-dark: #201f29;
   --gs-white: #ffffff;
   --gs-off-white: #f6f6f8;
   --gs-border: rgba(255, 255, 255, 0.14);
@@ -18,18 +18,18 @@
   --gs-text: #ffffff;
   --gs-text-muted: rgba(255, 255, 255, 0.62);
   --gs-text-dim: rgba(255, 255, 255, 0.48);
-  --gs-text-dark: #0b0c12;
-  --gs-text-dark-muted: rgba(11, 12, 18, 0.64);
+  --gs-text-dark: #17161e;
+  --gs-text-dark-muted: rgba(23, 22, 30, 0.64);
 
-  /* Layout — wider like Figma desktop */
-  --gs-container: 1280px;
+  /* Layout — Figma desktop frame is 1440 with a 1160 content column */
+  --gs-container: 1160px;
   --gs-gutter: 40px;
   --gs-radius-sm: 10px;
   --gs-radius-md: 14px;
   --gs-radius-lg: 20px;
   --gs-radius-btn: 12px;
   --gs-radius-pill: 999px;
-  --gs-header-h: 76px;
+  --gs-header-h: 80px;
 
   /* Type */
   --gs-font: 'Archivo', system-ui, -apple-system, sans-serif;
