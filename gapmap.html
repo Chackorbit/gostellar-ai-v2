@@ -18,53 +18,23 @@
     <link rel="stylesheet" href="css/header.css?v=4" />
     <link rel="stylesheet" href="css/footer.css?v=10" />
     <link rel="stylesheet" href="css/product.css?v=7" />
-    <link rel="stylesheet" href="css/gapmap.css?v=71" />
+    <link rel="stylesheet" href="css/gapmap.css?v=72" />
   </head>
   <body class="pd page-gapmap">
     <div id="header-mount"></div>
     <main>
-      <!-- Hero -->
-      <section class="pd-hero gm-hero">
-        <div class="gm-hero__bg" aria-hidden="true">
-          <img src="assets/images/figma/04_img_1ee0_27ba_6a93eaee4c35b8c9f690244681e1fa03.png" alt="" />
-          <img src="assets/images/figma/21_img_26e5_f4f0_bc62886295088b82eea4a5e222658b61.png" alt="" />
-          <img src="assets/images/figma/17_img_8f85_6060_873c47d4cc66c9c7e590d645178a6d04.png" alt="" />
-          <img src="assets/images/figma/22_img_b8d8_fd43_a550d74927719ed29b9356af4b30f1fc.png" alt="" />
-          <img src="assets/images/figma/15_img_e91f_4412_1dcaee8bb93a2d4d59e62ce3b5c62c1e.png" alt="" />
-          <img src="assets/images/figma/20_img_a7ed_a836_f740b64cdc3e0bc775c3f45b118a5926.png" alt="" />
-          <img src="assets/images/figma/16_img_add0_d4e6_aa3b1efccc7a4bce412bab37820b4842.png" alt="" />
-          <img src="assets/images/figma/23_img_6684_0bda_4bead2eda0e345d828f652d93e6ab052.png" alt="" />
-        </div>
-        <div class="container gm-hero__grid">
-          <div class="gm-hero__copy">
-            <p class="pd-eyebrow">Proprietary AI · Demand × Competitor Ads</p>
-            <h1 class="pd-display gm-hero__title" aria-label="GapMap">
-              <span class="gap">GAP</span><span class="map">MAP</span>
-            </h1>
-            <p class="gm-hero__text">
-              Two datasets on one map: what customers ask for, and what competitors pay to say. AI
-              reads every customer comment on competitors’ pages and every competitor ad. We
-              calculate where demand is loud and competitor ads are silent. That is the gap, and it
-              comes with hooks ready to brief.
-            </p>
-            <div class="pd-hero__cta">
-              <a class="btn btn--indigo btn--md pd-btn-chev" href="index.html#book-demo">Order GapMap</a>
-              <a class="btn btn--outline btn--md" href="index.html#book-demo">Book a demo</a>
-            </div>
-            <p class="gm-hero__caption">Sample run · Lucky Days · iGaming</p>
-          </div>
-
-          <div class="gm-visual">
-            <img
-              class="gm-visual__shot"
-              src="assets/images/figma/gapmap-hero-visual.png?v=9"
-              alt="GapMap phone with Trust/safety gap and Free play competitor cards"
-              width="640"
-              height="564"
-              fetchpriority="high"
-            />
-          </div>
-        </div>
+      <!-- Hero: exact Figma frame plate (background + copy + visual) -->
+      <section class="gm-hero gm-hero--plate" aria-label="GapMap">
+        <img
+          class="gm-hero__plate"
+          src="assets/images/figma/gm-sec-hero.png?v=1"
+          alt="GapMap: two datasets on one map — what customers ask for and what competitors pay to say"
+          width="1440"
+          height="900"
+          fetchpriority="high"
+        />
+        <a class="gm-hero__hotspot gm-hero__hotspot--order" href="index.html#book-demo"><span class="visually-hidden">Order GapMap</span></a>
+        <a class="gm-hero__hotspot gm-hero__hotspot--demo" href="index.html#book-demo"><span class="visually-hidden">Book a demo</span></a>
       </section>
 
       <!-- Stats -->
