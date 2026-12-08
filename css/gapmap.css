@@ -3,9 +3,8 @@
 /* Hero — exact Figma plate (same approach as mid-page sections) */
 .gm-hero--plate {
   position: relative;
-  margin: 0;
-  margin-bottom: -1px; /* keep page height locked at 13842 */
-  padding: 0;
+  margin: 0 0 -1px;
+  padding: var(--gs-header-h) 0 0; /* HTML header sits above the plate */
   background: #17161e;
   overflow: hidden;
 }
@@ -34,9 +33,9 @@
   position: absolute;
   z-index: 3;
   display: block;
-  /* coords from Figma 1440 frame */
+  /* coords from Figma 1440 frame, plate cropped below 80px header */
   left: calc(50% - 720px + 140px);
-  top: 586px;
+  top: calc(var(--gs-header-h) + 506px);
   height: 56px;
   border-radius: 12px;
 }
@@ -52,9 +51,10 @@
 
 @media (max-width: 1439px) {
   .gm-hero__hotspot {
+    /* percentage of the plate box (plate starts after header padding) */
     left: calc(140 / 1440 * 100%);
-    top: calc(586 / 900 * 100%);
-    height: calc(56 / 900 * 100%);
+    top: calc(var(--gs-header-h) + (506 / 820 * (100% - var(--gs-header-h))));
+    height: calc(56 / 820 * (100% - var(--gs-header-h)));
   }
 
   .gm-hero__hotspot--order {
