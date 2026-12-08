@@ -19,8 +19,8 @@
   position: absolute;
   inset: 0;
   background-image:
-    linear-gradient(rgba(140, 170, 255, 0.028) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(140, 170, 255, 0.028) 1px, transparent 1px);
+    linear-gradient(rgba(140, 170, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(140, 170, 255, 0.06) 1px, transparent 1px);
   background-size: 56px 56px;
   -webkit-mask-image: radial-gradient(ellipse 85% 80% at 45% 55%, #000 20%, transparent 78%);
   mask-image: radial-gradient(ellipse 85% 80% at 45% 55%, #000 20%, transparent 78%);
@@ -213,6 +213,8 @@
 
 /* ---- Facts band ---------------------------------------------------------- */
 .g-facts {
+  position: relative;
+  z-index: 2;
   background: var(--gs-purple);
   color: var(--gs-white);
   padding: 65px 0;

@@ -16,8 +16,8 @@
   position: absolute;
   inset: 0;
   background-image:
-    linear-gradient(rgba(140, 170, 255, 0.06) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(140, 170, 255, 0.06) 1px, transparent 1px);
+    linear-gradient(rgba(140, 170, 255, 0.09) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(140, 170, 255, 0.09) 1px, transparent 1px);
   background-size: 48px 48px;
   mask-image: radial-gradient(ellipse 80% 70% at 45% 35%, #000 15%, transparent 75%);
   pointer-events: none;
@@ -26,7 +26,7 @@
 .at-hero.pd-hero {
   overflow: visible;
   /* keeps the dark hero background under the mockups (a bottom margin on .at-mock collapsed out as a white strip) */
-  padding-bottom: 66px;
+  padding-bottom: 48px;
 }
 
 .at-hero__top {
@@ -48,10 +48,11 @@
 
 .at-hero__title {
   grid-area: title;
-  margin-top: 22px;
+  margin-top: 18px;
   display: flex;
-  font-size: clamp(3.2rem, 8.6vw, 7.6rem);
+  font-size: clamp(3.4rem, 9.2vw, 8.1rem);
   white-space: nowrap;
+  line-height: 0.9;
 }
 
 .at-hero__title .ad {
@@ -67,7 +68,7 @@
 
 .at-hero__sub {
   grid-area: sub;
-  margin-top: 30px;
+  margin-top: 14px;
   max-width: 340px;
   color: rgba(255, 255, 255, 0.82);
   font-size: 1rem;
@@ -76,8 +77,8 @@
 
 .at-hero__desc {
   grid-area: desc;
-  align-self: end;
-  margin-top: 0;
+  align-self: start;
+  margin-top: 64px;
   margin-bottom: 8px;
   max-width: 400px;
 }
@@ -105,9 +106,12 @@
 }
 
 .at-mock--figma {
+  position: relative;
+  z-index: 3;
   width: min(1260px, 104%);
   height: auto;
-  margin: -28px auto 0;
+  /* Figma: mock white cards start ~y515; prior -28px pulled them ~72px high */
+  margin: 44px auto 0;
 }
 
 .at-mock__shot {
@@ -1864,8 +1868,10 @@
   padding-top: 0 !important;
   padding-bottom: 0 !important;
 }
+/* Pull how-plate up so mid-page Figma plates stay on their Y anchors;
+   mock sits above via z-index (hero mock overlaps the plate top ~50px). */
 #how-it-works {
-  margin-top: 1px;
+  margin-top: -101px;
 }
 .container--figma {
   width: 1440px !important;

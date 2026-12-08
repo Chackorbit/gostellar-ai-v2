@@ -2,7 +2,8 @@
 
 /* Hero */
 .gm-hero {
-  padding: calc(var(--gs-header-h) + 88px) 0 73px;
+  /* Figma stats bar starts ~y900; prior bottom pad left hero ~96px short */
+  padding: calc(var(--gs-header-h) + 88px) 0 179px;
   /* Float cards stick past the phone — don't clip them vertically */
   overflow-x: clip;
   overflow-y: visible;
@@ -15,8 +16,10 @@
 
 .gm-hero__bg {
   position: absolute;
-  inset: 0;
+  /* Keep collage below sticky header so it doesn't bleed into nav */
+  top: var(--gs-header-h);
   right: 0;
+  bottom: 0;
   z-index: 0;
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -24,11 +27,12 @@
   gap: 10px;
   left: 46%;
   width: min(56%, 760px);
-  opacity: 0.28;
-  filter: blur(1.6px) saturate(1.05);
-  transform: rotate(-2deg) scale(1.06);
+  opacity: 0.22;
+  filter: blur(2px) saturate(1.02);
+  transform: rotate(-2deg) scale(1.04);
   transform-origin: left center;
   pointer-events: none;
+  overflow: hidden;
   mask-image: linear-gradient(90deg, transparent 0%, #000 22%, #000 82%, transparent 100%);
   -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 22%, #000 82%, transparent 100%);
 }
@@ -46,7 +50,7 @@
   display: grid;
   grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
   gap: 32px;
-  align-items: center;
+  align-items: start;
 }
 
 .gm-hero__copy {
@@ -111,7 +115,8 @@
   width: min(100%, 520px);
   display: flex;
   justify-content: center;
-  align-items: center;
+  align-items: flex-start;
+  padding-top: 12px;
   /* Keep phone + float cards fully inside the column (Figma overlays) */
   overflow: visible;
 }
@@ -119,7 +124,7 @@
 .gm-visual__shot {
   display: block;
   width: 100%;
-  max-width: 560px;
+  max-width: 460px;
   height: auto;
   aspect-ratio: 460 / 540;
   object-fit: contain;
@@ -2138,7 +2143,8 @@
 
 /* Align early sections toward Figma anchors; soak remaining height delta */
 #how-it-works.pd-section {
-  padding-top: 207px;
+  /* hero gained +96px bottom pad — pull this back to keep 13842 */
+  padding-top: 111px;
   padding-bottom: 0;
 }
 

@@ -14,10 +14,10 @@
   position: absolute;
   inset: 0;
   background-image:
-    linear-gradient(rgba(160, 185, 255, 0.1) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(160, 185, 255, 0.1) 1px, transparent 1px);
+    linear-gradient(rgba(160, 185, 255, 0.14) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(160, 185, 255, 0.14) 1px, transparent 1px);
   background-size: 44px 44px;
-  opacity: 0.9;
+  opacity: 1;
   mask-image: radial-gradient(ellipse 92% 85% at 50% 40%, #000 30%, transparent 82%);
   pointer-events: none;
 }
