@@ -96,8 +96,11 @@
 
 .hero__phones {
   display: block;
-  width: min(100%, 520px);
+  position: relative;
+  z-index: 2;
+  width: min(100%, 490px);
   height: auto;
+  margin-inline: auto;
   filter: drop-shadow(0 28px 48px rgba(0, 0, 0, 0.45));
 }
 
@@ -271,8 +274,9 @@
 
 .hero__caption {
   position: absolute;
-  left: 0;
-  bottom: 0;
+  left: max(24px, calc((100% - var(--gs-container)) / 2));
+  bottom: 28px;
+  z-index: 2;
   color: var(--gs-lime);
   font-family: var(--gs-font-mono);
   font-size: 0.68rem;
@@ -340,62 +344,20 @@
     padding: 0;
   }
 
+  /* Figma 1440: phone stack at x≈805 y≈422, 490×446 */
   .hero__phones {
     position: absolute;
-    left: 620px;
-    top: 170px;
-    width: 540px;
+    left: 805px;
+    top: 422px;
+    width: 484px;
     max-width: none;
+    margin: 0;
     filter: drop-shadow(0 28px 50px rgba(0, 0, 0, 0.42));
   }
 
-  .phone--front,
-  .phone--left,
-  .phone--right {
-    transform: none;
-  }
-
-  .phone--front {
-    left: 700px;
-    top: 246px;
-    width: 242px;
-    height: 425px;
-    border-radius: 28px;
-    background: transparent;
-  }
-
-  .phone--front img {
-    object-fit: contain;
-  }
-
-  .phone--left {
-    left: 900px;
-    top: 286px;
-    width: 174px;
-    height: 342px;
-    border-radius: 18px;
-    background: transparent;
-  }
-
-  .phone--left img {
-    object-fit: contain;
-  }
-
-  .phone--right {
-    left: 1052px;
-    top: 312px;
-    width: 154px;
-    height: 285px;
-    border-radius: 14px;
-    background: transparent;
-  }
-
-  .phone--right img {
-    object-fit: contain;
-  }
-
   .hero__caption {
-    top: 632px;
+    left: 140px;
+    top: 850px;
     bottom: auto;
     font-size: 0.78rem;
     font-weight: 600;

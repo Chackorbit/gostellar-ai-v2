@@ -96,17 +96,16 @@
   position: relative;
   z-index: 1;
   margin-top: 40px;
-  max-height: 440px;
-  overflow: hidden;
+  overflow: visible;
 }
 
 .g-fan__shot {
   display: block;
-  width: min(1320px, 100%);
+  width: min(1360px, 100%);
   height: auto;
   margin: 0 auto;
-  -webkit-mask-image: linear-gradient(180deg, #000 0, #000 78%, transparent 100%);
-  mask-image: linear-gradient(180deg, #000 0, #000 78%, transparent 100%);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 4%, #000 96%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0, #000 4%, #000 96%, transparent 100%);
 }
 
 /* Legacy multi-phone fan (kept for responsive fallbacks / older markup) */
@@ -216,7 +215,7 @@
 .g-facts {
   background: var(--gs-purple);
   color: var(--gs-white);
-  padding: 40px 0;
+  padding: 65px 0;
 }
 
 .g-facts__inner {
@@ -943,4 +942,4 @@ section:has(.g-figma-shot) {
   padding-bottom: 0;
 }
 
-.g-hero { padding-bottom: 1px; }
+.g-hero { padding-bottom: 2px; }

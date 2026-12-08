@@ -2,7 +2,7 @@
 
 /* Hero */
 .gm-hero {
-  padding: calc(var(--gs-header-h) + 88px) 0 95px;
+  padding: calc(var(--gs-header-h) + 88px) 0 73px;
   /* Float cards stick past the phone — don't clip them vertically */
   overflow-x: clip;
   overflow-y: visible;
@@ -109,9 +109,9 @@
   position: relative;
   justify-self: end;
   width: min(100%, 520px);
-  min-height: 540px;
   display: flex;
   justify-content: center;
+  align-items: center;
   /* Keep phone + float cards fully inside the column (Figma overlays) */
   overflow: visible;
 }
@@ -121,6 +121,9 @@
   width: 100%;
   max-width: 560px;
   height: auto;
+  aspect-ratio: 460 / 540;
+  object-fit: contain;
+  flex-shrink: 0;
   filter: drop-shadow(0 28px 55px rgba(0, 0, 0, 0.45));
 }
 
