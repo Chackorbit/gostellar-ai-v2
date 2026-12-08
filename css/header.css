@@ -35,13 +35,10 @@
 }
 
 .header__link {
-  color: rgba(255, 255, 255, 0.58);
+  color: rgba(255, 255, 255, 0.86);
   font-size: 0.9rem;
   font-weight: 500;
   transition: color 0.15s ease;
-}
-
-.header__link {
   position: relative;
   padding: 6px 0;
 }
@@ -52,17 +49,6 @@
 
 .header__link.is-active {
   color: var(--gs-lime);
-}
-
-.header__link.is-active::after {
-  content: '';
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: -2px;
-  height: 2px;
-  border-radius: 2px;
-  background: var(--gs-lime);
 }
 
 .header__mobile-link.is-active {
@@ -122,9 +108,9 @@
 
   .header__demo.btn {
     min-height: 48px;
-    padding: 0 40px;
+    padding: 0 34px;
     border-radius: 12px;
-    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.14);
+    box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.72);
     font-size: 1rem;
     font-weight: 700;
   }
