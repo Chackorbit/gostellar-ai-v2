@@ -1,16 +1,8 @@
 (function () {
   var year = new Date().getFullYear()
 
-  /* Home marketing nav matches Figma Home frame */
-  var NAV_HOME = [
-    { key: 'how', label: 'How it works', href: 'index.html#how-it-works' },
-    { key: 'samples', label: 'Ad samples', href: 'creative-gallery.html' },
-    { key: 'results', label: 'Results', href: 'lucky-days.html' },
-    { key: 'pricing', label: 'Pricing', href: 'index.html#pricing' }
-  ]
-
-  /* Product pages use product nav from Figma product frames */
-  var NAV_PRODUCT = [
+  /* One site-wide nav on every page */
+  var NAV = [
     { key: 'home', label: 'Home', href: 'index.html' },
     { key: 'adtrace', label: 'AdTrace', href: 'adtrace.html' },
     { key: 'gapmap', label: 'Gap Map', href: 'gapmap.html' },
@@ -19,15 +11,10 @@
     { key: 'pricing', label: 'Pricing', href: 'index.html#pricing' }
   ]
 
-  function isHomePage() {
-    var file = (window.location.pathname.split('/').pop() || 'index.html').toLowerCase()
-    return file === '' || file === 'index.html'
-  }
-
   function currentKey() {
     var file = (window.location.pathname.split('/').pop() || 'index.html').toLowerCase()
     if (file === '' || file === 'index.html') {
-      return window.location.hash === '#pricing' ? 'pricing' : ''
+      return window.location.hash === '#pricing' ? 'pricing' : 'home'
     }
     if (file === 'adtrace.html') return 'adtrace'
     if (file === 'gapmap.html') return 'gapmap'
@@ -36,8 +23,8 @@
     return ''
   }
 
-  function navLinks(cls, active, items) {
-    return items.map(function (item) {
+  function navLinks(cls, active) {
+    return NAV.map(function (item) {
       var isActive = item.key === active && active !== ''
       return (
         '<a class="' + cls + (isActive ? ' is-active' : '') + '" href="' + item.href + '"' +
@@ -48,13 +35,12 @@
 
   function headerHTML() {
     var active = currentKey()
-    var items = isHomePage() ? NAV_HOME : NAV_PRODUCT
     return (
       '<header class="header" id="site-header">' +
       '  <div class="container header__inner">' +
       '    <a class="logo" href="index.html" aria-label="GoStellar AI home">GoStellar<span class="logo__ai">AI</span></a>' +
-      '    <nav class="header__nav' + (isHomePage() ? ' header__nav--home' : '') + '" aria-label="Primary">' +
-      navLinks('header__link', active, items) +
+      '    <nav class="header__nav" aria-label="Primary">' +
+      navLinks('header__link', active) +
       '    </nav>' +
       '    <div class="header__actions">' +
       '      <a class="btn btn--outline btn--sm header__demo" href="index.html#book-demo">Book a Demo</a>' +
@@ -64,7 +50,7 @@
       '    </div>' +
       '  </div>' +
       '  <div class="header__mobile">' +
-      navLinks('header__mobile-link', active, items) +
+      navLinks('header__mobile-link', active) +
       '    <a class="btn btn--lime btn--md" href="index.html#book-demo">Book a Demo</a>' +
       '  </div>' +
       '</header>'
