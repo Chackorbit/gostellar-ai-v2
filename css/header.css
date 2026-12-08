@@ -114,7 +114,7 @@
   }
 
   .header__nav {
-    gap: 47px;
+    gap: clamp(18px, 2.4vw, 47px);
   }
 
   .header__demo.btn {
@@ -127,17 +127,8 @@
   }
 }
 
+/* Collapse nav before it overflows mid-width viewports */
 @media (max-width: 1099px) {
-  .header__nav {
-    gap: 14px;
-  }
-
-  .header__link {
-    font-size: 0.82rem;
-  }
-}
-
-@media (max-width: 899px) {
   .header {
     position: sticky;
     background: #17161e;
@@ -148,10 +139,7 @@
     grid-template-columns: 1fr auto;
   }
 
-  .header__nav {
-    display: none;
-  }
-
+  .header__nav,
   .header__demo {
     display: none;
   }

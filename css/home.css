@@ -167,7 +167,7 @@
     padding: calc(var(--gs-header-h) + 114px) 0 0;
     min-height: 900px;
     box-sizing: border-box;
-    overflow: visible;
+    overflow: hidden;
   }
 
   .hero__grid {
@@ -274,19 +274,19 @@
   }
 }
 
-/* 1200–1439: same Figma phone stack & caption, scaled by viewport/1440 */
+/* 1200–1439: same Figma phone stack & caption, scaled by viewport/1440.
+ * Scale with (N / 1440 * 100vw) — never px * (100vw/1440), which is invalid. */
 @media (min-width: 1200px) and (max-width: 1439px) {
   .hero {
-    --hero-s: calc(100vw / 1440);
     padding: calc(var(--gs-header-h) + 80px) 0 0;
-    min-height: calc(900px * var(--hero-s));
-    overflow: visible;
+    min-height: calc(900 / 1440 * 100vw);
+    overflow: hidden;
   }
 
   .hero__grid {
     display: block;
     position: static;
-    min-height: calc(632px * var(--hero-s));
+    min-height: calc(632 / 1440 * 100vw);
   }
 
   .hero__copy {
@@ -344,10 +344,10 @@
 
   .hero__phones {
     position: absolute;
-    left: calc(50% - (720px - 813px) * var(--hero-s));
-    top: calc(348px * var(--hero-s));
-    width: calc(497px * var(--hero-s));
-    height: calc(484px * var(--hero-s));
+    left: calc(50% + 93 / 1440 * 100vw);
+    top: calc(348 / 1440 * 100vw);
+    width: calc(497 / 1440 * 100vw);
+    height: calc(484 / 1440 * 100vw);
     max-width: none;
     aspect-ratio: auto;
     margin: 0;
@@ -373,8 +373,8 @@
   }
 
   .hero__caption {
-    left: calc(50% - (720px - 141px) * var(--hero-s));
-    top: calc(819px * var(--hero-s));
+    left: calc(50% - 579 / 1440 * 100vw);
+    top: calc(819 / 1440 * 100vw);
     bottom: auto;
     font-size: 0.72rem;
     font-weight: 600;
