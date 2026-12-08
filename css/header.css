@@ -5,7 +5,8 @@
   right: 0;
   z-index: 50;
   height: var(--gs-header-h);
-  background: transparent;
+  /* Figma: solid #17161e bar — grid/glow from hero must not show through */
+  background: #17161e;
   border-bottom: none;
 }
 
@@ -89,9 +90,19 @@
   position: absolute;
   left: 0;
   right: 0;
-  bottom: 0;
+  /* Figma: 1px purple hairline just under the 80px bar (y≈82) */
+  top: 100%;
   height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(139, 131, 246, 0.72) 50%, transparent);
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(138, 130, 244, 0.25) 8%,
+    rgba(138, 130, 244, 0.85) 28%,
+    rgb(138, 130, 244) 50%,
+    rgba(138, 130, 244, 0.85) 72%,
+    rgba(138, 130, 244, 0.25) 92%,
+    transparent 100%
+  );
   pointer-events: none;
 }
 
@@ -129,8 +140,8 @@
 @media (max-width: 899px) {
   .header {
     position: sticky;
-    background: rgba(23, 22, 30, 0.92);
-    backdrop-filter: blur(12px);
+    background: #17161e;
+    backdrop-filter: none;
   }
 
   .header__inner {

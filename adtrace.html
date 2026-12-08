@@ -11,16 +11,16 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="css/global.css?v=6" />
-    <link rel="stylesheet" href="css/header.css?v=4" />
+    <link rel="stylesheet" href="css/header.css?v=5" />
     <link rel="stylesheet" href="css/footer.css?v=10" />
-    <link rel="stylesheet" href="css/product.css?v=7" />
-    <link rel="stylesheet" href="css/adtrace.css?v=38" />
+    <link rel="stylesheet" href="css/product.css?v=8" />
+    <link rel="stylesheet" href="css/adtrace.css?v=41" />
   </head>
-  <body class="pd">
+  <body class="pd page-adtrace">
     <div id="header-mount"></div>
     <main>
       <!-- Hero -->
@@ -44,85 +44,448 @@
         </div>
 
         <div class="container">
-          <div class="at-mock at-mock--figma" aria-label="AdTrace workspace preview">
-            <img
-              class="at-mock__shot"
-              src="assets/images/figma/adtrace-hero-mock.png?v=3"
-              alt="AdTrace creative library, audit overview and longest-running ads chart"
-              width="1260"
-              height="510"
-              fetchpriority="high"
-            />
+          <div class="at-mock" aria-label="AdTrace workspace preview">
+            <div class="at-report">
+              <span class="at-report__tag">Research report</span>
+              <h3>Audit overview</h3>
+              <div class="at-report__stat">
+                <strong>10</strong>
+                <span>Swipe board ads</span>
+                <i class="at-report__bars" aria-hidden="true"></i>
+              </div>
+              <div class="at-report__stat at-report__stat--lime">
+                <strong>5</strong>
+                <span>Creative briefs</span>
+                <i class="at-report__bars" aria-hidden="true"></i>
+              </div>
+              <span class="at-report__link">View research report ↗</span>
+            </div>
+
+            <div class="at-window">
+              <div class="at-window__bar">
+                <span class="at-window__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <b>ADTRACE</b>
+                <span>Creative workspace</span>
+              </div>
+              <div class="at-window__body">
+                <aside class="at-side" aria-hidden="true">
+                  <div class="at-side__brand"><i>AI</i>GOSTELLAR</div>
+                  <div class="at-side__group">Research</div>
+                  <div class="at-side__item">Overview</div>
+                  <div class="at-side__item">Competitor ads</div>
+                  <div class="at-side__item">Run time</div>
+                  <div class="at-side__item">Swipe board<em>10</em></div>
+                  <div class="at-side__group">Production</div>
+                  <div class="at-side__item">Creative briefs<em>5</em></div>
+                  <div class="at-side__item is-active">Creative library</div>
+                </aside>
+                <div class="at-lib">
+                  <div class="at-lib__head">
+                    <div>
+                      <h3>Creative library</h3>
+                      <p>Ads created from the briefs.</p>
+                    </div>
+                    <span class="at-lib__share">Share report ↗</span>
+                  </div>
+                  <div class="at-lib__filters" aria-hidden="true">
+                    <span>Lucky Days ⌄</span>
+                    <span>All formats ⌄</span>
+                    <small>8 shown</small>
+                  </div>
+                  <div class="at-lib__grid">
+                    <div class="at-creative">
+                      <img src="assets/images/figma/04_img_1ee0_27ba_6a93eaee4c35b8c9f690244681e1fa03.png" alt="Lucky Days creative: Play. Score. Cash Out." />
+                      <span>Candy or thunder?</span>
+                    </div>
+                    <div class="at-creative">
+                      <img src="assets/images/figma/24_img_5450_ffac_0a2ab627b356d4a09ab77363f17b8df4.png" alt="Lucky Days creative: slot reels" />
+                      <span>Roulette</span>
+                    </div>
+                    <div class="at-creative">
+                      <img src="assets/images/figma/22_img_b8d8_fd43_a550d74927719ed29b9356af4b30f1fc.png" alt="Lucky Days creative: playing cards" />
+                      <span>Shuffle up and deal</span>
+                    </div>
+                    <div class="at-creative">
+                      <img src="assets/images/figma/20_img_a7ed_a836_f740b64cdc3e0bc775c3f45b118a5926.png" alt="Lucky Days creative: you can almost hear this" />
+                      <span>That slot feeling</span>
+                    </div>
+                    <div class="at-creative">
+                      <img src="assets/images/figma/21_img_26e5_f4f0_bc62886295088b82eea4a5e222658b61.png" alt="Lucky Days creative: live now" />
+                      <span>Live now</span>
+                    </div>
+                    <div class="at-creative">
+                      <img src="assets/images/figma/23_img_6684_0bda_4bead2eda0e345d828f652d93e6ab052.png" alt="Lucky Days creative: whenever you’re ready" />
+                      <span>Whenever you’re ready</span>
+                    </div>
+                    <div class="at-creative">
+                      <img src="assets/images/figma/11_img_5bb5_bba8_987491acd924d9137ca696d9df65bd80.png" alt="Lucky Days creative: shattered glass slots" />
+                      <span>Break the glass</span>
+                    </div>
+                    <div class="at-creative">
+                      <img src="assets/images/figma/17_img_8f85_6060_873c47d4cc66c9c7e590d645178a6d04.png" alt="Lucky Days creative: app showcase" />
+                      <span>All games, one app</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="at-keeps">
+              <span class="at-keeps__tag">Competitor ads</span>
+              <h3>What keeps running.</h3>
+              <p>Days live for the five longest-running ads</p>
+              <div class="at-keeps__chart" aria-hidden="true">
+                <div class="at-keeps__bars">
+                  <i style="--h:100%"><span>538</span></i>
+                  <i style="--h:25%"><span>133</span></i>
+                  <i style="--h:22%"><span>119</span></i>
+                  <i style="--h:17%"><span>91</span></i>
+                  <i style="--h:12%"><span>64</span></i>
+                </div>
+                <div class="at-keeps__thumbs">
+                  <img src="assets/images/figma/20_img_a7ed_a836_f740b64cdc3e0bc775c3f45b118a5926.png" alt="" />
+                  <img src="assets/images/figma/21_img_26e5_f4f0_bc62886295088b82eea4a5e222658b61.png" alt="" />
+                  <img src="assets/images/figma/22_img_b8d8_fd43_a550d74927719ed29b9356af4b30f1fc.png" alt="" />
+                  <img src="assets/images/figma/04_img_1ee0_27ba_6a93eaee4c35b8c9f690244681e1fa03.png" alt="" />
+                  <img src="assets/images/figma/23_img_6684_0bda_4bead2eda0e345d828f652d93e6ab052.png" alt="" />
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
       <!-- 01 How AdTrace works -->
       <section class="pd-section" id="how-it-works">
-        <div class="container container--figma">
-          <img class="at-figma-shot" src="assets/images/figma/at-sec-how.png?v=2" alt="#how-it-works" width="1440" height="885" loading="eager" />
+        <div class="container">
+          <div class="pd-section__head">
+            <span class="pd-eyebrow">01 · How the AI works</span>
+            <h2 class="pd-h2">Trace. Rank.<br /><em>Make what’s next.</em></h2>
+            <p class="pd-lede">
+              Every month AdTrace re-reads your competitors’ Meta ads and turns what it finds into
+              a swipe board and creative briefs your team can produce straight away.
+            </p>
+          </div>
+          <div class="pd-steps">
+            <article class="pd-step pd-step--indigo">
+              <span class="pd-step__num">01</span>
+              <h3 class="pd-step__label">AI traces</h3>
+              <p>
+                AI collects every creative your competitors run on Meta, then reads
+                <b>what each one shows, says and offers</b> and where it sends people.
+              </p>
+            </article>
+            <article class="pd-step pd-step--dark">
+              <span class="pd-step__num">02</span>
+              <h3 class="pd-step__label">AI ranks</h3>
+              <p>
+                We track days live for every ad.
+                <b>Ads that keep running</b> are the ones competitors keep paying for, so they
+                count for more.
+              </p>
+            </article>
+            <article class="pd-step pd-step--lime">
+              <span class="pd-step__num">03</span>
+              <h3 class="pd-step__label">We brief</h3>
+              <p>
+                Winning patterns go on a swipe board and become
+                <b>creative briefs for what to make next,</b> ready for production.
+              </p>
+            </article>
+          </div>
+          <div class="pd-strip">
+            <h3>See what your competitors keep running.</h3>
+            <div class="pd-strip__actions">
+              <a class="btn btn--indigo btn--md pd-btn-chev" href="index.html#book-demo">Start AdTrace</a>
+              <a class="btn btn--outline btn--md" href="index.html#book-demo">Book a Demo</a>
+            </div>
+          </div>
         </div>
       </section>
 
       <!-- 02 What you get -->
       <section class="pd-section pd-section--paper" id="what-you-get">
-        <div class="container container--figma">
-          <img class="at-figma-shot" src="assets/images/figma/at-sec-what.png?v=2" alt="#what-you-get" width="1440" height="1780" loading="eager" />
+        <div class="container">
+          <div class="pd-section__head">
+            <span class="pd-eyebrow">02 · What you get</span>
+            <h2 class="pd-h2">Every competitor ad,<br /><em>read and explained.</em></h2>
+            <p class="pd-lede at-chapters__lede">
+              Ten chapters, from the whole market down to one brief.
+              <span class="at-chapters__chip">Refreshed every month.</span>
+            </p>
+          </div>
+          <div class="at-chapters">
+            <article class="at-chapter">
+              <header><span>01</span><h3>The market</h3></header>
+              <ul>
+                <li>Who runs ads</li>
+                <li>Ad formats</li>
+                <li>Where they run</li>
+              </ul>
+            </article>
+            <article class="at-chapter">
+              <header><span>02</span><h3>What has lasted</h3></header>
+              <ul>
+                <li>The shortlist: each brand’s longest-running creative</li>
+                <li>Run time per creative, by brand</li>
+              </ul>
+              <p class="at-chapter__note">
+                Run time is our measure. Ad libraries show no spend or results. So we use run time —
+                how long an ad stays live — as the closest public signal of what keeps working.
+              </p>
+            </article>
+            <article class="at-chapter">
+              <header><span>03</span><h3>Creative anatomy</h3></header>
+              <ul>
+                <li>Opening hook × run so far</li>
+                <li>Video vs static</li>
+                <li>Video length &amp; format</li>
+                <li>The first 5 seconds of the video</li>
+                <li>What they show</li>
+                <li>Hook and copy trends</li>
+              </ul>
+            </article>
+          </div>
         </div>
       </section>
 
       <!-- 03 The market sample -->
       <section class="pd-section" id="the-market">
-        <div class="container container--figma">
-          <img class="at-figma-shot" src="assets/images/figma/at-sec-market.png?v=2" alt="#the-market" width="1440" height="1161" loading="eager" />
-        </div>
-      </section>
-
-      <!-- 04 What has lasted -->
-      <section class="pd-section pd-section--paper" id="insights">
-        <div class="container container--figma">
-          <img class="at-figma-shot" src="assets/images/figma/at-sec-insights.png?v=2" alt="#insights" width="1440" height="1670" loading="eager" />
-        </div>
-      </section>
-
-      <!-- 05 Creative anatomy -->
-      <section class="pd-section" id="creative-anatomy">
-        <div class="container container--figma">
-          <img class="at-figma-shot" src="assets/images/figma/at-sec-anatomy.png?v=2" alt="#creative-anatomy" width="1440" height="1968" loading="eager" />
-        </div>
-      </section>
-
-      <!-- 06 What to make next -->
-      <section class="pd-section pd-section--paper at-briefs" id="briefs">
-        <div class="container container--figma">
-          <img class="at-figma-shot" src="assets/images/figma/at-sec-briefs.png?v=2" alt="#briefs" width="1440" height="1002" loading="eager" />
-        </div>
-      </section>
-
-      <div class="at-structure">
         <div class="container">
-          <p class="at-structure__title">Winning video structure · Creator-style · 9:16 · 20–25 s</p>
-          <ol class="at-structure__steps">
-            <li><strong>0–3 s</strong><p>An adult actor asks one everyday question to camera. Subtitles on.</p></li>
-            <li><strong>3–10 s</strong><p>One thing that is true of the brand, shown on screen.</p></li>
-            <li><strong>10–20 s</strong><p>A few seconds of the product as proof.</p></li>
-            <li><strong>20–25 s</strong><p>One call to action, spoken and on screen.</p></li>
-            <li><strong>End card</strong><p>Safer-gambling message and age line.</p></li>
-          </ol>
-        </div>
-      </div>
-
-      <!-- 05 What to run -->
-      <section class="pd-section" id="creative-library">
-        <div class="container container--figma">
-          <img class="at-figma-shot" src="assets/images/figma/at-sec-library.png?v=2" alt="#creative-library" width="1440" height="1332" loading="eager" />
+          <div class="pd-section__head">
+            <span class="pd-eyebrow">03 · The market</span>
+            <h2 class="pd-h2">Who <em>runs what.</em></h2>
+          </div>
+          <div class="at-market">
+            <article class="at-market__card">
+              <h3>Share of casino ads</h3>
+              <div class="at-bars">
+                <div class="at-bar"><span>Operator C</span><i style="--w: 100%"></i><b>218 · 48%</b></div>
+                <div class="at-bar"><span>Operator A</span><i style="--w: 48%"></i><b>105 · 23%</b></div>
+                <div class="at-bar"><span>Operator B</span><i style="--w: 34%"></i><b>74 · 16%</b></div>
+                <div class="at-bar"><span>Operator D</span><i style="--w: 14%"></i><b>30 · 7%</b></div>
+                <div class="at-bar"><span>Operator E</span><i style="--w: 10%"></i><b>23 · 5%</b></div>
+              </div>
+              <p class="at-market__foot">One operator runs nearly half of all ads.</p>
+            </article>
+            <article class="at-market__card">
+              <h3>Ad formats</h3>
+              <div class="at-bars at-bars--dark">
+                <div class="at-bar"><span>Dynamic</span><i style="--w: 100%"></i><b>77%</b></div>
+                <div class="at-bar"><span>Single video</span><i style="--w: 26%"></i><b>20%</b></div>
+                <div class="at-bar"><span>Single image</span><i style="--w: 6%"></i><b>3%</b></div>
+              </div>
+              <p class="at-market__foot">Dynamic ads let Meta mix images, videos and texts.</p>
+            </article>
+          </div>
+          <h3 class="at-tone__title">Tone: where the room is</h3>
+          <div class="at-tone">
+            <article class="at-tone__card">
+              <strong>60.5%</strong><span>Trust</span><em>Crowded</em>
+            </article>
+            <article class="at-tone__card">
+              <strong>34.8%</strong><span>Fun</span><em>Crowded</em>
+            </article>
+            <article class="at-tone__card at-tone__card--lime">
+              <strong>4.0%</strong><span>Premium</span><em>Thin · one brand</em>
+            </article>
+            <article class="at-tone__card at-tone__card--lime">
+              <strong>0.4%</strong><span>Community</span><em>Almost empty</em>
+            </article>
+          </div>
         </div>
       </section>
 
-      <!-- Pricing -->
-      <section class="pd-cta at-price" id="price">
-        <div class="container container--figma">
-          <img class="at-figma-shot" src="assets/images/figma/at-sec-price.png?v=2" alt="#price" width="1440" height="727" loading="eager" />
+      <!-- 04 Sample insights -->
+      <section class="pd-section pd-section--paper" id="insights">
+        <div class="container">
+          <div class="pd-section__head">
+            <span class="pd-eyebrow">04 · Sample insights</span>
+            <h2 class="pd-h2">What keeps <em>running.</em></h2>
+            <p class="pd-lede">Sample run · Lucky Days · iGaming. Days live for the five longest-running competitor ads.</p>
+          </div>
+
+          <div class="at-insights">
+            <article class="at-runtime">
+              <h3>Run time · days live</h3>
+              <div class="at-runtime__list">
+                <div class="at-run">
+                  <img src="assets/images/figma/04_img_1ee0_27ba_6a93eaee4c35b8c9f690244681e1fa03.png" alt="" />
+                  <div>
+                    <div class="at-run__name">Withdrawal speed promise <small>Static</small></div>
+                    <div class="at-run__bar"><i style="--w: 100%"></i></div>
+                  </div>
+                  <strong>142<small>days</small></strong>
+                </div>
+                <div class="at-run">
+                  <img src="assets/images/figma/21_img_26e5_f4f0_bc62886295088b82eea4a5e222658b61.png" alt="" />
+                  <div>
+                    <div class="at-run__name">Live dealer invitation <small>Video</small></div>
+                    <div class="at-run__bar"><i style="--w: 83%"></i></div>
+                  </div>
+                  <strong>118<small>days</small></strong>
+                </div>
+                <div class="at-run">
+                  <img src="assets/images/figma/22_img_b8d8_fd43_a550d74927719ed29b9356af4b30f1fc.png" alt="" />
+                  <div>
+                    <div class="at-run__name">Table games, licensed &amp; secure <small>Static</small></div>
+                    <div class="at-run__bar"><i style="--w: 68%"></i></div>
+                  </div>
+                  <strong>97<small>days</small></strong>
+                </div>
+                <div class="at-run">
+                  <img src="assets/images/figma/20_img_a7ed_a836_f740b64cdc3e0bc775c3f45b118a5926.png" alt="" />
+                  <div>
+                    <div class="at-run__name">Slot sound hook <small>Video</small></div>
+                    <div class="at-run__bar"><i style="--w: 59%"></i></div>
+                  </div>
+                  <strong>84<small>days</small></strong>
+                </div>
+                <div class="at-run">
+                  <img src="assets/images/figma/23_img_6684_0bda_4bead2eda0e345d828f652d93e6ab052.png" alt="" />
+                  <div>
+                    <div class="at-run__name">Mobile app showcase <small>Carousel</small></div>
+                    <div class="at-run__bar"><i style="--w: 50%"></i></div>
+                  </div>
+                  <strong>71<small>days</small></strong>
+                </div>
+              </div>
+            </article>
+
+            <div class="at-facts">
+              <article class="at-fact at-fact--indigo">
+                <h3>Pattern</h3>
+                <strong>4 of 5</strong>
+                <p>longest-running ads lead with one clear promise instead of a game or bonus list.</p>
+              </article>
+              <article class="at-fact at-fact--dark">
+                <h3>Cadence</h3>
+                <strong>Monthly</strong>
+                <p>A fresh audit, swipe board and creative briefs land in your inbox every month.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="pd-banner" role="note">
+            <span>Competitor ads</span><i aria-hidden="true">•</i>
+            <span>Run time</span><i aria-hidden="true">•</i>
+            <span>Swipe board</span><i aria-hidden="true">•</i>
+            <span>Creative briefs</span>
+          </div>
+          <p class="pd-note">
+            <strong>Why it matters.</strong> An ad that keeps running is an ad that keeps paying
+            off. Run time is the closest public signal of what works.
+          </p>
+        </div>
+      </section>
+
+      <!-- 03 Deliverables -->
+      <section class="pd-section" id="deliverables">
+        <div class="container">
+          <div class="pd-section__head">
+            <span class="pd-eyebrow">05 · Deliverables</span>
+            <h2 class="pd-h2">Reports, boards <em>and briefs.</em></h2>
+            <p class="pd-lede">
+              Every AdTrace cycle lands as a research pack your team can brief from — not a slide
+              dump that dies in a folder.
+            </p>
+          </div>
+          <div class="at-deliver">
+            <article class="at-deliver__card">
+              <span class="at-deliver__num">07</span>
+              <h3>Brand by brand</h3>
+              <ul>
+                <li>Creative analysis per brand</li>
+                <li>Creative swipe board</li>
+                <li>Creative library: every ad stored, even after it stops</li>
+              </ul>
+            </article>
+            <article class="at-deliver__card">
+              <span class="at-deliver__num">08</span>
+              <h3>Compliance phrasing radar</h3>
+              <ul>
+                <li>Age and safer-gambling lines seen, by brand</li>
+                <li>Claims to check before your ads go live</li>
+              </ul>
+            </article>
+            <article class="at-deliver__card">
+              <span class="at-deliver__num">09</span>
+              <h3>What’s in it for your brand</h3>
+              <ul>
+                <li>Five briefs, each tied to its evidence</li>
+                <li>A caveat and a test for every brief</li>
+                <li>A brief template your team can reuse</li>
+              </ul>
+            </article>
+          </div>
+          <div class="at-create">
+            <div>
+              <h3>
+                <em>10.</em> Ad creation: <span>then we make the ads</span>
+              </h3>
+              <p>
+                The briefs go straight to production. We create video, static and social ads from
+                them, in 9:16, 1:1 and every placement, ready for your team to launch.
+              </p>
+            </div>
+            <div class="at-create__actions">
+              <a class="btn btn--indigo btn--md pd-btn-chev" href="index.html#book-demo">Order creatives</a>
+              <a class="btn btn--lime btn--md" href="creative-gallery.html">See the gallery</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04 Creative output -->
+      <section class="pd-section pd-section--dark" id="creative-library">
+        <div class="container">
+          <div class="at-gallery-head">
+            <div>
+              <span class="pd-eyebrow pd-eyebrow--lime">06 · From brief to creative</span>
+              <h2 class="pd-h2 pd-h2--light">Briefs become <em>finished ads.</em></h2>
+            </div>
+            <a class="btn btn--outline btn--md" href="creative-gallery.html">See creative gallery</a>
+          </div>
+          <div class="at-gallery">
+            <figure class="at-tile">
+              <img src="assets/images/figma/14_img_4ec1_c86c_fe1211dba9e374fd51a19f620ea10a7c.png" alt="Lucky Days creative with white tiger" />
+              <span>Brief 01 · Trust</span>
+            </figure>
+            <figure class="at-tile">
+              <img src="assets/images/figma/15_img_e91f_4412_1dcaee8bb93a2d4d59e62ce3b5c62c1e.png" alt="Lucky Days creative with bison" />
+              <span>Brief 02 · Casino-first</span>
+            </figure>
+            <figure class="at-tile">
+              <img src="assets/images/figma/16_img_add0_d4e6_aa3b1efccc7a4bce412bab37820b4842.png" alt="Lucky Days creative with tiger" />
+              <span>Brief 03 · Fast payouts</span>
+            </figure>
+            <figure class="at-tile">
+              <img src="assets/images/figma/17_img_8f85_6060_873c47d4cc66c9c7e590d645178a6d04.png" alt="Lucky Days app creative" />
+              <span>Brief 04 · App</span>
+            </figure>
+            <figure class="at-tile">
+              <img src="assets/images/figma/11_img_5bb5_bba8_987491acd924d9137ca696d9df65bd80.png" alt="Lucky Days slot creative" />
+              <span>Brief 05 · Slots</span>
+            </figure>
+            <figure class="at-tile">
+              <img src="assets/images/figma/22_img_b8d8_fd43_a550d74927719ed29b9356af4b30f1fc.png" alt="Lucky Days card table creative" />
+              <span>Brief 06 · Tables</span>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Closing CTA -->
+      <section class="pd-final">
+        <div class="container pd-final__inner">
+          <div>
+            <h2>Know what to make <em>before</em> you brief.</h2>
+            <p>Start AdTrace: monthly competitor ad audits, a swipe board and creative briefs.</p>
+          </div>
+          <div class="pd-final__actions">
+            <a class="btn btn--lime btn--md pd-btn-chev" href="index.html#book-demo">Start AdTrace</a>
+            <a class="btn btn--outline btn--md" href="index.html#book-demo">Book a demo</a>
+          </div>
         </div>
       </section>
     </main>

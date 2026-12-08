@@ -15,9 +15,9 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="css/global.css?v=6" />
-    <link rel="stylesheet" href="css/header.css?v=4" />
+    <link rel="stylesheet" href="css/header.css?v=5" />
     <link rel="stylesheet" href="css/footer.css?v=10" />
-    <link rel="stylesheet" href="css/home.css?v=50" />
+    <link rel="stylesheet" href="css/home.css?v=66" />
   </head>
   <body class="page-home">
     <div id="header-mount"></div>
@@ -41,15 +41,19 @@
             </div>
           </div>
 
+          <div class="hero__visual" aria-hidden="true">
+            <div class="hero__phones">
+              <img
+                class="hero__phones-cluster"
+                src="assets/images/hero/phones-cluster.png?v=20"
+                alt=""
+                width="510"
+                height="440"
+                fetchpriority="high"
+              />
+            </div>
+          </div>
         </div>
-        <img
-          class="hero__phones"
-          src="assets/images/figma/home-hero-phones.png?v=7"
-          alt="Lucky Days ad creatives: video with cat, slots creative, and tiger lifestyle ad"
-          width="484"
-          height="410"
-          fetchpriority="high"
-        />
         <p class="hero__caption">ADS WE MADE · EACH BUILT ON ONE CUSTOMER THEME</p>
       </section>
 
@@ -74,73 +78,422 @@
       </section>
 
       <section class="how" id="how-it-works">
-        <div class="container container--figma">
-          <img class="home-figma-shot" src="assets/images/figma/home-sec-how-it-works.png?v=2" alt="#how-it-works" width="1440" height="1083" loading="eager" />
+        <div class="container">
+          <p class="how__kicker">01 · HOW IT WORKS</p>
+          <h2 class="how__title">
+            <span class="how__title-line">CUSTOMER SIGNALS IN.</span>
+            <span class="how__title-line how__title-line--accent">WINNING ADS OUT.</span>
+          </h2>
+          <p class="how__lead">
+            AI reads both sides of your market with equal weight. The opportunity shows up where
+            they meet.
+          </p>
+
+          <div class="how__cards">
+            <article class="how__card how__card--light">
+              <h3>CUSTOMER INSIGHTS</h3>
+              <p class="how__desc">What customers need, fear and want, in their own words.</p>
+              <div class="how__block">
+                <p class="how__label">
+                  <span class="how__label-icon" data-icon="icon-sparkle" data-icon-size="16" aria-hidden="true"></span>
+                  AI Reads
+                </p>
+                <ul class="how__pills">
+                  <li>
+                    <span data-icon="brand-youtube" data-icon-size="20" aria-hidden="true"></span>
+                    Youtube
+                  </li>
+                  <li>
+                    <span data-icon="brand-google" data-icon-size="20" aria-hidden="true"></span>
+                    Google
+                  </li>
+                  <li>
+                    <span data-icon="brand-reddit" data-icon-size="20" aria-hidden="true"></span>
+                    Reddit threads
+                  </li>
+                  <li>
+                    <span data-icon="brand-social" data-icon-size="20" aria-hidden="true"></span>
+                    Social comments
+                  </li>
+                  <li>
+                    <span data-icon="brand-amazon" data-icon-size="20" aria-hidden="true"></span>
+                    Amazon reviews
+                  </li>
+                </ul>
+              </div>
+              <div class="how__block">
+                <p class="how__label how__label--chart">
+                  <span class="how__label-icon" data-icon="icon-chart" data-icon-size="16" aria-hidden="true"></span>
+                  AI Analyses
+                </p>
+                <ul class="how__pills how__pills--checks">
+                  <li><span class="chk" data-icon="icon-check-lime" data-icon-size="14" aria-hidden="true"></span>Pain points</li>
+                  <li><span class="chk" data-icon="icon-check-lime" data-icon-size="14" aria-hidden="true"></span>Desires</li>
+                  <li><span class="chk" data-icon="icon-check-lime" data-icon-size="14" aria-hidden="true"></span>Objections</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="how__card how__card--lime">
+              <h3>WHAT CUSTOMERS WANT. WHAT COMPETITORS MISS</h3>
+              <div class="how__chart">
+                <span class="how__axis-y">CUSTOMER INTEREST</span>
+                <div class="how__matrix" aria-hidden="true">
+                  <div class="how__cell how__cell--hot">
+                    <span class="how__cell-icon" data-icon="matrix-opportunity" data-icon-size="24"></span>
+                    <span>OPPORTUNITY</span>
+                  </div>
+                  <div class="how__cell">
+                    <span class="how__cell-icon" data-icon="matrix-crowded" data-icon-size="24"></span>
+                    <span>CROWDED</span>
+                  </div>
+                  <div class="how__cell">
+                    <span class="how__cell-icon" data-icon="matrix-niche" data-icon-size="24"></span>
+                    <span>NICHE</span>
+                  </div>
+                  <div class="how__cell">
+                    <span class="how__cell-icon" data-icon="matrix-ignore" data-icon-size="24"></span>
+                    <span>IGNORE</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="how__card how__card--dark">
+              <h3>COMPETITOR INSIGHTS</h3>
+              <p class="how__desc">What competitors say, which formats they use and where they're over-used.</p>
+              <div class="how__block">
+                <p class="how__label">
+                  <span class="how__label-icon" data-icon="icon-sparkle" data-icon-size="16" aria-hidden="true"></span>
+                  AI Reads
+                </p>
+                <div class="how__terminal">
+                  <span>COMPETITOR ADS:</span>
+                  <span>VISUAL, AUDIO, ON-SCREEN TEXT</span>
+                </div>
+              </div>
+              <div class="how__block">
+                <p class="how__label how__label--chart">
+                  <span class="how__label-icon" data-icon="icon-chart" data-icon-size="16" aria-hidden="true"></span>
+                  AI Analyses
+                </p>
+                <ul class="how__pills how__pills--checks">
+                  <li><span class="chk" data-icon="icon-check-lime" data-icon-size="14" aria-hidden="true"></span>Messaging themes</li>
+                  <li><span class="chk" data-icon="icon-check-lime" data-icon-size="14" aria-hidden="true"></span>Hooks &amp; CTAs</li>
+                </ul>
+              </div>
+            </article>
+          </div>
         </div>
       </section>
 
       <section class="bridge" aria-label="Product bridge">
-        <div class="container container--figma">
-          <img class="home-figma-shot" src="assets/images/figma/home-sec-bridge.png?v=2" alt="bridge" width="1440" height="1625" loading="eager" />
+        <div class="container">
+          <div class="bridge__banner">
+            <h2 class="bridge__title">
+              UNCOVER THE GAP.
+              <span>BUILD THE HOOK.</span>
+              TEST THE OPPORTUNITY.
+            </h2>
+            <a class="btn btn--purple btn--md" href="gapmap.html">Find Customer Pain Points</a>
+          </div>
+
+          <div class="bridge__cards">
+            <article class="bridge-card">
+              <header class="bridge-card__head">DEMAND INTELLIGENCE</header>
+              <div class="bridge-card__body">
+                <h3><span class="bridge-card__a">GAP</span> MAP</h3>
+                <p class="bridge-card__lead">
+                  Find What the Market Wants — and Competitors Overlook.
+                </p>
+                <p class="bridge-card__text">
+                  Uncover unmet customer needs, messaging gaps, and differentiated positioning
+                  opportunities.
+                </p>
+                <a class="btn btn--purple btn--sm" href="gapmap.html"
+                  >Explore GapMap <span aria-hidden="true">›</span></a
+                >
+              </div>
+            </article>
+
+            <article class="bridge-card">
+              <header class="bridge-card__head">COMPETITIVE INTELLIGENCE</header>
+              <div class="bridge-card__body">
+                <h3>AD<span class="bridge-card__a">TRACE</span></h3>
+                <p class="bridge-card__lead">
+                  See What Competitors Run — and What They Keep Running.
+                </p>
+                <p class="bridge-card__text">
+                  Analyze advertising patterns, creative hooks, campaign longevity, and emerging
+                  competitive approaches.
+                </p>
+                <a class="btn btn--purple btn--sm" href="adtrace.html"
+                  >Explore AdTrace <span aria-hidden="true">›</span></a
+                >
+              </div>
+            </article>
+          </div>
         </div>
       </section>
 
       <section class="case-spot" aria-label="Lucky Days case study highlight">
-        <div class="container container--figma">
-          <img class="home-figma-shot" src="assets/images/figma/home-sec-case-spot.png?v=2" alt="case-spot" width="1440" height="918" loading="eager" />
+        <div class="container case-spot__grid">
+          <div class="case-spot__visual">
+            <div class="case-spot__float" aria-hidden="true">
+              <span>Ad Impressions</span>
+              <strong>2.4M <em>+18.4%</em></strong>
+              <div class="case-spot__bars"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+            <div class="case-spot__phone">
+              <img
+                src="assets/images/figma/24_img_5450_ffac_0a2ab627b356d4a09ab77363f17b8df4.png"
+                alt="Lucky Days ad creative on a phone"
+              />
+            </div>
+          </div>
+          <div class="case-spot__copy">
+            <p>
+              Figures are examples from one of our client projects: We analysed 11,000+ customer
+              comments and 500+ competitor ads, found the high-opportunity themes and delivered a
+              new set of ads.
+            </p>
+            <div class="case-spot__stats">
+              <div><strong>+30%</strong><span>Higher click-through rate</span></div>
+              <div><strong>50%</strong><span>Lower production costs</span></div>
+              <div><strong>2.5x</strong><span>Faster ad delivery</span></div>
+            </div>
+            <h2 class="case-spot__label">Lucky Days study</h2>
+            <blockquote class="case-spot__quote">
+              “GoStellarAI gave us clear, customer-backed insights we hadn’t seen before, and
+              delivered high-performing ads in record time.”
+            </blockquote>
+            <p class="case-spot__attr">MARKETING TEAM · LUCKY DAYS</p>
+            <a class="btn btn--purple btn--md" href="lucky-days.html"
+              >Read the Full Case Study <span aria-hidden="true">›</span></a
+            >
+          </div>
+        </div>
+        <div class="marquee" aria-hidden="true">
+          <div class="marquee__track">
+            <span>GoStellarAI</span><span>GoStellarAI</span><span>GoStellarAI</span
+            ><span>GoStellarAI</span><span>GoStellarAI</span><span>GoStellarAI</span
+            ><span>GoStellarAI</span><span>GoStellarAI</span>
+          </div>
+        </div>
+        <div class="container">
+          <p class="solutions-kicker">03 · INSIDE THE SOLUTIONS · IGAMING SAMPLE RUNS</p>
         </div>
       </section>
 
       <section class="gap" id="gapmap">
-        <div class="container container--figma">
-          <img class="home-figma-shot" src="assets/images/figma/home-sec-gapmap.png?v=2" alt="#gapmap" width="1440" height="1063" loading="eager" />
+        <div class="container">
+          <div class="sec-head">
+            <div class="sec-head__main">
+              <h2 class="sec-title">
+                <span class="sec-title__a">THE GAP</span><span class="sec-title__b">MAP.</span>
+                <small class="sec-title__tag">WHAT CUSTOMERS WANT</small>
+              </h2>
+              <p class="sec-sub">See what customers are asking for and competitors are missing.</p>
+              <p class="sec-body">
+                <strong>Figures are examples from one of our client projects:</strong>
+                11,469 comments read against 584 competitor ads from 7 competitors. Every theme
+                scored, then turned into hooks.
+              </p>
+            </div>
+            <a class="btn btn--purple btn--md sec-head__cta" href="gapmap.html"
+              >Explore The Gap Map <span aria-hidden="true">›</span></a
+            >
+          </div>
+
+          <div class="gap__grid">
+            <div class="gap__themes">
+              <article class="theme">
+                <h3 class="theme__title">NO CATCH.<br />READ IT IN ONE LINE.</h3>
+                <p class="theme__quote">“Is this actually legit, or is there a catch?”</p>
+                <div class="theme__score">
+                  <span class="theme__bar" style="--w: 87%"><i></i></span>
+                  <strong>8.74</strong>
+                </div>
+              </article>
+              <article class="theme">
+                <h3 class="theme__title">TRY IT FIRST.<br />DECIDE LATER.</h3>
+                <p class="theme__quote">“Is there a free trial so I can test it first?”</p>
+                <div class="theme__score">
+                  <span class="theme__bar" style="--w: 78%"><i></i></span>
+                  <strong>7.78</strong>
+                </div>
+              </article>
+              <article class="theme">
+                <h3 class="theme__title">SKIP THE SEARCH.<br />GET YOUR FAVOURITE.</h3>
+                <p class="theme__quote">“I just want my usual one.”</p>
+                <div class="theme__score">
+                  <span class="theme__bar" style="--w: 77%"><i></i></span>
+                  <strong>7.74</strong>
+                </div>
+              </article>
+            </div>
+
+            <div class="omap" role="img" aria-label="Opportunity map: customer demand versus competitor saturation across 20 themes">
+              <div class="omap__top">
+                <h3>OPPORTUNITY MAP</h3>
+                <span>20 THEMES · IGAMING</span>
+              </div>
+              <div class="omap__plot">
+                <span class="omap__y">CUSTOMER DEMAND</span>
+                <span class="omap__x">COMPETITOR SATURATION</span>
+                <div class="omap__area">
+                  <div class="omap__zone"></div>
+                  <span class="dot dot--hot" style="left: 11%; top: 17%">1</span>
+                  <span class="dot dot--hot" style="left: 36%; top: 30%">2</span>
+                  <span class="dot dot--hot" style="left: 3%; top: 33%">3</span>
+
+                  <span class="dot dot--b dot--purple" style="left: 23%; top: 53%; --s: 14px"></span>
+                  <span class="dot dot--b dot--purple" style="left: 3%; top: 63%; --s: 8px"></span>
+                  <span class="dot dot--b" style="left: 79%; top: 49%; --s: 14px"></span>
+                  <span class="dot dot--b" style="left: 95%; top: 54%; --s: 12px"></span>
+                  <span class="dot dot--b" style="left: 56%; top: 62%; --s: 20px"></span>
+                  <span class="dot dot--b" style="left: 31%; top: 72%; --s: 22px"></span>
+                  <span class="dot dot--b" style="left: 8%; top: 84%; --s: 12px"></span>
+                  <span class="dot dot--b" style="left: 73%; top: 82%; --s: 26px"></span>
+                  <span class="dot dot--b" style="left: 93%; top: 77%; --s: 14px"></span>
+                  <span class="dot dot--b" style="left: 51%; top: 93%; --s: 8px"></span>
+
+                  <div class="omap__card">
+                    <p>Trust, no hidden catches</p>
+                    <dl>
+                      <div><dt>Demand</dt><dd>9.43</dd></div>
+                      <div><dt>Saturation</dt><dd>0.07</dd></div>
+                      <div class="omap__gap"><dt>Gap score</dt><dd>8.74</dd></div>
+                    </dl>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="why">
+            <p class="why__kicker">WHY IT MATTERS</p>
+            <p class="why__title">Ads must match how people describe their needs, in their own words.</p>
+            <p class="why__body">
+              The biggest openings sit in
+              <mark>🔑 problem-led questions, comparisons and product education.</mark>
+            </p>
+          </div>
         </div>
       </section>
 
       <section class="trace" id="adtrace">
-        <div class="container container--figma">
-          <img class="home-figma-shot" src="assets/images/figma/home-sec-adtrace.png?v=2" alt="#adtrace" width="1440" height="1911" loading="eager" />
-        </div>
-      </section>
-
-      <section class="ai-prod" id="ai-production" aria-label="AI Productions">
-        <div class="container container--figma">
-          <img class="home-figma-shot" src="assets/images/figma/home-sec-ai-production.png?v=2" alt="#ai-production" width="1440" height="1359" loading="eager" />
-        </div>
-      </section>
-
-      <section class="prod-benefits" aria-label="Production benefits">
-        <div class="container prod-benefits__grid">
-          <div>
-            <strong>BUILT ON EVIDENCE</strong>
-            <p>Every ad traces back to a customer theme.</p>
+        <div class="container">
+          <div class="sec-head">
+            <div class="sec-head__main">
+              <h2 class="sec-title">
+                <span class="sec-title__b">AD</span><span class="sec-title__a">TRACE.</span>
+                <small class="sec-title__tag">CREATIVE ANATOMY</small>
+              </h2>
+              <p class="sec-sub">See what's working for your competitors.</p>
+              <p class="sec-body">
+                <strong>Figures are examples from one of our client projects:</strong>
+                500+ creatives read from five competitors' casino ads on Meta. What they're made of,
+                and what keeps running.
+              </p>
+            </div>
+            <a class="btn btn--purple btn--md sec-head__cta" href="adtrace.html"
+              >Explore AdTrace <span aria-hidden="true">›</span></a
+            >
           </div>
-          <div>
-            <strong>VIDEO AND STATIC</strong>
-            <p>Formats your competitors under-use.</p>
-          </div>
-          <div>
-            <strong>ALWAYS A NEXT ROUND</strong>
-            <p>New angles briefed before the old ones tire.</p>
+
+          <div class="reels">
+            <figure class="reel">
+              <img src="assets/images/figma/20_img_a7ed_a836_f740b64cdc3e0bc775c3f45b118a5926.png" alt="Lucky Days slot ad: You can almost hear this" width="327" height="484" loading="lazy" />
+              <div class="reel__ui" aria-hidden="true"><span class="reel__play"></span><span class="reel__bar"><i style="width: 38%"></i></span><span class="reel__more"></span></div>
+            </figure>
+            <figure class="reel">
+              <img src="assets/images/figma/21_img_26e5_f4f0_bc62886295088b82eea4a5e222658b61.png" alt="Lucky Days live casino ad: Live now" width="326" height="483" loading="lazy" />
+              <div class="reel__ui" aria-hidden="true"><span class="reel__play"></span><span class="reel__bar"><i style="width: 22%"></i></span><span class="reel__more"></span></div>
+            </figure>
+            <figure class="reel">
+              <img src="assets/images/figma/22_img_b8d8_fd43_a550d74927719ed29b9356af4b30f1fc.png" alt="Lucky Days card table ad: Licensed and secure" width="328" height="489" loading="lazy" />
+              <div class="reel__ui" aria-hidden="true"><span class="reel__play"></span><span class="reel__bar"><i style="width: 12%"></i></span><span class="reel__more"></span></div>
+            </figure>
+            <figure class="reel">
+              <img src="assets/images/figma/23_img_6684_0bda_4bead2eda0e345d828f652d93e6ab052.png" alt="Lucky Days mobile ad: Whenever you're ready" width="326" height="483" loading="lazy" />
+              <div class="reel__ui" aria-hidden="true"><span class="reel__play"></span><span class="reel__bar"><i style="width: 54%"></i></span><span class="reel__more"></span></div>
+            </figure>
           </div>
         </div>
       </section>
 
       <section class="pricing" id="pricing">
-        <div class="container container--figma">
-          <img class="home-figma-shot" src="assets/images/figma/home-sec-pricing.png?v=2" alt="#pricing" width="1440" height="1223" loading="eager" />
-        </div>
-      </section>
+        <div class="container">
+          <p class="how__kicker">02 · PRICING</p>
+          <h2 class="how__title">
+            <span class="how__title-line">PICK WHERE</span>
+            <span class="how__title-line how__title-line--accent">YOU WANT TO START.</span>
+          </h2>
+          <p class="how__lead">
+            Start with the insight, add the creative, or run it all under your own brand.
+          </p>
 
-      <section class="audiences" id="audiences" aria-label="Who it's for">
-        <div class="container container--figma">
-          <img class="home-figma-shot" src="assets/images/figma/home-sec-audiences.png?v=2" alt="#audiences" width="1440" height="1732" loading="eager" />
+          <div class="pricing__grid">
+            <article class="price price--featured">
+              <p class="price__eyebrow">START WITH →</p>
+              <h3 class="price__title">The Gap Map + AdTrace</h3>
+              <p class="price__text">
+                Full customer demand and competitor creative analysis, scored and turned into hooks
+                you can brief straight away.
+              </p>
+              <a class="price__btn price__btn--light" href="#book-demo">GET A QUOTE <span aria-hidden="true">›</span></a>
+            </article>
+            <article class="price">
+              <p class="price__eyebrow">START WITH →</p>
+              <h3 class="price__title">AdTrace Lite</h3>
+              <p class="price__text">
+                A focused read of what your closest competitors run on Meta, and which creatives
+                keep earning spend.
+              </p>
+              <a class="price__btn" href="#book-demo">GET A QUOTE <span aria-hidden="true">›</span></a>
+            </article>
+            <article class="price">
+              <p class="price__eyebrow">START WITH →</p>
+              <h3 class="price__title">White-label</h3>
+              <p class="price__text">
+                Run GapMap and AdTrace under your agency brand, with reports and creative delivered
+                to your clients.
+              </p>
+              <a class="price__btn" href="#book-demo">TALK TO US <span aria-hidden="true">›</span></a>
+            </article>
+          </div>
         </div>
       </section>
 
       <section class="demo" id="book-demo">
-        <div class="container container--figma">
-          <img class="home-figma-shot" src="assets/images/figma/home-sec-book-demo.png?v=2" alt="#book-demo" width="1440" height="858" loading="eager" />
+        <div class="container demo__grid">
+          <div class="demo__copy">
+            <p class="demo__eyebrow">LIVE DEMO</p>
+            <h2 class="demo__title">
+              <span>DON'T GUESS</span>
+              <span>WHAT CUSTOMERS</span>
+              <span>WANT <em>KNOW IT.</em></span>
+            </h2>
+            <p class="demo__sub">See how we find the Gaps and Create the Ads.</p>
+            <p class="demo__text">
+              A 30-minute walkthrough of GapMap and AdTrace on a live project: the customer themes
+              behind the numbers, the competitor creatives behind the trends, and the ads we built
+              from both.
+            </p>
+            <a class="btn btn--purple btn--md" href="mailto:info@gostellarai.com?subject=Book%20a%20Demo%20Call">Book a Demo Call <span aria-hidden="true">›</span></a>
+            <p class="demo__note">See the reports. Explore the creative. Ask us anything.</p>
+          </div>
+
+          <div class="collage" aria-hidden="true">
+            <img class="collage__p collage__p--a" src="assets/images/figma/24_img_5450_ffac_0a2ab627b356d4a09ab77363f17b8df4.png" alt="" loading="lazy" />
+            <img class="collage__p collage__p--b" src="assets/images/figma/25_img_5b52_e599_3f96ca284c9e9f642ad0553c5f25dc2f.png" alt="" loading="lazy" />
+            <img class="collage__p collage__p--c" src="assets/images/figma/17_img_8f85_6060_873c47d4cc66c9c7e590d645178a6d04.png" alt="" loading="lazy" />
+            <img class="collage__p collage__p--d" src="assets/images/figma/16_img_add0_d4e6_aa3b1efccc7a4bce412bab37820b4842.png" alt="" loading="lazy" />
+            <span class="chip chip--a">Leads Generated: <b>12.5K</b> <i>↑</i></span>
+            <span class="chip chip--b">Ad Impressions: <b>3.2M</b> <i>↑</i></span>
+            <span class="chip chip--c">Video Views: <b>2.4M</b> <i>↑</i></span>
+          </div>
         </div>
       </section>
     </main>
