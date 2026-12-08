@@ -1,0 +1,37 @@
+:root {
+  /* Brand — matched to Figma reference */
+  --gs-purple: #7b6cff;
+  --gs-purple-deep: #6a5af0;
+  --gs-purple-soft: #9b8fff;
+  --gs-lime: #c8ff57;
+  --gs-lime-soft: #d6ff7a;
+
+  /* Surfaces */
+  --gs-bg: #0b0c12;
+  --gs-bg-elevated: #12131a;
+  --gs-bg-card-dark: #141622;
+  --gs-white: #ffffff;
+  --gs-off-white: #f6f6f8;
+  --gs-border: rgba(255, 255, 255, 0.14);
+
+  /* Text */
+  --gs-text: #ffffff;
+  --gs-text-muted: rgba(255, 255, 255, 0.62);
+  --gs-text-dim: rgba(255, 255, 255, 0.48);
+  --gs-text-dark: #0b0c12;
+  --gs-text-dark-muted: rgba(11, 12, 18, 0.64);
+
+  /* Layout — wider like Figma desktop */
+  --gs-container: 1280px;
+  --gs-gutter: 40px;
+  --gs-radius-sm: 10px;
+  --gs-radius-md: 14px;
+  --gs-radius-lg: 20px;
+  --gs-radius-btn: 12px;
+  --gs-radius-pill: 999px;
+  --gs-header-h: 76px;
+
+  /* Type */
+  --gs-font: 'Archivo', system-ui, -apple-system, sans-serif;
+  --gs-font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+}
