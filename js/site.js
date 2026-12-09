@@ -1,25 +1,19 @@
 (function () {
   var year = new Date().getFullYear()
 
-  /* One site-wide nav on every page */
+  /* Header links match the Figma frame: How it works, Ad samples, Results, Pricing */
   var NAV = [
-    { key: 'home', label: 'Home', href: 'index.html' },
-    { key: 'adtrace', label: 'AdTrace', href: 'adtrace.html' },
-    { key: 'gapmap', label: 'Gap Map', href: 'gapmap.html' },
-    { key: 'gallery', label: 'Creative Gallery', href: 'creative-gallery.html' },
-    { key: 'case', label: 'Case Study', href: 'lucky-days.html' },
+    { key: 'how', label: 'How it works', href: 'index.html#how-it-works' },
+    { key: 'samples', label: 'Ad samples', href: 'creative-gallery.html' },
+    { key: 'results', label: 'Results', href: 'lucky-days.html' },
     { key: 'pricing', label: 'Pricing', href: 'index.html#pricing' }
   ]
 
   function currentKey() {
     var file = (window.location.pathname.split('/').pop() || 'index.html').toLowerCase()
-    if (file === '' || file === 'index.html') {
-      return window.location.hash === '#pricing' ? 'pricing' : 'home'
-    }
-    if (file === 'adtrace.html') return 'adtrace'
-    if (file === 'gapmap.html') return 'gapmap'
-    if (file === 'creative-gallery.html') return 'gallery'
-    if (file === 'lucky-days.html') return 'case'
+    if (file === 'creative-gallery.html') return 'samples'
+    if (file === 'lucky-days.html') return 'results'
+    if ((file === '' || file === 'index.html') && window.location.hash === '#pricing') return 'pricing'
     return ''
   }
 

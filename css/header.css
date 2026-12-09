@@ -36,9 +36,10 @@
 }
 
 .header__link {
-  color: rgba(255, 255, 255, 0.86);
-  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 15px;
   font-weight: 500;
+  letter-spacing: -0.01em;
   transition: color 0.15s ease;
   position: relative;
   padding: 6px 0;

@@ -4,10 +4,6 @@
 .at-hero {
   padding: calc(var(--gs-header-h) + 72px) 0 0;
   overflow: visible;
-  background:
-    radial-gradient(ellipse 60% 55% at 35% 30%, rgba(91, 82, 232, 0.26), transparent 62%),
-    radial-gradient(ellipse 50% 55% at 80% 85%, rgba(91, 82, 232, 0.34), transparent 65%),
-    #0d0d14;
 }
 
 .at-hero.pd-hero {

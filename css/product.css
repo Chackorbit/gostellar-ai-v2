@@ -76,30 +76,22 @@ body.pd {
   font-weight: 700;
 }
 
-/* Hero */
+/* Hero — shared Figma plate (grid + glow) */
 .pd-hero {
   position: relative;
   overflow-x: clip;
   overflow-y: visible;
   isolation: isolate;
-  background:
-    radial-gradient(ellipse 55% 60% at 30% 38%, rgba(91, 82, 232, 0.28), transparent 62%),
-    radial-gradient(ellipse 40% 50% at 85% 20%, rgba(91, 82, 232, 0.16), transparent 60%),
-    #0d0d14;
+  background-color: #0b0b13;
+  background-image: url('../assets/images/hero/hero-bg.png?v=4');
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
   color: var(--gs-white);
 }
 
 .pd-hero::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background-image:
-    linear-gradient(rgba(150, 170, 255, 0.05) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(150, 170, 255, 0.05) 1px, transparent 1px);
-  background-size: 64px 64px;
-  mask-image: radial-gradient(ellipse 85% 80% at 50% 45%, #000 25%, transparent 78%);
-  -webkit-mask-image: radial-gradient(ellipse 85% 80% at 50% 45%, #000 25%, transparent 78%);
+  content: none;
 }
 
 .pd-hero::after {

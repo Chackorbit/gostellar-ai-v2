@@ -33,7 +33,10 @@ Use them via `<span data-icon="name"></span>` (auto-hydrated) or `GS.icon('name'
 | `icon-lightning.svg`, `icon-shield-check.svg`, `icon-star.svg` | Lucky Days features / themes |
 | `icon-chevron-right.svg`, `icon-arrow-right.svg`, `icon-check.svg` | Links, CTAs, check lists |
 
-## Fonts (from Figma file)
+## Fonts (from Figma file — local)
 
-- **Archivo** — UI / headlines
-- **IBM Plex Mono** — eyebrows / captions
+Files live in `assets/fonts/` and are declared in `css/fonts.css` (imported by `global.css`).
+No Google Fonts CDN.
+
+- **Archivo** `[wdth,wght]` — UI / headlines (`Archivo-Variable-*.woff2` + source `Archivo[wdth,wght].ttf`)
+- **IBM Plex Mono** 400 / 500 / 600 / 700 — eyebrows / captions / pills
