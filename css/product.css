@@ -210,9 +210,31 @@ body.pd {
 
 /* Sections */
 .pd-section {
-  padding: 84px 0;
+  padding: 100px 0;
   background: #fff;
   color: var(--pd-ink);
+}
+
+.pd-mark {
+  display: inline;
+  padding: 0.12em 0.28em;
+  border-radius: 4px;
+  background: var(--gs-lime);
+  color: var(--pd-ink);
+  font-weight: 700;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.pd-mark--dark {
+  background: #17161e;
+  color: #fff;
+}
+
+.pd-h2--sentence {
+  text-transform: none;
+  letter-spacing: -0.03em;
+  font-size: clamp(1.6rem, 3.2vw, 2.4rem);
 }
 
 .pd-section--paper {

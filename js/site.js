@@ -59,43 +59,38 @@
       '      <a class="logo" href="index.html" aria-label="GoStellar AI home">GoStellar<span class="logo__ai">AI</span></a>' +
       '      <p class="footer__tagline">Evidence first, then the ads.</p>' +
       '    </div>' +
-      '    <div class="footer__cols">' +
-      '      <div>' +
-      '        <h3 class="footer__col-title">Solutions</h3>' +
-      '        <ul class="footer__list">' +
-      '          <li><a href="gapmap.html">Gap Map</a></li>' +
-      '          <li><a href="adtrace.html">AdTrace</a></li>' +
-      '          <li><a href="creative-gallery.html">Ad production</a></li>' +
-      '        </ul>' +
-      '      </div>' +
-      '      <div>' +
-      '        <h3 class="footer__col-title">Company</h3>' +
-      '        <ul class="footer__list">' +
-      '          <li><a href="index.html#how-it-works">How it works</a></li>' +
-      '          <li><a href="lucky-days.html">Case study</a></li>' +
-      '          <li><a href="index.html#pricing">Pricing</a></li>' +
-      '        </ul>' +
-      '      </div>' +
-      '      <div>' +
-      '        <h3 class="footer__col-title">Contact</h3>' +
-      '        <ul class="footer__list">' +
-      '          <li><a href="mailto:info@gostellarai.com">info@gostellarai.com</a></li>' +
-      '        </ul>' +
-      '      </div>' +
+      '    <div class="footer__col">' +
+      '      <h3 class="footer__col-title">Solutions</h3>' +
+      '      <ul class="footer__list">' +
+      '        <li><a href="gapmap.html">Gap Map</a></li>' +
+      '        <li><a href="adtrace.html">AdTrace</a></li>' +
+      '        <li><a href="creative-gallery.html">Ad production</a></li>' +
+      '      </ul>' +
+      '    </div>' +
+      '    <div class="footer__col">' +
+      '      <h3 class="footer__col-title">Company</h3>' +
+      '      <ul class="footer__list">' +
+      '        <li><a href="index.html#how-it-works">How it works</a></li>' +
+      '        <li><a href="lucky-days.html">Case study</a></li>' +
+      '        <li><a href="index.html#pricing">Pricing</a></li>' +
+      '      </ul>' +
+      '    </div>' +
+      '    <div class="footer__col">' +
+      '      <h3 class="footer__col-title">Contact</h3>' +
+      '      <ul class="footer__list">' +
+      '        <li><a href="mailto:info@gostellarai.com">info@gostellarai.com</a></li>' +
+      '      </ul>' +
       '    </div>' +
       '  </div>' +
       '  <div class="container">' +
       '    <div class="footer__bar">' +
       '      <p class="footer__copy">© ' + year + ' GOSTELLARAI</p>' +
       '      <p class="footer__tags">AI ANALYTICS · AI PRODUCTION · PROPRIETARY AI TECH</p>' +
-      '      <p class="footer__legal"><a href="privacy.html">PRIVACY</a> · <a href="terms.html">TERMS</a></p>' +
+      '      <p class="footer__legal"><a href="privacy.html">[PRIVACY]</a> · <a href="terms.html">[TERMS]</a></p>' +
       '    </div>' +
       '  </div>' +
       '  <div class="footer__mark" aria-hidden="true">' +
-      '    <span class="footer__word">GoStellar<em>AI</em></span>' +
-      '    <span class="footer__pill footer__pill--lime">Hook Attention</span>' +
-      '    <span class="footer__pill footer__pill--white">Engage Interest</span>' +
-      '    <span class="footer__pill footer__pill--purple">Convert Sales</span>' +
+      '    <img class="footer__wordmark" src="assets/images/figma/footer-wordmark.png" alt="" width="1440" height="322" />' +
       '  </div>' +
       '</footer>'
     )
