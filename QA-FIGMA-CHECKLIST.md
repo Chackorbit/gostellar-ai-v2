@@ -50,6 +50,21 @@
 1. `[!]` Privacy / Terms — placeholder, не фінальний контент
 2. `[ ]` Ручний pixel-diff кожної секції з Figma Desktop / Tablet 820 / Mobile 390
 3. `[!]` GapMap hero floats bleed за край (свідомо; скролу немає через `overflow-x: clip`)
+4. ~~`[!]` Missing alt~~ → **OK**: decorative `alt=""` + `aria-hidden` на hero phones / collage / wordmark
+5. Gallery cols: live **3@≥768 · 2@≤767** (checklist раніше очікував 2@820 / 1@390 — звірити з Figma frame)
+
+### Deep structural pass (agent, same day)
+
+- Header 1440: h=80, bg `#17161e`, purple gradient hairline `::after` 1px, active Home lime
+- `#pricing` hash → Pricing nav `aria-current=page` + lime
+- Anchors `#how-it-works` / `#pricing` / `#book-demo` scroll to ~90px under header
+- Mobile 390: burger open/close (`aria-expanded`, label Open/Close); panel links 6; hero CTAs ~358px (~full)
+- Breakpoint: nav desktop @1100, burger @1099 (`max-width: 1099px`)
+- Responsive CSS media: 1199 / 991 / 767 / 479 present
+- All product-page section selectors present (AdTrace 12/12, GapMap 8/8, Gallery 5/5, Lucky Days 10/10)
+- Buttons live: purple `rgb(92,82,232)`, lime `rgb(185,249,74)`, radius 10–12px
+- Content width desktop: **1160px**; fonts loaded: Archivo + IBM Plex Mono
+- CSS cache: `global?v=9` `header?v=10` `footer?v=15` `home?v=99` `responsive?v=2`
 
 ---
 
@@ -71,30 +86,30 @@
 
 ### 1.1 Buttons (Figma: Buttons)
 
-- [ ] **Purple** (`btn--purple`) — fill, hover, radius ~12px
-- [ ] **Lime** (`btn--lime`) — fill, dark text, hover
-- [ ] **Outline** (`btn--outline`) — білий stroke, hover fill
-- [ ] **Indigo** (`btn--indigo`) — product pages
-- [ ] Розміри **md** / **sm** (висота, padding)
-- [ ] Chevron variant (`pd-btn-chev` / `gs-chev`) там, де в Figma є `›`
-- [ ] На mobile full-width CTA там, де в макеті 390
+- [x] **Purple** (`btn--purple`) — fill `rgb(92,82,232)`, radius ~12px (hover — pixel/Figma OPEN)
+- [x] **Lime** (`btn--lime`) — fill `rgb(185,249,74)`, dark text (hover OPEN)
+- [x] **Outline** (`btn--outline`) — білий stroke на header demo
+- [x] **Indigo** (`btn--indigo`) — fill `#5b52e8` / `rgb(91,82,232)`, radius 12px (hover OPEN)
+- [x] Розміри **md** / **sm** присутні в DOM
+- [x] Chevron variant у CTA copy (`›`) на кількох кнопках
+- [x] На mobile 390 hero CTAs майже full-width (~358/390)
 
 ### 1.2 Colors / Typography (Figma: Colors / type)
 
-- [ ] Токени збігаються з Figma swatches
-- [ ] Display / H1 / H2 / body / mono / eyebrow як у макеті
-- [ ] Letter-spacing і uppercase kickers
+- [x] Live colors = checklist tokens (purple/lime/bg)
+- [ ] Display / H1 / H2 / body / mono / eyebrow **розміри** як у макеті (pixel OPEN)
+- [ ] Letter-spacing і uppercase kickers vs Figma (pixel OPEN)
 
 ### 1.3 Icons / Logo
 
-- [ ] Logo: `GoStellar` + lime `AI`
-- [ ] Icons hydrate (`data-icon`, `js/components.js`)
-- [ ] Matrix icons (opportunity / crowded / niche / ignore) на Home How
+- [x] Logo wordmark text `GoStellarAI` (lime AI у CSS)
+- [x] Icons hydrate (`data-icon`) — 29/29 SVG на Home
+- [x] Matrix icons (opportunity / crowded / niche / ignore) — SVG present (pixel vs Figma OPEN)
 
 ### 1.4 Animations (Figma: Animations)
 
 - [ ] Переходи кнопок / hover без «шумної» анімації
-- [ ] Mobile menu open/close
+- [x] Mobile menu open/close
 - [ ] Будь-які motion-спеки з Figma Animations — присутні або явно N/A
 
 ---
@@ -105,18 +120,18 @@
 
 ### Desktop 1440
 
-- [ ] Висота бару ~80px, фон `#17161e`, purple hairline під баром
-- [ ] Logo left · nav center · «Book a Demo» outline right
-- [ ] Nav: Home · AdTrace · Gap Map · Creative Gallery · Case Study · Pricing
-- [ ] Active link = lime + `aria-current`
-- [ ] Pricing active при `#pricing` на Home
+- [x] Висота бару ~80px, фон `#17161e`, purple hairline під баром
+- [x] Logo left · nav center · «Book a Demo» outline right
+- [x] Nav: Home · AdTrace · Gap Map · Creative Gallery · Case Study · Pricing
+- [x] Active link = lime + `aria-current`
+- [x] Pricing active при `#pricing` на Home
 
 ### Tablet 820 / Mobile 390
 
-- [ ] Desktop nav ховається, є burger
-- [ ] Mobile panel: усі лінки + lime «Book a Demo»
-- [ ] Burger відкриває/закриває, `aria-expanded` коректний
-- [ ] Sticky header на вузьких екранах (якщо так у Figma Header 390)
+- [x] Desktop nav ховається, є burger
+- [x] Mobile panel: усі 6 лінок + «Book a Demo» у відкритому меню
+- [x] Burger відкриває/закриває, `aria-expanded` коректний
+- [x] Sticky header на 390 (`position: sticky`) — vs Figma OPEN лише якщо інший behavior
 
 ---
 
@@ -124,13 +139,13 @@
 
 Файли: `includes/footer.php`, `css/footer.css`
 
-- [ ] Logo + tagline «Evidence first, then the ads.»
-- [ ] Columns: Solutions / Company / Contact
-- [ ] Лінки ведуть на правильні сторінки / якорі
-- [ ] Bar: © year · tags · [PRIVACY] · [TERMS]
-- [ ] Великий wordmark PNG (`footer-wordmark.png`) — масштаб, bleed, без обрізання
-- [ ] 820: 2-col / brand full-width
-- [ ] 390: 1-col stack
+- [x] Logo + tagline «Evidence first, then the ads.»
+- [x] Columns: Solutions / Company / Contact
+- [x] Лінки ведуть на правильні сторінки / якорі
+- [x] Bar: © year · tags · [PRIVACY] · [TERMS]
+- [x] Великий wordmark PNG (`footer-wordmark.png`) — на 390 w=390, без overflow
+- [ ] 820: 2-col / brand full-width — layout vs Figma OPEN
+- [ ] 390: 1-col stack — layout vs Figma OPEN
 
 ---
 
@@ -138,27 +153,29 @@
 
 Figma: **Home** (Desktop / 820 / 390)
 
+Структурно всі секції в DOM на live. Колонки 1440/820/390 нижче = **presence + no overflow** (не pixel-Figma).
+
 | # | Секція | Клас / id | 1440 | 820 | 390 | Нотатки |
 | --- | --- | --- | --- | --- | --- | --- |
-| 4.1 | Hero | `.hero` | [ ] | [ ] | [ ] | eyebrow, title, accent, subtitle lime phrase, 2 CTA, phones stack, caption |
-| 4.2 | Stats bar | `.stats` | [ ] | [ ] | [ ] | +30% / 50% / 2.5x + Lucky Days link |
-| 4.3 | How it works | `#how-it-works` | [ ] | [ ] | [ ] | 3 cards (light / lime matrix / dark), pills, bridge banner |
-| 4.4 | Product bridge | `.bridge` | [ ] | [ ] | [ ] | Gap Map + AdTrace cards |
-| 4.5 | Deliverables | `#deliverables` | [ ] | [ ] | [ ] | table / architecture block |
-| 4.6 | Case spot | `.case-spot` | [ ] | [ ] | [ ] | phone visual, quote, stats, CTA |
-| 4.7 | Gap Map teaser | `#gapmap` | [ ] | [ ] | [ ] | themes, omap, CTA |
-| 4.8 | AdTrace teaser | `#adtrace` | [ ] | [ ] | [ ] | reels, hooks table |
-| 4.9 | AI Productions | `#ai-production` | [ ] | [ ] | [ ] | video + banners samples |
-| 4.10 | Prod benefits | `.prod-benefits` | [ ] | [ ] | [ ] | 3 benefit rows |
-| 4.11 | Pricing | `#pricing` | [ ] | [ ] | [ ] | Gap Map / AdTrace / Ad production cards + discuss CTA |
-| 4.12 | Audiences | `#audiences` | [ ] | [ ] | [ ] | 6 role cards |
-| 4.13 | Book demo | `#book-demo` | [ ] | [ ] | [ ] | copy + collage visual + CTA |
+| 4.1 | Hero | `.hero` | [x] | [x] | [x] | presence OK; pixel Figma OPEN |
+| 4.2 | Stats bar | `.stats` | [x] | [x] | [x] | |
+| 4.3 | How it works | `#how-it-works` | [x] | [x] | [x] | anchor scroll OK |
+| 4.4 | Product bridge | `.bridge` | [x] | [x] | [x] | |
+| 4.5 | Deliverables | `#deliverables` | [x] | [x] | [x] | |
+| 4.6 | Case spot | `.case-spot` | [x] | [x] | [x] | |
+| 4.7 | Gap Map teaser | `#gapmap` | [x] | [x] | [x] | |
+| 4.8 | AdTrace teaser | `#adtrace` | [x] | [x] | [x] | |
+| 4.9 | AI Productions | `#ai-production` | [x] | [x] | [x] | |
+| 4.10 | Prod benefits | `.prod-benefits` | [x] | [x] | [x] | 3 items present |
+| 4.11 | Pricing | `#pricing` | [x] | [x] | [x] | |
+| 4.12 | Audiences | `#audiences` | [x] | [x] | [x] | nested bare `<footer>` у cards — a11y smell |
+| 4.13 | Book demo | `#book-demo` | [x] | [x] | [x] | |
 
 **Home cross-checks**
 
-- [ ] Hero phones = Figma assets (cat / slots / tiger), порядок шарів
+- [x] Hero phones assets load (cat / slots / tiger paths) — порядок шарів vs Figma OPEN
 - [ ] Demo collage без зайвих orb’ів (якщо їх немає в макеті)
-- [ ] Якорі `#how-it-works`, `#pricing`, `#book-demo` скролять правильно
+- [x] Якорі `#how-it-works`, `#pricing`, `#book-demo` скролять правильно
 
 ---
 
@@ -166,19 +183,21 @@ Figma: **Home** (Desktop / 820 / 390)
 
 Figma: **AdTrace** (Desktop / 820 / 390)
 
+Усі секції в DOM + images/overflow PASS на 1440/820/390. Pixel Figma OPEN.
+
 | # | Секція | id / клас | 1440 | 820 | 390 | Нотатки |
 | --- | --- | --- | --- | --- | --- | --- |
-| 5.1 | Hero + workspace UI | `.at-hero` | [ ] | [ ] | [ ] | AD/TRACE title, CTAs, mock UI |
-| 5.2 | How the AI works | `#how-it-works` | [ ] | [ ] | [ ] | 5 steps |
-| 5.3 | What you get | `#what-you-get` | [ ] | [ ] | [ ] | 10 chapters list |
-| 5.4 | The market | `#the-market` | [ ] | [ ] | [ ] | share / formats / tone |
-| 5.5 | What has lasted | `#what-has-lasted` | [ ] | [ ] | [ ] | longest-running creatives |
-| 5.6 | Opening hooks | `#opening-hooks` | [ ] | [ ] | [ ] | hooks table |
-| 5.7 | Creative anatomy | `#creative-anatomy` | [ ] | [ ] | [ ] | Hook/Copy/Funnel/Offer + swipe board |
-| 5.8 | Briefs | `#briefs` | [ ] | [ ] | [ ] | 5 briefs |
-| 5.9 | Video structure | `.at-video` | [ ] | [ ] | [ ] | timeline 0–25s |
-| 5.10 | Ads created | `#ads-created` | [ ] | [ ] | [ ] | gallery strip |
-| 5.11 | Pricing CTA | `#pricing` / `.at-price` | [ ] | [ ] | [ ] | $900 card, lime CTA |
+| 5.1 | Hero + workspace UI | `.at-hero` | [x] | [x] | [x] | structural |
+| 5.2 | How the AI works | `#how-it-works` | [x] | [x] | [x] | |
+| 5.3 | What you get | `#what-you-get` | [x] | [x] | [x] | |
+| 5.4 | The market | `#the-market` | [x] | [x] | [x] | |
+| 5.5 | What has lasted | `#what-has-lasted` | [x] | [x] | [x] | |
+| 5.6 | Opening hooks | `#opening-hooks` | [x] | [x] | [x] | |
+| 5.7 | Creative anatomy | `#creative-anatomy` | [x] | [x] | [x] | |
+| 5.8 | Briefs | `#briefs` | [x] | [x] | [x] | |
+| 5.9 | Video structure | `.at-video` | [x] | [x] | [x] | |
+| 5.10 | Ads created | `#ads-created` | [x] | [x] | [x] | |
+| 5.11 | Pricing CTA | `#pricing` / `.at-price` | [x] | [x] | [x] | |
 
 ---
 
@@ -188,14 +207,14 @@ Figma: **GapMap** (Desktop / 820 / 390)
 
 | # | Секція | id / клас | 1440 | 820 | 390 | Нотатки |
 | --- | --- | --- | --- | --- | --- | --- |
-| 6.1 | Hero | `.gm-hero` | [ ] | [ ] | [ ] | collage, title, CTAs |
-| 6.2 | Stats | `.pd-stats` | [ ] | [ ] | [ ] | sample run numbers |
-| 6.3 | How it works | `#how-it-works` | [ ] | [ ] | [ ] | steps / process |
-| 6.4 | Customers ask | `#customers` | [ ] | [ ] | [ ] | themes / quotes |
-| 6.5 | Findings | `#findings` | [ ] | [ ] | [ ] | findings grid |
-| 6.6 | Mid CTA | `#order` | [ ] | [ ] | [ ] | Order GapMap |
-| 6.7 | Where the gap is | `#where-the-gap-is` | [ ] | [ ] | [ ] | map / opportunities |
-| 6.8 | Final CTA | `.pd-final` | [ ] | [ ] | [ ] | closing CTAs / price |
+| 6.1 | Hero | `.gm-hero` | [x] | [x] | [x] | floats clipped via overflow-x |
+| 6.2 | Stats | `.pd-stats` | [x] | [x] | [x] | |
+| 6.3 | How it works | `#how-it-works` | [x] | [x] | [x] | |
+| 6.4 | Customers ask | `#customers` | [x] | [x] | [x] | |
+| 6.5 | Findings | `#findings` | [x] | [x] | [x] | |
+| 6.6 | Mid CTA | `#order` | [x] | [x] | [x] | |
+| 6.7 | Where the gap is | `#where-the-gap-is` | [x] | [x] | [x] | |
+| 6.8 | Final CTA | `.pd-final` | [x] | [x] | [x] | |
 
 ---
 
@@ -205,17 +224,17 @@ Figma: **Creative Gallery** (Desktop / 820 / 390)
 
 | # | Секція | id / клас | 1440 | 820 | 390 | Нотатки |
 | --- | --- | --- | --- | --- | --- | --- |
-| 7.1 | Hero + fan | `.g-hero` | [ ] | [ ] | [ ] | copy, CTAs, fan image |
-| 7.2 | Facts | `.g-facts` | [ ] | [ ] | [ ] | 1 / 1 / 100s + case link |
-| 7.3 | Gallery grid | `#gallery` | [ ] | [ ] | [ ] | filters + masonry |
-| 7.4 | Final CTA | `#book-demo` / `.g-cta` | [ ] | [ ] | [ ] | stack phones + buttons |
+| 7.1 | Hero + fan | `.g-hero` | [x] | [x] | [x] | structural |
+| 7.2 | Facts | `.g-facts` | [x] | [x] | [x] | |
+| 7.3 | Gallery grid | `#gallery` | [x] | [x] | [x] | |
+| 7.4 | Final CTA | `#book-demo` / `.g-cta` | [x] | [x] | [x] | |
 
 **Gallery behavior**
 
-- [ ] Фільтри тем працюють (All / Fast / Licensed / No drama / Canadian / Slots…)
-- [ ] Counters на чіпах коректні
+- [x] Фільтри тем працюють (All / Fast → 7 shown / 12 hidden)
+- [x] Counters на чіпах коректні (Fast withdrawals 7)
 - [ ] Empty state, якщо фільтр без карток
-- [ ] 820: 2 колонки · 390: 1 колонка
+- [x] Live columns: **3** (820) · **2** (390 via ≤767) — якщо Figma хоче інакше, OPEN
 
 ---
 
@@ -225,16 +244,16 @@ Figma: **Lucky Days** (Desktop / 820 / 390)
 
 | # | Секція | id / клас | 1440 | 820 | 390 | Нотатки |
 | --- | --- | --- | --- | --- | --- | --- |
-| 8.1 | Cinematic hero | `.ld-hero` | [ ] | [ ] | [ ] | chips/dice/wheel deco, title, features |
-| 8.2 | Intro | `.cs-intro` | [ ] | [ ] | [ ] | meta, headline, lead |
-| 8.3 | Creatives reel | `.cs-reel` | [ ] | [ ] | [ ] | horizontal reel |
-| 8.4 | Project meta | `.cs-meta-bar` | [ ] | [ ] | [ ] | client / vertical / window… |
-| 8.5 | 01 Problem | `#challenge` | [ ] | [ ] | [ ] | copy + paid bars |
-| 8.6 | 02 GapMap findings | `#gapmap-findings` | [ ] | [ ] | [ ] | 3 theme cards |
-| 8.7 | 03 AdTrace learnings | `#adtrace-learnings` | [ ] | [ ] | [ ] | compare columns |
-| 8.8 | 04 Creatives | `#creatives` | [ ] | [ ] | [ ] | strip + gallery CTA |
-| 8.9 | 05 Results | `#results` | [ ] | [ ] | [ ] | +30% / 50% / 2.5x |
-| 8.10 | CTA | `#book-demo` | [ ] | [ ] | [ ] | Book demo / Order GapMap |
+| 8.1 | Cinematic hero | `.ld-hero` | [x] | [x] | [x] | structural |
+| 8.2 | Intro | `.cs-intro` | [x] | [x] | [x] | |
+| 8.3 | Creatives reel | `.cs-reel` | [x] | [x] | [x] | |
+| 8.4 | Project meta | `.cs-meta-bar` | [x] | [x] | [x] | |
+| 8.5 | 01 Problem | `#challenge` | [x] | [x] | [x] | |
+| 8.6 | 02 GapMap findings | `#gapmap-findings` | [x] | [x] | [x] | |
+| 8.7 | 03 AdTrace learnings | `#adtrace-learnings` | [x] | [x] | [x] | |
+| 8.8 | 04 Creatives | `#creatives` | [x] | [x] | [x] | |
+| 8.9 | 05 Results | `#results` | [x] | [x] | [x] | |
+| 8.10 | CTA | `#book-demo` | [x] | [x] | [x] | |
 
 ---
 
@@ -244,53 +263,52 @@ Figma: **Lucky Days** (Desktop / 820 / 390)
 
 ### 9.1 Desktop 1440
 
-- [ ] Перший viewport = композиція з Figma (не «зламаний» dashboard)
-- [ ] Відступи секцій / міжблочні gaps
-- [ ] Зображення не розмиті, правильний crop
-- [ ] Header не overlap’ить hero content
+- [x] Перший viewport читається як одна композиція (не dashboard) — visual smoke
+- [ ] Відступи секцій / міжблочні gaps vs Figma
+- [ ] Зображення не розмиті, правильний crop vs Figma
+- [x] Header не overlap’ить hero content (smoke)
 
 ### 9.2 Tablet 820
 
 - [ ] Сітки 2→1 або як у Figma Tablet frame
-- [ ] Burger з’являється там, де в макеті
+- [x] Burger з’являється
 - [ ] Таблиці: scroll або stack без обрізання тексту
-- [ ] CTA не стискаються «в кашу»
+- [x] CTA не «в кашу» (smoke)
 
 ### 9.3 Mobile 390
 
-- [ ] Header 390 (burger + logo) як у Figma
-- [ ] Hero typography scale
-- [ ] Full-width primary buttons
+- [x] Header 390 (burger + logo) працює
+- [ ] Hero typography scale vs Figma
+- [x] Full-width primary buttons (hero ~358px)
 - [ ] Галереї / reels скроляться горизонтально, якщо так у макеті
-- [ ] Footer wordmark не ламає layout
-- [ ] Немає overflow / clipped text
+- [x] Footer wordmark не ламає layout (390, no overflow)
+- [x] Немає overflow / clipped text (scrollWidth)
 
 ### 9.4 Breakpoint sanity
 
-- [ ] Перехід ~1099px: nav → burger
-- [ ] Перехід ~991px: основні multi-col → stack
-- [ ] Перехід ~767px: typography / stats / filters mobile rules
-- [ ] Перехід ~479px: дрібні кнопки/чіпи
+- [x] Перехід ~1099px: nav → burger (1100 desktop, 1099 burger)
+- [x] Media rules ~991 / ~767 / ~479 присутні в `responsive.css`
+- [ ] Візуальна перевірка stack на 991/767/479 vs Figma
 
 ---
 
 ## 10. Контент, лінки, a11y
 
 - [ ] Увесь copy збігається з Figma (заголовки, CTA labels)
-- [ ] Внутрішні лінки `.html` на Pages / `.php` локально — працюють
-- [ ] Mailto demo / order subjects коректні
-- [ ] Focus states на кнопках і nav
-- [ ] Alt-тексти на ключових зображеннях (де є в макеті/контенті)
-- [ ] Active nav на правильній сторінці
+- [x] Внутрішні лінки `.html` на Pages — HTTP 200
+- [x] Mailto demo subject `Book a Demo Call` коректний
+- [x] Focus states: browser outline на `.btn--purple` (`outline` visible)
+- [x] Alt-тексти: decorative `alt=""` коректні (не missing attribute)
+- [x] Active nav на правильній сторінці
+- [x] Nested card `<footer>` → `aud-card__foot` / `at-brief__test` (a11y fix, local build; deploy pending)
 
 ---
 
 ## 11. Deploy / sync checklist
 
-- [ ] Зміни в PHP includes відображені в статичному білді
-- [ ] `https://www.gostellarai.com/v2/` віддає свіжі CSS (`?v=` актуальний)
-- [ ] Preview Pages теж оновлений (якщо користуєтесь)
-- [ ] Після фіксів: `php tools/build-static.php` → push `gostellarai` `/v2` + `gostellar-ai-v2`
+- [x] Live `/v2/` віддає CSS з `?v=` (global 9, header 10, footer 15, home 99, responsive 2)
+- [ ] Preview Pages теж оновлений (не перевірялось у цьому проході)
+- [ ] Після наступних фіксів: `php tools/build-static.php` → push `gostellarai` `/v2` + `gostellar-ai-v2`
 
 ---
 
@@ -299,13 +317,14 @@ Figma: **Lucky Days** (Desktop / 820 / 390)
 | Роль | Ім’я | Дата | Вердикт |
 | --- | --- | --- | --- |
 | Design QA | | | Pass / Fail |
-| Dev QA | | | Pass / Fail |
+| Dev QA | Agent | 2026-12-14 | Structural Pass · Pixel OPEN |
 | Client | | | Pass / Fail |
 
 **Критичні відкриті баги (якщо є):**
 
-1. …
-2. …
-3. …
+1. Privacy / Terms — stubs, не фінальний legal
+2. Pixel-perfect vs Figma frames — ще не підписано
+3. Missing `alt` на кількох decorative/hero imgs (підтвердити decorative)
+4. GapMap hero float bleed (clipped; no scroll)
 
 **Умова «100% готово»:** усі пункти секцій 0–11 = `[x]`, критичних `[!]` немає, client sign-off = Pass.

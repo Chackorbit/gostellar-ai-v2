@@ -1434,7 +1434,7 @@
   flex: 1;
 }
 
-.at-brief footer {
+.at-brief__test {
   margin: 0 -22px;
   padding: 14px 22px;
   border-top: 1px solid rgba(23, 22, 30, 0.08);
@@ -1443,7 +1443,7 @@
   line-height: 1.4;
 }
 
-.at-brief footer span {
+.at-brief__test span {
   display: inline-block;
   margin-right: 8px;
   color: rgba(23, 22, 30, 0.4);

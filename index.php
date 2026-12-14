@@ -893,7 +893,7 @@ require __DIR__ . '/includes/head.php';
                   Proven competitor creative, plus the themes players ask for that nobody runs, with
                   compliance flagged.
                 </p>
-                <footer>Start with → <strong>The Gap Map + AdTrace</strong></footer>
+                <div class="aud-card__foot">Start with → <strong>The Gap Map + AdTrace</strong></div>
               </article>
               <article class="aud-card">
                 <header><span>DTC · FOUNDER / CEO</span><i aria-hidden="true">”</i></header>
@@ -901,7 +901,7 @@ require __DIR__ . '/includes/head.php';
                   Stop starting from zero every time an ad dies. See which competitor ads ran
                   longest and which angles they never touched.
                 </p>
-                <footer>Start with → <strong>AdTrace</strong></footer>
+                <div class="aud-card__foot">Start with → <strong>AdTrace</strong></div>
               </article>
               <article class="aud-card">
                 <header><span>DTC · HEAD OF GROWTH</span><i aria-hidden="true">”</i></header>
@@ -909,7 +909,7 @@ require __DIR__ . '/includes/head.php';
                   Your creative team is good; the briefs are the bottleneck. Proven hooks and white
                   space make every test a hypothesis.
                 </p>
-                <footer>Start with → <strong>AdTrace</strong></footer>
+                <div class="aud-card__foot">Start with → <strong>AdTrace</strong></div>
               </article>
               <article class="aud-card">
                 <header><span>MID-MARKET · CMO</span><i aria-hidden="true">”</i></header>
@@ -917,7 +917,7 @@ require __DIR__ . '/includes/head.php';
                   See the whole board before you commit budget: customer demand, competitor strategy
                   and the open lane.
                 </p>
-                <footer>Start with → <strong>The Gap Map + AdTrace</strong></footer>
+                <div class="aud-card__foot">Start with → <strong>The Gap Map + AdTrace</strong></div>
               </article>
               <article class="aud-card">
                 <header><span>PERFORMANCE MARKETING MANAGER</span><i aria-hidden="true">”</i></header>
@@ -925,7 +925,7 @@ require __DIR__ . '/includes/head.php';
                   An always-on competitor radar: what's live, what's new, what's proven. It never
                   forgets a deleted ad.
                 </p>
-                <footer>Start with → <strong>AdTrace Lite</strong></footer>
+                <div class="aud-card__foot">Start with → <strong>AdTrace Lite</strong></div>
               </article>
               <article class="aud-card">
                 <header><span>AGENCY · STRATEGY DIRECTOR</span><i aria-hidden="true">”</i></header>
@@ -933,7 +933,7 @@ require __DIR__ . '/includes/head.php';
                   A competitor-ad library and a gap map for every client, under your logo. Look
                   smarter, keep the account.
                 </p>
-                <footer>Start with → <strong>White-label</strong></footer>
+                <div class="aud-card__foot">Start with → <strong>White-label</strong></div>
               </article>
             </div>
           </div>

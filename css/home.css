@@ -2614,7 +2614,7 @@
   line-height: 1.4;
 }
 
-.aud-card footer {
+.aud-card__foot {
   margin-top: auto;
   width: fit-content;
   padding: 8px 14px;
@@ -2627,7 +2627,7 @@
   letter-spacing: 0.02em;
 }
 
-.aud-card footer strong {
+.aud-card__foot strong {
   font-weight: 700;
 }
 
