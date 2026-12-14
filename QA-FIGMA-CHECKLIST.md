@@ -20,28 +20,36 @@
 
 ---
 
-## QA run — 2026-12-14 (agent)
+## QA run — 2026-12-14 (agent) · re-check page-by-page
 
-**Вердикт: структурно READY · pixel-perfect vs Figma — потрібна ручна design QA**
+**Вердикт: структурно READY на всіх 5 сторінках · pixel-perfect vs Figma — OPEN (ручна design QA)**
 
-Перевірено на live `/v2/` (browser 1440 / 820 / 390 + HTTP).
+Повторна перевірка live `https://www.gostellarai.com/v2/` у browser (CDP) на **1440 / 820 / 390**: hero screenshots, overflow, images (після force-eager + scroll), active nav, gallery filter.
+
+| Сторінка | 1440 | 820 | 390 | Images | Overflow | Active nav / notes |
+| --- | --- | --- | --- | --- | --- | --- |
+| Home `/` | PASS | PASS | PASS | 16/16 | 0 | Home; burger 820/390; header ~80/68/60 |
+| AdTrace | PASS | PASS | PASS | 39/39 | 0 | AdTrace lime active |
+| Gap Map | PASS | PASS | PASS | 10/10 | 0 | Gap Map active; `overflow-x: clip` |
+| Creative Gallery | PASS | PASS | PASS | 24/24 | 0 | filter Fast → 7 visible / 12 hidden |
+| Lucky Days | PASS | PASS | PASS | 14/14 | 0 | Case Study active |
+| Privacy / Terms | 200 | — | — | — | — | stubs only |
 
 | Область | Статус | Деталі |
 | --- | --- | --- |
 | URLs (5 pages + privacy/terms) | PASS | усі HTTP 200 |
-| Shared header/footer | PASS | однаковий chrome, active nav коректний |
-| Секції всіх сторінок | PASS | усі expected `id`/`class` присутні |
-| Images / JS assets | PASS | 0 broken `src` across 5 pages |
-| Gallery filters | PASS | All 19 → Fast withdrawals 7 shown / 12 hidden |
-| Overflow 1440/820/390 | PASS* | `scrollWidth === clientWidth`; GapMap hero floats bleed за край, але `overflow-x: clip` на html |
-| Privacy / Terms content | FAIL | stubs («will be published here») — не з Figma legal |
-| Pixel match Figma 1440/820/390 | OPEN | потрібне side-by-side з Figma frames (spacing/type/assets) |
+| Shared header/footer | PASS | chrome + active nav коректні |
+| Images | PASS | 0 broken після scroll/eager |
+| Gallery filters | PASS | All 19 → Fast withdrawals 7 / 12 hidden |
+| Overflow 1440/820/390 | PASS* | `scrollWidth === clientWidth`; GapMap floats clipped |
+| Privacy / Terms content | FAIL | stubs («will be published here») |
+| Pixel match Figma | OPEN | side-by-side з Figma frames ще потрібен |
 
 **Критичні відкриті пункти**
 
 1. `[!]` Privacy / Terms — placeholder, не фінальний контент
 2. `[ ]` Ручний pixel-diff кожної секції з Figma Desktop / Tablet 820 / Mobile 390
-3. `[!]` GapMap `.gm-hero__bg` / float imgs виходять за 1440 (свідомо `overflow: visible`; скролу немає завдяки `overflow-x: clip`)
+3. `[!]` GapMap hero floats bleed за край (свідомо; скролу немає через `overflow-x: clip`)
 
 ---
 
