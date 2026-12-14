@@ -300,15 +300,21 @@ Figma: **Lucky Days** (Desktop / 820 / 390)
 - [x] Focus states: browser outline на `.btn--purple` (`outline` visible)
 - [x] Alt-тексти: decorative `alt=""` коректні (не missing attribute)
 - [x] Active nav на правильній сторінці
-- [x] Nested card `<footer>` → `aud-card__foot` / `at-brief__test` (a11y fix, local build; deploy pending)
+- [x] Nested card `<footer>` → `aud-card__foot` / `at-brief__test` (a11y) — **deployed** live `/v2/`
 
 ---
 
 ## 11. Deploy / sync checklist
 
-- [x] Live `/v2/` віддає CSS з `?v=` (global 9, header 10, footer 15, home 99, responsive 2)
-- [ ] Preview Pages теж оновлений (не перевірялось у цьому проході)
-- [ ] Після наступних фіксів: `php tools/build-static.php` → push `gostellarai` `/v2` + `gostellar-ai-v2`
+- [x] Live `/v2/` віддає CSS з `?v=` (global 9, header 10, footer 15, **home 100**, adtrace 45, responsive 2)
+- [x] Preview `gostellar-ai-v2` pushed (`3475c9a`)
+- [x] Production `gostellarai` `/v2` pushed (`e64459b`) — verified `aud-card__foot` + `home.css?v=100`
+
+### Visual smoke vs Figma refs (1440)
+
+- [x] Home How-it-works ≈ `home-how-works-user.png` (3 cards light/lime/dark + matrix labels)
+- [x] Home bridge banner ≈ `home-03-bridge.png` (radar dark CTA + GapMap/AdTrace product cards)
+- [ ] Home case-spot / GapMap / AdTrace / Gallery / Lucky Days full frames — OPEN
 
 ---
 
