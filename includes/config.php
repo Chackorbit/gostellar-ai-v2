@@ -50,7 +50,7 @@ const GS_CSS_V = [
     'adtrace' => '44',
     'gallery' => '35',
     'case' => '32',
-    'responsive' => '1',
+    'responsive' => '2',
 ];
 
 const GS_JS_V = [

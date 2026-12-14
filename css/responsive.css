@@ -43,20 +43,31 @@ video {
   .demo__grid,
   .bridge__grid,
   .case-spot__grid,
+  .how__cards,
   .g-hero__top,
   .g-cta__inner,
   .cs-split,
   .pd-strip__inner,
   .at-price__grid,
-  .gm-final__grid {
+  .gm-final__grid,
+  .sol__grid,
+  .price__grid,
+  .audiences__grid,
+  .deliverables__grid {
     grid-template-columns: 1fr !important;
   }
 
-  .hero__visual,
+  .how__cards {
+    gap: 16px !important;
+  }
+
   .demo__visual,
-  .g-cta__stack,
+  .g-cta__stack {
+    justify-self: center;
+    max-width: min(100%, 520px);
+  }
+
   .case-spot__visual {
-    order: -1;
     justify-self: center;
     max-width: min(100%, 520px);
   }
@@ -216,16 +227,22 @@ video {
     flex: 0 0 min(72vw, 260px);
   }
 
-  /* Pricing / solution cards stack */
-  .sol__grid,
-  .price__grid,
-  .audiences__grid {
-    grid-template-columns: 1fr !important;
-  }
-
   .header__mobile .btn {
     width: 100%;
     margin-top: 8px;
+  }
+
+  .how__title {
+    font-size: clamp(1.6rem, 7vw, 2.2rem) !important;
+  }
+
+  .case-spot__stats {
+    grid-template-columns: 1fr !important;
+  }
+
+  .reels {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
   }
 }
 
