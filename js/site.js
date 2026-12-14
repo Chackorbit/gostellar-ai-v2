@@ -1,107 +1,5 @@
 (function () {
-  var year = new Date().getFullYear()
-
-  /* Header links match the Figma frame: How it works, Ad samples, Results, Pricing */
-  var NAV = [
-    { key: 'how', label: 'How it works', href: 'index.html#how-it-works' },
-    { key: 'samples', label: 'Ad samples', href: 'creative-gallery.html' },
-    { key: 'results', label: 'Results', href: 'lucky-days.html' },
-    { key: 'pricing', label: 'Pricing', href: 'index.html#pricing' }
-  ]
-
-  function currentKey() {
-    var file = (window.location.pathname.split('/').pop() || 'index.html').toLowerCase()
-    if (file === 'creative-gallery.html') return 'samples'
-    if (file === 'lucky-days.html') return 'results'
-    if ((file === '' || file === 'index.html') && window.location.hash === '#pricing') return 'pricing'
-    return ''
-  }
-
-  function navLinks(cls, active) {
-    return NAV.map(function (item) {
-      var isActive = item.key === active && active !== ''
-      return (
-        '<a class="' + cls + (isActive ? ' is-active' : '') + '" href="' + item.href + '"' +
-        (isActive ? ' aria-current="page"' : '') + '>' + item.label + '</a>'
-      )
-    }).join('')
-  }
-
-  function headerHTML() {
-    var active = currentKey()
-    return (
-      '<header class="header" id="site-header">' +
-      '  <div class="container header__inner">' +
-      '    <a class="logo" href="index.html" aria-label="GoStellar AI home">GoStellar<span class="logo__ai">AI</span></a>' +
-      '    <nav class="header__nav" aria-label="Primary">' +
-      navLinks('header__link', active) +
-      '    </nav>' +
-      '    <div class="header__actions">' +
-      '      <a class="btn btn--outline btn--sm header__demo" href="index.html#book-demo">Book a Demo</a>' +
-      '      <button class="header__burger" type="button" aria-label="Open menu" aria-expanded="false" data-menu-toggle>' +
-      '        <span></span><span></span><span></span>' +
-      '      </button>' +
-      '    </div>' +
-      '  </div>' +
-      '  <div class="header__mobile">' +
-      navLinks('header__mobile-link', active) +
-      '    <a class="btn btn--lime btn--md" href="index.html#book-demo">Book a Demo</a>' +
-      '  </div>' +
-      '</header>'
-    )
-  }
-
-  function footerHTML() {
-    return (
-      '<footer class="footer">' +
-      '  <div class="container footer__top">' +
-      '    <div class="footer__brand">' +
-      '      <a class="logo" href="index.html" aria-label="GoStellar AI home">GoStellar<span class="logo__ai">AI</span></a>' +
-      '      <p class="footer__tagline">Evidence first, then the ads.</p>' +
-      '    </div>' +
-      '    <div class="footer__col">' +
-      '      <h3 class="footer__col-title">Solutions</h3>' +
-      '      <ul class="footer__list">' +
-      '        <li><a href="gapmap.html">Gap Map</a></li>' +
-      '        <li><a href="adtrace.html">AdTrace</a></li>' +
-      '        <li><a href="creative-gallery.html">Ad production</a></li>' +
-      '      </ul>' +
-      '    </div>' +
-      '    <div class="footer__col">' +
-      '      <h3 class="footer__col-title">Company</h3>' +
-      '      <ul class="footer__list">' +
-      '        <li><a href="index.html#how-it-works">How it works</a></li>' +
-      '        <li><a href="lucky-days.html">Case study</a></li>' +
-      '        <li><a href="index.html#pricing">Pricing</a></li>' +
-      '      </ul>' +
-      '    </div>' +
-      '    <div class="footer__col">' +
-      '      <h3 class="footer__col-title">Contact</h3>' +
-      '      <ul class="footer__list">' +
-      '        <li><a href="mailto:info@gostellarai.com">info@gostellarai.com</a></li>' +
-      '      </ul>' +
-      '    </div>' +
-      '  </div>' +
-      '  <div class="container">' +
-      '    <div class="footer__bar">' +
-      '      <p class="footer__copy">© ' + year + ' GOSTELLARAI</p>' +
-      '      <p class="footer__tags">AI ANALYTICS · AI PRODUCTION · PROPRIETARY AI TECH</p>' +
-      '      <p class="footer__legal"><a href="privacy.html">[PRIVACY]</a> · <a href="terms.html">[TERMS]</a></p>' +
-      '    </div>' +
-      '  </div>' +
-      '  <div class="footer__mark" aria-hidden="true">' +
-      '    <img class="footer__wordmark" src="assets/images/figma/footer-wordmark.png" alt="" width="1440" height="322" />' +
-      '  </div>' +
-      '</footer>'
-    )
-  }
-
-  var headerMount = document.getElementById('header-mount')
-  var footerMount = document.getElementById('footer-mount')
-
-  if (headerMount) headerMount.outerHTML = headerHTML()
-  if (footerMount) footerMount.outerHTML = footerHTML()
-
+  /* Mobile menu — header/footer render from PHP includes (or static HTML build) */
   if (window.GS) window.GS.hydrate(document)
 
   var header = document.getElementById('site-header')
@@ -122,4 +20,36 @@
       })
     })
   }
+
+  /* Pricing hash → active Pricing nav on home */
+  function syncPricingActive() {
+    if (!header) return
+    var file = (window.location.pathname.split('/').pop() || 'index.php').toLowerCase()
+    var isHome =
+      file === '' ||
+      file === 'index.php' ||
+      file === 'index.html'
+    if (!isHome) return
+    var pricing = window.location.hash === '#pricing'
+    header.querySelectorAll('.header__link, .header__mobile-link').forEach(function (link) {
+      var href = link.getAttribute('href') || ''
+      var isPricing = href.indexOf('#pricing') !== -1
+      var label = (link.textContent || '').trim()
+      if (isPricing) {
+        link.classList.toggle('is-active', pricing)
+        if (pricing) link.setAttribute('aria-current', 'page')
+        else link.removeAttribute('aria-current')
+      } else if (label === 'Home') {
+        link.classList.toggle('is-active', !pricing)
+        if (!pricing) link.setAttribute('aria-current', 'page')
+        else {
+          link.classList.remove('is-active')
+          link.removeAttribute('aria-current')
+        }
+      }
+    })
+  }
+
+  syncPricingActive()
+  window.addEventListener('hashchange', syncPricingActive)
 })()

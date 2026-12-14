@@ -1,0 +1,13 @@
+# GoStellar AI — prefer PHP entrypoints; keep old .html URLs working
+DirectoryIndex index.php index.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Legacy HTML → PHP
+  RewriteRule ^index\.html$ index.php [R=301,L]
+  RewriteRule ^gapmap\.html$ gapmap.php [R=301,L]
+  RewriteRule ^adtrace\.html$ adtrace.php [R=301,L]
+  RewriteRule ^creative-gallery\.html$ creative-gallery.php [R=301,L]
+  RewriteRule ^lucky-days\.html$ lucky-days.php [R=301,L]
+</IfModule>

@@ -1,0 +1,248 @@
+/**
+ * Cross-page responsive polish — tablet & mobile.
+ * Loaded after page CSS so these rules can refine without fighting desktop Figma.
+ */
+
+/* ——— Shared: prevent horizontal scroll ——— */
+html {
+  overflow-x: clip;
+}
+
+img,
+svg,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ——— Tablet (≤1199) ——— */
+@media (max-width: 1199px) {
+  .container {
+    width: min(100% - (var(--gs-gutter) * 2), var(--gs-container));
+  }
+
+  .hero__grid,
+  .demo__grid,
+  .g-hero__top,
+  .pd-hero .container,
+  .cs-split,
+  .cs-cta__inner {
+    gap: 28px;
+  }
+
+  .stats__grid,
+  .cs-results,
+  .g-facts__grid {
+    gap: 20px;
+  }
+}
+
+/* ——— Tablet / small laptop (≤991) ——— */
+@media (max-width: 991px) {
+  .hero__grid,
+  .demo__grid,
+  .bridge__grid,
+  .case-spot__grid,
+  .g-hero__top,
+  .g-cta__inner,
+  .cs-split,
+  .pd-strip__inner,
+  .at-price__grid,
+  .gm-final__grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .hero__visual,
+  .demo__visual,
+  .g-cta__stack,
+  .case-spot__visual {
+    order: -1;
+    justify-self: center;
+    max-width: min(100%, 520px);
+  }
+
+  .hero__cta,
+  .g-hero__cta,
+  .g-cta__buttons,
+  .cs-cta__buttons,
+  .pd-hero__cta,
+  .pd-strip__actions,
+  .pd-final__actions,
+  .at-price__cta-wrap {
+    flex-wrap: wrap;
+  }
+
+  .hero__cta .btn,
+  .g-hero__cta .btn,
+  .g-cta__buttons .btn,
+  .cs-cta__buttons .btn,
+  .pd-hero__cta .btn,
+  .pd-strip__actions .btn,
+  .pd-final__actions .btn {
+    flex: 1 1 auto;
+    min-width: min(100%, 200px);
+    justify-content: center;
+  }
+
+  .stats__grid {
+    grid-template-columns: 1fr 1fr !important;
+  }
+
+  .stats__item:last-child,
+  .stats__grid > a {
+    grid-column: 1 / -1;
+  }
+
+  .footer__top {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 28px 24px;
+  }
+
+  .footer__brand {
+    grid-column: 1 / -1;
+  }
+
+  .footer__bar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .footer__wordmark {
+    width: 100%;
+    height: auto;
+  }
+
+  /* Product tables / boards: allow horizontal scroll instead of crushing */
+  .at-table-wrap,
+  .gm-table-wrap,
+  .pd-table-scroll,
+  .deliverables__table,
+  .how-table,
+  .cs-compare {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .g-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .g-masonry {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .ld-deco {
+    opacity: 0.35;
+    pointer-events: none;
+  }
+
+  .ld-features {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+/* ——— Mobile (≤767) ——— */
+@media (max-width: 767px) {
+  h1,
+  .hero__title,
+  .pd-display,
+  .g-hero__title,
+  .ld-hero__title,
+  .cs-headline,
+  .cs-title {
+    font-size: clamp(1.75rem, 8.2vw, 2.4rem) !important;
+    line-height: 1.08 !important;
+  }
+
+  .hero__subtitle,
+  .g-hero__sub,
+  .g-hero__desc,
+  .pd-lead,
+  .cs-text,
+  .cs-lead {
+    font-size: 0.98rem;
+  }
+
+  .hero__cta .btn,
+  .g-hero__cta .btn,
+  .g-cta__buttons .btn,
+  .cs-cta__buttons .btn,
+  .pd-hero__cta .btn,
+  .pd-strip__actions .btn,
+  .pd-final__actions .btn,
+  .bridge__banner .btn {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .stats__grid,
+  .g-facts__grid,
+  .cs-results,
+  .cs-meta-bar__grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .footer__top {
+    grid-template-columns: 1fr !important;
+  }
+
+  .g-masonry {
+    grid-template-columns: 1fr !important;
+  }
+
+  .g-fan,
+  .hero__phones,
+  .hero__visual {
+    max-width: 100%;
+  }
+
+  .hero-phone,
+  .hero__phones img {
+    max-width: 100%;
+  }
+
+  .cs-reel__track,
+  .cs-strip__track {
+    gap: 12px;
+    padding-inline: var(--gs-gutter);
+  }
+
+  .cs-ad,
+  .cs-reel__item {
+    flex: 0 0 min(72vw, 260px);
+  }
+
+  /* Pricing / solution cards stack */
+  .sol__grid,
+  .price__grid,
+  .audiences__grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .header__mobile .btn {
+    width: 100%;
+    margin-top: 8px;
+  }
+}
+
+/* ——— Small phones (≤479) ——— */
+@media (max-width: 479px) {
+  .btn--md {
+    min-height: 44px;
+    padding: 0 16px;
+    font-size: 0.875rem;
+  }
+
+  .g-chip {
+    font-size: 0.8rem;
+  }
+
+  .footer__tags {
+    font-size: 0.7rem;
+    letter-spacing: 0.02em;
+  }
+}

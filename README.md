@@ -1,6 +1,6 @@
-# GoStellar AI — `/v2` (vanilla HTML/CSS/JS)
+# GoStellar AI — `/v2` (PHP + CSS/JS)
 
-Простий статичний лендінг під додатковий шлях на домені:
+Лендінг під шлях на домені:
 
 `https://gostellarai.com/v2/`
 
@@ -8,46 +8,79 @@
 
 ```text
 /
-├── index.html              # Home
-├── gapmap.html
-├── adtrace.html
-├── creative-gallery.html
-├── lucky-days.html
-├── css/
-│   ├── tokens.css
-│   ├── global.css
-│   ├── header.css
-│   ├── footer.css
-│   ├── home.css
-│   └── page.css
+├── index.php                 # Home
+├── gapmap.php
+├── adtrace.php
+├── creative-gallery.php
+├── lucky-days.php
+├── includes/
+│   ├── config.php            # nav, URLs, helpers
+│   ├── tokens.php            # color/layout token map (sync with css/tokens.css)
+│   ├── buttons.php           # gs_btn() / gs_btn_pair()
+│   ├── animations.php        # data-anim helpers
+│   ├── head.php
+│   ├── header.php            # shared header
+│   ├── footer.php            # shared footer
+│   └── scripts.php
+├── css/                      # tokens + page styles
 ├── js/
-│   └── site.js             # header/footer + mobile menu
+│   ├── site.js               # mobile menu + hydrate
+│   ├── components.js
+│   └── gallery.js
 └── assets/
-    ├── images/             # експорт з Figma
-    └── icons/
 ```
+
+Старі `*.html` редіректять на відповідні `*.php` (і через `.htaccess`).
 
 ## Локальний перегляд
 
-З кореня проєкту:
+Потрібен PHP 8+:
 
 ```bash
-python3 -m http.server 5173
+php -S 127.0.0.1:8765 -t .
 ```
 
-Потім відкрий: [http://localhost:5173/](http://localhost:5173/)
+Відкрий: [http://127.0.0.1:8765/](http://127.0.0.1:8765/)
 
-Або просто відкрий `index.html` у браузері.
+## Перевикористовувані компоненти
 
-## Деплой на gostellarai.com/v2
+```php
+<?php
+$page_key = 'gapmap';
+$page_title = 'GapMap — GoStellar AI';
+$page_styles = ['product.css', 'gapmap.css'];
+require __DIR__ . '/includes/head.php';
+?>
+<body class="pd page-gapmap">
+<?php require __DIR__ . '/includes/header.php'; ?>
+<main>
+  <?= gs_btn('Order GapMap', 'index.php#book-demo', ['variant' => 'indigo', 'chev' => true]) ?>
+</main>
+<?php require __DIR__ . '/includes/footer.php'; ?>
+<?php require __DIR__ . '/includes/scripts.php'; ?>
+</body>
+</html>
+```
 
-Завантаж увесь вміст цієї папки в директорію `/v2` на хостингу:
+Кольори й типографіка — у `css/tokens.css` (дзеркало в `includes/tokens.php`).
 
-- `/v2/index.html`
-- `/v2/css/...`
-- `/v2/js/...`
-- `/v2/assets/...`
+Якщо сайт лежить не в корені (наприклад `/v2`), вистав у `includes/config.php`:
 
-## Примітка
+```php
+define('GS_BASE', '/v2');
+```
 
-На `gostellarai.com/v2` зараз уже є інша Creative Services сторінка. Перед деплоєм узгодь, чи цей білд **замінює** її, чи потрібен інший шлях (наприклад `/v3`).
+## Статичний білд (GitHub Pages)
+
+`gostellarai.com` на GitHub Pages — PHP там не виконується. Для деплою:
+
+```bash
+php tools/build-static.php
+```
+
+Отримаєш `dist/` зі статичними `.html` + `css` / `js` / `assets`.
+
+- Preview: https://chackorbit.github.io/gostellar-ai-v2/
+- Production path: https://www.gostellarai.com/v2/
+
+Локально з PHP зручніше (`*.php` + `includes/`). Перед пушем на Pages завжди ганяй `build-static.php` і оновлюй кореневі `.html`.
