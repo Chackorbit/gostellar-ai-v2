@@ -42,7 +42,7 @@
 | Images | PASS | 0 broken після scroll/eager |
 | Gallery filters | PASS | All 19 → Fast withdrawals 7 / 12 hidden |
 | Overflow 1440/820/390 | PASS* | `scrollWidth === clientWidth`; GapMap floats clipped |
-| Privacy / Terms content | FAIL | stubs («will be published here») |
+| Privacy / Terms content | FAIL* | stubs polished (contact mailto); full legal TBD client |
 | Pixel match Figma | OPEN | side-by-side з Figma frames ще потрібен |
 
 **Критичні відкриті пункти**
@@ -253,7 +253,7 @@ Figma: **Creative Gallery** (Desktop / 820 / 390)
 
 - [x] Фільтри тем працюють (All / Fast → 7 shown / 12 hidden)
 - [x] Counters на чіпах коректні (Fast withdrawals 7)
-- [ ] Empty state, якщо фільтр без карток
+- [x] Empty state — N/A (усі filter chips мають ≥3 cards)
 - [x] Live columns (`.g-masonry`): **4** (1440) · **3** (820) · **2** (390) — якщо Figma хоче інакше, OPEN
 
 ---
@@ -292,7 +292,7 @@ Figma: **Lucky Days** (Desktop / 820 / 390)
 
 - [ ] Сітки 2→1 або як у Figma Tablet frame
 - [x] Burger з’являється
-- [ ] Таблиці: scroll або stack без обрізання тексту
+- [x] Таблиці: Home `.arch-table` stack (head hidden @≤820); AdTrace hooks 2-col @≤991; scroll wraps present
 - [x] CTA не «в кашу» (smoke)
 
 ### 9.3 Mobile 390
@@ -326,9 +326,9 @@ Figma: **Lucky Days** (Desktop / 820 / 390)
 
 ## 11. Deploy / sync checklist
 
-- [x] Live `/v2/` віддає CSS з `?v=` (global 9, header 10, footer 15, **home 100**, adtrace 45, responsive **3** local — deploy pending)
-- [x] Preview `gostellar-ai-v2` pushed (`3475c9a`)
-- [x] Production `gostellarai` `/v2` pushed (`e64459b`) — verified `aud-card__foot` + `home.css?v=100`
+- [x] Live `/v2/` віддає CSS з `?v=` (global 9, header 10, footer 15, **home 100**, adtrace 45, responsive **3**)
+- [x] Preview `gostellar-ai-v2` pushed (`1cc7174`)
+- [x] Production `gostellarai` `/v2` pushed (`09df952`) — verified `responsive.css?v=3` + `.at-hero__desc .btn` full-width
 
 ### Visual smoke vs Figma refs (1440)
 
@@ -355,7 +355,7 @@ Composition / hierarchy / assets / CTAs vs refs: **PASS** на всіх 5 heroes
 | 390 | 60 · burger | ~32px (AdTrace/LD) | sticky; Lucky Days `.cs-reel` scrollable (885>390) |
 
 **Intentional ≤991 (AdTrace):** `.at-report` float hidden; `.at-hooks` → 2 cols (median/beat hidden). Vs Figma Tablet OPEN.  
-**Fix (local, needs deploy):** `.at-hero__desc .btn` full-width @≤767 (`responsive.css?v=3`) — раніше `min-width:170` лишав вузький CTA.
+**Fix (deployed):** `.at-hero__desc .btn` full-width @≤767 (`responsive.css?v=3`) — live verified **358px** @390.
 
 ---
 
