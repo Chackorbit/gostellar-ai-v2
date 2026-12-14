@@ -185,7 +185,8 @@ video {
   .pd-hero__cta .btn,
   .pd-strip__actions .btn,
   .pd-final__actions .btn,
-  .bridge__banner .btn {
+  .bridge__banner .btn,
+  .at-hero__desc .btn {
     width: 100%;
     min-width: 0;
   }

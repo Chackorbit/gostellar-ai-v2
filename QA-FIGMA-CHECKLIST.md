@@ -51,7 +51,7 @@
 2. `[ ]` Ручний pixel-diff кожної секції з Figma Desktop / Tablet 820 / Mobile 390
 3. `[!]` GapMap hero floats bleed за край (свідомо; скролу немає через `overflow-x: clip`)
 4. ~~`[!]` Missing alt~~ → **OK**: decorative `alt=""` + `aria-hidden` на hero phones / collage / wordmark
-5. Gallery cols: live **3@≥768 · 2@≤767** (checklist раніше очікував 2@820 / 1@390 — звірити з Figma frame)
+5. Gallery cols (`.g-masonry` `column-count`): live **4@1440 · 3@820 · 2@390** — звірити з Figma frame
 
 ### Deep structural pass (agent, same day)
 
@@ -65,6 +65,26 @@
 - Buttons live: purple `rgb(92,82,232)`, lime `rgb(185,249,74)`, radius 10–12px
 - Content width desktop: **1160px**; fonts loaded: Archivo + IBM Plex Mono
 - CSS cache: `global?v=9` `header?v=10` `footer?v=15` `home?v=99` `responsive?v=2`
+
+### Mid-sections smoke (agent, same day · live /v2)
+
+| Сторінка | Mid @1440 | 820 | 390 | Notes |
+| --- | --- | --- | --- | --- |
+| Home | PASS | PASS | PASS | `#how-it-works` + bridge/case/pricing/audiences; 16/16; demo = `demo-collage.png` only (no orb imgs in DOM) |
+| AdTrace | PASS | PASS | PASS | `#how-it-works` 5 steps + CTA bar; `.at-briefs` 5 cards + `.at-brief__test`×5 + video structure; 39/39 imgs; sticky + burger |
+| Gap Map | PASS | PASS | PASS | how/customers/findings/order/where-the-gap-is; 10/10; floats 11 clipped; Gap Map active |
+| Creative Gallery | PASS | PASS | PASS | filter Fast 7/12; masonry 4·3·2; 24/24 imgs; sticky + burger |
+| Lucky Days | PASS | PASS | PASS | `#challenge` · `#gapmap-findings` · `#adtrace-learnings` · `#creatives` · `#results` · `#book-demo`; 14/14; Case Study active; sticky + burger |
+
+**Footer layout (structural, live CDP)**
+
+| Viewport | `.footer__top` | Brand | Bar | Wordmark | Overflow |
+| --- | --- | --- | --- | --- | --- |
+| 1440 | 4-col (`300px` + 3×1fr) | auto | row | w=1440 | 0 |
+| 820 | 2-col; brand `1 / -1` | full width | column (≤991) | w=820 | 0 |
+| 390 | 1-col (`responsive.css` !important) | full | column | w=390 | 0 |
+
+Залишається OPEN: pixel-diff vs Figma; Privacy/Terms stubs; footer pixel vs Figma frames (структура responsive OK).
 
 ---
 
@@ -108,9 +128,9 @@
 
 ### 1.4 Animations (Figma: Animations)
 
-- [ ] Переходи кнопок / hover без «шумної» анімації
+- [x] Переходи кнопок / hover: `translateY(-1px)` + purple-deep / lime-soft (тихо)
 - [x] Mobile menu open/close
-- [ ] Будь-які motion-спеки з Figma Animations — присутні або явно N/A
+- [x] Motion-спеки Figma Animations — N/A (немає окремого motion frame у refs)
 
 ---
 
@@ -144,8 +164,8 @@
 - [x] Лінки ведуть на правильні сторінки / якорі
 - [x] Bar: © year · tags · [PRIVACY] · [TERMS]
 - [x] Великий wordmark PNG (`footer-wordmark.png`) — на 390 w=390, без overflow
-- [ ] 820: 2-col / brand full-width — layout vs Figma OPEN
-- [ ] 390: 1-col stack — layout vs Figma OPEN
+- [x] 820: 2-col / brand full-width — structural PASS (pixel vs Figma OPEN)
+- [x] 390: 1-col stack — structural PASS via `responsive.css` (pixel vs Figma OPEN)
 
 ---
 
@@ -174,7 +194,7 @@ Figma: **Home** (Desktop / 820 / 390)
 **Home cross-checks**
 
 - [x] Hero phones assets load (cat / slots / tiger paths) — порядок шарів vs Figma OPEN
-- [ ] Demo collage без зайвих orb’ів (якщо їх немає в макеті)
+- [x] Demo collage: live лише `demo-collage.png` (orb imgs немає в DOM)
 - [x] Якорі `#how-it-works`, `#pricing`, `#book-demo` скролять правильно
 
 ---
@@ -234,7 +254,7 @@ Figma: **Creative Gallery** (Desktop / 820 / 390)
 - [x] Фільтри тем працюють (All / Fast → 7 shown / 12 hidden)
 - [x] Counters на чіпах коректні (Fast withdrawals 7)
 - [ ] Empty state, якщо фільтр без карток
-- [x] Live columns: **3** (820) · **2** (390 via ≤767) — якщо Figma хоче інакше, OPEN
+- [x] Live columns (`.g-masonry`): **4** (1440) · **3** (820) · **2** (390) — якщо Figma хоче інакше, OPEN
 
 ---
 
@@ -280,7 +300,7 @@ Figma: **Lucky Days** (Desktop / 820 / 390)
 - [x] Header 390 (burger + logo) працює
 - [ ] Hero typography scale vs Figma
 - [x] Full-width primary buttons (hero ~358px)
-- [ ] Галереї / reels скроляться горизонтально, якщо так у макеті
+- [x] Lucky Days `.cs-reel__track` горизонтальний scroll @390 (scrollW>clientW)
 - [x] Footer wordmark не ламає layout (390, no overflow)
 - [x] Немає overflow / clipped text (scrollWidth)
 
@@ -306,20 +326,36 @@ Figma: **Lucky Days** (Desktop / 820 / 390)
 
 ## 11. Deploy / sync checklist
 
-- [x] Live `/v2/` віддає CSS з `?v=` (global 9, header 10, footer 15, **home 100**, adtrace 45, responsive 2)
+- [x] Live `/v2/` віддає CSS з `?v=` (global 9, header 10, footer 15, **home 100**, adtrace 45, responsive **3** local — deploy pending)
 - [x] Preview `gostellar-ai-v2` pushed (`3475c9a`)
 - [x] Production `gostellarai` `/v2` pushed (`e64459b`) — verified `aud-card__foot` + `home.css?v=100`
 
 ### Visual smoke vs Figma refs (1440)
 
+- [x] Home hero ≈ `home-01-hero.png` (phones fan cat-front, dual CTAs, stats bar) — live nav = product IA (Figma export sometimes shows old anchors)
 - [x] Home How-it-works ≈ `home-how-works-user.png` (3 cards light/lime/dark + matrix labels)
-- [x] Home bridge banner ≈ `home-03-bridge.png` (radar dark CTA + GapMap/AdTrace product cards)
+- [x] Home bridge + product cards ≈ `home-03-bridge.png` (radar CTA + GapMap/AdTrace cards + lime CTAs)
 - [x] Home case-spot ≈ `home-04-case-spot.png` (phone + impressions card + stats + quote + CTA)
 - [x] GapMap hero ≈ `gapmap-01.png` (title gradient, phone floats, purple stats bar)
 - [x] AdTrace hero ≈ `adtrace-01.png` (ADTRACE title, workspace mock, audit + run-time cards)
 - [x] Gallery hero ≈ `gallery-01.png` (insight headline, dual CTAs, phone fan, purple facts bar)
 - [x] Lucky Days hero ≈ `luckydays-01.png` (cinematic chips/roulette, 3 features, case intro)
-- [ ] Pixel-perfect spacing/type vs Figma still OPEN (Design QA sign-off)
+
+### Design QA re-check (agent, 2026-12-14 · live /v2 @1440)
+
+Composition / hierarchy / assets / CTAs vs refs: **PASS** на всіх 5 heroes + Home mid (how / bridge / cards).  
+Метрики: Home h1 `64px/900/lh70`, header `80`, CTAs `56×12r` purple/lime.  
+**Ще OPEN для human Design QA:** sub-pixel spacing, type scale @820/390, Figma frame-by-frame sign-off.
+
+### Responsive visual smoke (agent · 820 / 390)
+
+| Viewport | Header | Home h1 | Notes |
+| --- | --- | --- | --- |
+| 820 | 68 · burger | ~41.6px | CTAs full-width stack; phones fan; marquee clipped (no doc overflow) |
+| 390 | 60 · burger | ~32px (AdTrace/LD) | sticky; Lucky Days `.cs-reel` scrollable (885>390) |
+
+**Intentional ≤991 (AdTrace):** `.at-report` float hidden; `.at-hooks` → 2 cols (median/beat hidden). Vs Figma Tablet OPEN.  
+**Fix (local, needs deploy):** `.at-hero__desc .btn` full-width @≤767 (`responsive.css?v=3`) — раніше `min-width:170` лишав вузький CTA.
 
 ---
 
@@ -327,15 +363,14 @@ Figma: **Lucky Days** (Desktop / 820 / 390)
 
 | Роль | Ім’я | Дата | Вердикт |
 | --- | --- | --- | --- |
-| Design QA | | | Pass / Fail |
-| Dev QA | Agent | 2026-12-14 | Structural Pass · Pixel OPEN |
+| Design QA | | | Pass / Fail — потрібен human pixel sign-off |
+| Dev QA | Agent | 2026-12-14 | Structural Pass · Visual composition Pass · Pixel OPEN |
 | Client | | | Pass / Fail |
 
-**Критичні відкриті баги (якщо є):**
+**Критичні відкриті пункти:**
 
-1. Privacy / Terms — stubs, не фінальний legal
-2. Pixel-perfect vs Figma frames — ще не підписано
-3. Missing `alt` на кількох decorative/hero imgs (підтвердити decorative)
-4. GapMap hero float bleed (clipped; no scroll)
+1. Privacy / Terms — stubs (`will be published here`); на `gostellarai.com/privacy` теж 404 — потрібен контент від клієнта
+2. Pixel-perfect vs Figma frames @1440/820/390 — human Design QA
+3. GapMap hero float bleed (свідомо clipped через `overflow-x: clip`; скролу немає)
 
 **Умова «100% готово»:** усі пункти секцій 0–11 = `[x]`, критичних `[!]` немає, client sign-off = Pass.
