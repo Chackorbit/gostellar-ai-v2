@@ -3,12 +3,14 @@
 /* Hero */
 .gm-hero {
   padding: calc(var(--gs-header-h) + 64px) 0 56px;
-  /* Float cards stick past the phone — don't clip them */
-  overflow: visible;
+  /* Keep float cards visible inside hero, clip page-level bleed */
+  overflow-x: clip;
+  overflow-y: visible;
 }
 
 .gm-hero.pd-hero {
-  overflow: visible;
+  overflow-x: clip;
+  overflow-y: visible;
 }
 
 .gm-hero__bg {
