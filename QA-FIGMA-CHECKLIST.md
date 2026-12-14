@@ -316,7 +316,10 @@ Figma: **Lucky Days** (Desktop / 820 / 390)
 - [x] Home bridge banner ≈ `home-03-bridge.png` (radar dark CTA + GapMap/AdTrace product cards)
 - [x] Home case-spot ≈ `home-04-case-spot.png` (phone + impressions card + stats + quote + CTA)
 - [x] GapMap hero ≈ `gapmap-01.png` (title gradient, phone floats, purple stats bar)
-- [ ] AdTrace / Gallery / Lucky Days full frames — OPEN (pixel spacing still Design QA)
+- [x] AdTrace hero ≈ `adtrace-01.png` (ADTRACE title, workspace mock, audit + run-time cards)
+- [x] Gallery hero ≈ `gallery-01.png` (insight headline, dual CTAs, phone fan, purple facts bar)
+- [x] Lucky Days hero ≈ `luckydays-01.png` (cinematic chips/roulette, 3 features, case intro)
+- [ ] Pixel-perfect spacing/type vs Figma still OPEN (Design QA sign-off)
 
 ---
 
