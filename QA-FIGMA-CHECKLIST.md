@@ -314,7 +314,9 @@ Figma: **Lucky Days** (Desktop / 820 / 390)
 
 - [x] Home How-it-works ≈ `home-how-works-user.png` (3 cards light/lime/dark + matrix labels)
 - [x] Home bridge banner ≈ `home-03-bridge.png` (radar dark CTA + GapMap/AdTrace product cards)
-- [ ] Home case-spot / GapMap / AdTrace / Gallery / Lucky Days full frames — OPEN
+- [x] Home case-spot ≈ `home-04-case-spot.png` (phone + impressions card + stats + quote + CTA)
+- [x] GapMap hero ≈ `gapmap-01.png` (title gradient, phone floats, purple stats bar)
+- [ ] AdTrace / Gallery / Lucky Days full frames — OPEN (pixel spacing still Design QA)
 
 ---
 
