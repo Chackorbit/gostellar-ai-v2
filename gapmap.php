@@ -161,34 +161,71 @@ require __DIR__ . '/includes/head.php';
           </div>
 
           <div class="gm-sentiment" aria-label="Theme share by sentiment">
+            <div class="gm-sentiment__head">
+              <h3>Every theme, ranked</h3>
+              <span>Share of 207 themed comments</span>
+            </div>
+            <div class="gm-sentiment__scale" aria-hidden="true">
+              <span>Theme</span>
+              <div class="gm-sentiment__scale-track">
+                <span>0%</span><span>10%</span><span>20%</span><span>30%</span>
+              </div>
+              <b>Share</b>
+            </div>
+            <!-- Bar widths = share / 30% scale (Figma axis) -->
+            <div class="gm-sentiment__row is-lead">
+              <span>Free-play ritual</span>
+              <i class="gm-sentiment__bar gm-sentiment__bar--pos" style="--w: 86.7%"></i>
+              <b>26%</b>
+            </div>
+            <div class="gm-sentiment__row">
+              <span>High-value prize interest</span>
+              <i class="gm-sentiment__bar gm-sentiment__bar--pos" style="--w: 53.3%"></i>
+              <b>16%</b>
+            </div>
+            <div class="gm-sentiment__row">
+              <span>Favourite game titles</span>
+              <i class="gm-sentiment__bar gm-sentiment__bar--neutral" style="--w: 46.7%"></i>
+              <b>14%</b>
+            </div>
+            <div class="gm-sentiment__row">
+              <span>Trust / no scams</span>
+              <i class="gm-sentiment__bar gm-sentiment__bar--pain" style="--w: 30%"></i>
+              <b>9%</b>
+            </div>
+            <div class="gm-sentiment__row">
+              <span>High-value prize proof</span>
+              <i class="gm-sentiment__bar gm-sentiment__bar--pos" style="--w: 26.7%"></i>
+              <b>8%</b>
+            </div>
+            <div class="gm-sentiment__row">
+              <span>Responsible-gambling loss</span>
+              <i class="gm-sentiment__bar gm-sentiment__bar--pain" style="--w: 23.3%"></i>
+              <b>7%</b>
+            </div>
             <div class="gm-sentiment__row">
               <span>Live table experience</span>
-              <i class="gm-sentiment__bar gm-sentiment__bar--pain" style="--w: 72%"></i>
+              <i class="gm-sentiment__bar gm-sentiment__bar--pain" style="--w: 13.3%"></i>
               <b>4%</b>
             </div>
             <div class="gm-sentiment__row">
               <span>Promo fulfilment</span>
-              <i class="gm-sentiment__bar gm-sentiment__bar--pain" style="--w: 70%"></i>
+              <i class="gm-sentiment__bar gm-sentiment__bar--pain" style="--w: 13.3%"></i>
               <b>4%</b>
             </div>
             <div class="gm-sentiment__row">
               <span>Game-specific hooks</span>
-              <i class="gm-sentiment__bar gm-sentiment__bar--neutral" style="--w: 54%"></i>
+              <i class="gm-sentiment__bar gm-sentiment__bar--neutral" style="--w: 10%"></i>
               <b>3%</b>
             </div>
             <div class="gm-sentiment__row">
               <span>Fast withdrawals</span>
-              <i class="gm-sentiment__bar gm-sentiment__bar--pain" style="--w: 22%"></i>
+              <i class="gm-sentiment__bar gm-sentiment__bar--pain" style="--w: 3.3%"></i>
               <b>1%</b>
             </div>
             <div class="gm-sentiment__row">
               <span>Rewards programme</span>
-              <i class="gm-sentiment__bar gm-sentiment__bar--pos" style="--w: 20%"></i>
-              <b>1%</b>
-            </div>
-            <div class="gm-sentiment__row">
-              <span>Community / conversation</span>
-              <i class="gm-sentiment__bar gm-sentiment__bar--pos" style="--w: 18%"></i>
+              <i class="gm-sentiment__bar gm-sentiment__bar--pos" style="--w: 3.3%"></i>
               <b>1%</b>
             </div>
             <div class="gm-sentiment__foot">

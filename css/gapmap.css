@@ -51,12 +51,27 @@
   min-height: 430px;
   display: flex;
   flex-direction: column;
+  /* Figma title bleeds into the phone column (~808px wide) */
+  overflow: visible;
 }
 
 .gm-hero__title {
   margin-top: 20px;
-  font-size: clamp(4rem, 10.4vw, 9.4rem);
+  /* Figma gm-sec-hero: GAPMAP ~177×808 @1440 */
+  font-size: clamp(4.5rem, 13.3vw, 12rem);
+  font-stretch: 88%;
+  font-variation-settings: 'wdth' 88, 'wght' 900;
+  letter-spacing: -0.01em;
   display: flex;
+  width: max-content;
+  max-width: none;
+  position: relative;
+  z-index: 2;
+}
+
+.gm-hero__title .gap,
+.gm-hero__title .map {
+  flex-shrink: 0;
 }
 
 .gm-hero__title .gap {
@@ -300,20 +315,28 @@
 
 .gm-ask__meta .pd-eyebrow {
   margin: 0;
+  /* Figma gm-sec-customers: muted grey, not indigo */
+  color: #9fa0a6;
+}
+
+/* Figma how / findings / where: section eyebrows are muted grey */
+.page-gapmap .pd-section__head .pd-eyebrow {
+  color: #9fa0a6;
 }
 
 .gm-ask__chip {
   display: inline-flex;
   align-items: center;
-  padding: 6px 12px;
-  border-radius: 999px;
-  background: var(--gs-lime);
+  padding: 4px 10px;
+  border-radius: 3px;
+  background: #c8f229;
   color: var(--pd-ink);
   font-family: var(--gs-font-mono);
   font-size: 0.58rem;
-  font-weight: 600;
-  letter-spacing: 0.12em;
+  font-weight: 700;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
+  line-height: 1.2;
 }
 
 .gm-ask__pill {
@@ -392,13 +415,73 @@
   background: #fff;
 }
 
+.gm-sentiment__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px 16px;
+  margin-bottom: 14px;
+}
+
+.gm-sentiment__head h3 {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--pd-ink);
+}
+
+.gm-sentiment__head span {
+  font-family: var(--gs-font-mono);
+  font-size: 0.62rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(15, 16, 23, 0.5);
+}
+
+.gm-sentiment__scale {
+  display: grid;
+  grid-template-columns: minmax(140px, 0.9fr) minmax(0, 1.6fr) 42px;
+  gap: 14px;
+  margin-bottom: 8px;
+  font-family: var(--gs-font-mono);
+  font-size: 0.56rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(15, 16, 23, 0.42);
+}
+
+.gm-sentiment__scale-track {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.gm-sentiment__scale-track span:last-child {
+  text-align: right;
+}
+
+.gm-sentiment__scale b {
+  text-align: right;
+  font-weight: 600;
+}
+
 .gm-sentiment__row {
   display: grid;
   grid-template-columns: minmax(140px, 0.9fr) minmax(0, 1.6fr) 42px;
   gap: 14px;
   align-items: center;
-  margin-bottom: 10px;
+  margin-bottom: 8px;
+  padding: 6px 8px;
+  margin-inline: -8px;
+  border-radius: 6px;
   font-size: 0.84rem;
+}
+
+.gm-sentiment__row.is-lead {
+  background: rgba(200, 242, 41, 0.22);
 }
 
 .gm-sentiment__row b {
@@ -413,11 +496,11 @@
   height: 10px;
   width: var(--w, 40%);
   max-width: 100%;
-  border-radius: 3px;
+  border-radius: 999px;
 }
 
 .gm-sentiment__bar--pain {
-  background: #e24b4b;
+  background: var(--pd-red);
 }
 
 .gm-sentiment__bar--neutral {
@@ -425,7 +508,7 @@
 }
 
 .gm-sentiment__bar--pos {
-  background: var(--gs-lime);
+  background: #c8f229;
 }
 
 .gm-sentiment__foot {
@@ -465,7 +548,7 @@
 }
 
 .gm-sentiment__legend .pain {
-  background: #e24b4b;
+  background: var(--pd-red);
 }
 
 .gm-voices {
