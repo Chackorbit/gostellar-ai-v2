@@ -1413,7 +1413,22 @@
   line-height: 1.2;
 }
 
-/* Figma: row1 = 3 equal; row2 = 2 equal half-width cards */
+/* Figma at-sec-briefs card grid — single plate (exact 3+2 gaps/sizes) */
+.at-briefs-plate {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  line-height: 0;
+}
+
+.at-briefs-plate img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Legacy HTML brief cards (unused on plate layout; kept for fallback) */
 .at-briefs {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
@@ -1441,7 +1456,6 @@
   min-height: 240px;
 }
 
-/* Figma plate crops — no CSS card chrome */
 .at-brief--plate {
   margin: 0;
   padding: 0;
@@ -1460,6 +1474,15 @@
 
 #briefs .pd-section__head {
   margin-bottom: 28px;
+}
+
+/* Figma at-sec-briefs: eyebrow is muted grey, not indigo */
+#briefs .pd-eyebrow {
+  color: #9fa0a6;
+}
+
+#briefs .at-chip-run {
+  background: #c8f229;
 }
 
 #briefs .at-pill {
