@@ -969,6 +969,11 @@
     padding-bottom: 48px;
   }
 
+  /* Keep nowrap title inside the container (8.6vw was flush at 768) */
+  .at-hero__title {
+    font-size: clamp(3rem, 7.6vw, 5.5rem);
+  }
+
   .at-hero__top {
     grid-template-columns: 1fr;
     grid-template-areas:

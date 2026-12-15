@@ -54,7 +54,8 @@
   font-stretch: calc(var(--gs-display-wdth-soft) * 1%);
   font-variation-settings: 'wdth' var(--gs-display-wdth-soft), 'wght' 900;
   line-height: 1.02;
-  letter-spacing: -0.035em;
+  /* Soft tracking on mid/mobile — desktop ≥1440 uses tighter -0.07em */
+  letter-spacing: -0.02em;
   text-transform: uppercase;
   font-synthesis: none;
 }
@@ -320,7 +321,7 @@
     font-stretch: calc(var(--gs-display-wdth-soft) * 1%);
     font-variation-settings: 'wdth' var(--gs-display-wdth-soft), 'wght' 900;
     line-height: 1.08;
-    letter-spacing: -0.04em;
+    letter-spacing: -0.025em;
   }
 
   .hero__title-accent {

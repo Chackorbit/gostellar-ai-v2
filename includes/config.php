@@ -45,12 +45,12 @@ const GS_CSS_V = [
     'header' => '12',
     'footer' => '16',
     'product' => '16',
-    'home' => '102',
+    'home' => '103',
     'gapmap' => '79',
-    'adtrace' => '47',
+    'adtrace' => '48',
     'gallery' => '37',
     'case' => '34',
-    'responsive' => '3',
+    'responsive' => '4',
 ];
 
 const GS_JS_V = [
