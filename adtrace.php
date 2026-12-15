@@ -587,40 +587,55 @@ require __DIR__ . '/includes/head.php';
       </section>
 
       <!-- Ads we created -->
-      <section class="pd-section pd-section--dark" id="ads-created">
+      <section class="pd-section at-library" id="ads-created">
         <div class="container">
           <div class="at-gallery-head">
             <div>
-              <span class="pd-eyebrow pd-eyebrow--lime">05 · What to run</span>
-              <div class="at-chips at-chips--dark">
+              <span class="pd-eyebrow">05 · What to run</span>
+              <div class="at-chips">
                 <span>Sample run</span><span>Lucky Days</span><span>iGaming</span>
               </div>
-              <h2 class="pd-h2 pd-h2--light">The ads we created<br /><em>from this map.</em></h2>
+              <h2 class="pd-h2">The ads we created<br /><em>from this map.</em></h2>
               <p class="at-gallery-note">
                 Each ad is tagged to its brief. Hundreds of variations across formats and placements.
               </p>
             </div>
-            <div class="at-gallery-head__actions">
-              <a class="btn btn--indigo btn--md pd-btn-chev" href="<?= gs_e(gs_page('index', 'book-demo')) ?>">Order creatives like these</a>
-              <a class="btn btn--outline btn--md" href="<?= gs_e(gs_page('creative-gallery')) ?>">See the full gallery</a>
-            </div>
           </div>
           <div class="at-gallery at-gallery--created">
             <figure class="at-tile at-tile--created">
-              <img src="assets/images/adtrace/created-01.png" alt="Lucky Days static: Candy or Thunder? — Brief 03 Game rotation" />
+              <img src="assets/images/adtrace/created-01.png" alt="Lucky Days video: Slots — Brief 03 Game rotation" />
             </figure>
             <figure class="at-tile at-tile--created">
-              <img src="assets/images/adtrace/created-02.png" alt="Lucky Days static: Shuffle up and deal — Brief 03 Game rotation" />
+              <img src="assets/images/adtrace/created-02.png" alt="Lucky Days video: Roulette — Brief 03 Game rotation" />
             </figure>
             <figure class="at-tile at-tile--created">
-              <img src="assets/images/adtrace/created-03.png" alt="Lucky Days static: Play your ace — Brief 01 Say it once" />
+              <img src="assets/images/adtrace/created-03.png" alt="Lucky Days video: Blackjack — Brief 03 Game rotation" />
             </figure>
             <figure class="at-tile at-tile--created">
-              <img src="assets/images/adtrace/created-04.png" alt="Lucky Days static: That slot feeling — Brief 01 Say it once" />
+              <img src="assets/images/adtrace/created-04.png" alt="Lucky Days video: Snails — Brief 02 Frustration to fix" />
             </figure>
             <figure class="at-tile at-tile--created">
-              <img src="assets/images/adtrace/created-05.png" alt="Lucky Days static: You can almost hear it — Brief 01 Say it once" />
+              <img src="assets/images/adtrace/created-05.png" alt="Lucky Days video: Waiting — Brief 02 Frustration to fix" />
             </figure>
+            <figure class="at-tile at-tile--created">
+              <img src="assets/images/adtrace/created-06.png" alt="Lucky Days static: Candy or Thunder? — Brief 03 Game rotation" />
+            </figure>
+            <figure class="at-tile at-tile--created">
+              <img src="assets/images/adtrace/created-07.png" alt="Lucky Days static: Shuffle up and deal — Brief 03 Game rotation" />
+            </figure>
+            <figure class="at-tile at-tile--created">
+              <img src="assets/images/adtrace/created-08.png" alt="Lucky Days static: Play your ace — Brief 01 Say it once" />
+            </figure>
+            <figure class="at-tile at-tile--created">
+              <img src="assets/images/adtrace/created-09.png" alt="Lucky Days static: That slot feeling — Brief 01 Say it once" />
+            </figure>
+            <figure class="at-tile at-tile--created">
+              <img src="assets/images/adtrace/created-10.png" alt="Lucky Days static: You can almost hear it — Brief 01 Say it once" />
+            </figure>
+          </div>
+          <div class="at-gallery-head__actions at-library__actions">
+            <a class="btn btn--indigo btn--md pd-btn-chev" href="<?= gs_e(gs_page('index', 'book-demo')) ?>">Order creatives like these</a>
+            <a class="btn btn--outline btn--md" href="<?= gs_e(gs_page('creative-gallery')) ?>">See the full gallery</a>
           </div>
         </div>
       </section>

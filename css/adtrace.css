@@ -442,7 +442,7 @@
 }
 
 .at-keeps__bars i:first-child {
-  background: var(--gs-lime);
+  background: var(--pd-indigo);
 }
 
 .at-keeps__bars span {
@@ -544,7 +544,7 @@
   position: absolute;
   left: 0;
   top: 10px;
-  color: #17161e;
+  color: var(--pd-indigo);
   font-weight: 700;
 }
 
@@ -639,7 +639,7 @@
   gap: 4px;
   padding: 20px 18px;
   border-radius: 10px;
-  background: #ececf2;
+  background: var(--pd-paper);
 }
 
 .at-tone__card strong {
@@ -751,7 +751,7 @@
 
 .at-create h3 em {
   font-style: normal;
-  color: var(--gs-lime);
+  color: var(--gs-purple-soft);
 }
 
 .at-create h3 span {
@@ -1150,20 +1150,33 @@
 .at-lasted {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 16px;
+  gap: 10px;
 }
 
 .at-lasted__card {
   margin: 0;
-  border-radius: 12px;
+  border-radius: 14px;
   overflow: hidden;
-  background: #fff;
+  background: transparent;
 }
 
 .at-lasted__card img {
   width: 100%;
   height: auto;
   display: block;
+}
+
+/* Figma: lasted + hooks are one continuous paper section */
+#what-has-lasted.pd-section {
+  padding-bottom: 28px;
+}
+
+#opening-hooks.pd-section {
+  padding-top: 28px;
+}
+
+#opening-hooks .pd-section__head {
+  margin-bottom: 28px;
 }
 
 .at-hooks {
@@ -1317,7 +1330,7 @@
 .at-swipe__grid {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 14px;
+  gap: 10px;
   margin-bottom: 28px;
 }
 
@@ -1360,7 +1373,7 @@
   display: inline-flex;
   padding: 6px 12px;
   border-radius: 999px;
-  background: var(--gs-lime);
+  background: #c8f229;
   color: #17161e;
   font-size: 0.72rem;
   font-weight: 700;
@@ -1369,7 +1382,7 @@
 }
 
 .at-chips--dark span {
-  background: rgba(185, 249, 74, 0.92);
+  background: #c8f229;
 }
 
 .at-briefs {
@@ -1416,8 +1429,16 @@
 }
 
 .at-brief header em.is-strong {
-  background: var(--gs-lime);
+  background: #c8f229;
   color: #17161e;
+}
+
+.at-briefs .at-brief:nth-child(4) {
+  grid-column: 1;
+}
+
+.at-briefs .at-brief:nth-child(5) {
+  grid-column: 3;
 }
 
 .at-brief header em.is-lead {
@@ -1527,21 +1548,74 @@
   grid-template-columns: repeat(5, minmax(0, 1fr));
 }
 
-/* Figma ads-created plate → 5 brief-tagged creatives */
+/* Figma at-sec-library → 5×2 brief-tagged creatives on white */
 .at-gallery--created {
   grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 14px;
+  gap: 16px;
 }
 
 .at-tile--created {
   gap: 0;
+  margin: 0;
+  background: transparent;
 }
 
 .at-tile--created img {
   aspect-ratio: auto;
+  width: 100%;
+  height: auto;
   object-fit: contain;
   background: transparent;
   border-radius: 12px;
+}
+
+#ads-created.at-library {
+  background: #fff;
+  color: var(--pd-ink);
+}
+
+#ads-created.at-library .pd-eyebrow {
+  color: var(--pd-indigo);
+}
+
+#ads-created.at-library .at-chips span {
+  background: #c8f229;
+  color: #17161e;
+}
+
+#ads-created.at-library .pd-h2 {
+  color: var(--pd-ink);
+}
+
+#ads-created.at-library .pd-h2 em {
+  color: var(--pd-indigo);
+}
+
+#ads-created.at-library .at-gallery-note {
+  color: rgba(15, 16, 23, 0.68);
+}
+
+#ads-created.at-library .at-gallery-head {
+  margin-bottom: 34px;
+}
+
+#ads-created .at-library__actions {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-top: 36px;
+}
+
+#ads-created .btn--outline {
+  color: var(--pd-ink);
+  border-color: rgba(15, 16, 23, 0.35);
+}
+
+#ads-created .btn--outline:hover {
+  background: rgba(15, 16, 23, 0.04);
 }
 
 .at-price {
@@ -1604,7 +1678,7 @@
 .at-price__card {
   padding: 28px 26px 24px;
   border-radius: 18px;
-  background: #22212b;
+  background: #1f1d28;
   box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
 }
 
@@ -1625,7 +1699,7 @@
 .at-price__badge {
   padding: 6px 12px;
   border-radius: 999px;
-  background: var(--gs-lime);
+  background: #c8f229;
   color: #17161e;
   font-size: 0.72rem;
   font-weight: 800;
