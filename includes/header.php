@@ -16,7 +16,7 @@ $page_key = $page_key ?? '';
 <?php foreach (GS_NAV as $item):
     $active = gs_nav_active($item['key'], $page_key);
 ?>
-          <a class="header__link<?= $active ? ' is-active' : '' ?>" href="<?= gs_e(gs_url($item['href'])) ?>"<?= $active ? ' aria-current="page"' : '' ?>><?= gs_e($item['label']) ?></a>
+          <a class="header__link<?= $active ? ' is-active' : '' ?>" href="<?= gs_e($item['href']) ?>"<?= $active ? ' aria-current="page"' : '' ?>><?= gs_e($item['label']) ?></a>
 <?php endforeach; ?>
         </nav>
         <div class="header__actions">
@@ -34,7 +34,7 @@ $page_key = $page_key ?? '';
 <?php foreach (GS_NAV as $item):
     $active = gs_nav_active($item['key'], $page_key);
 ?>
-        <a class="header__mobile-link<?= $active ? ' is-active' : '' ?>" href="<?= gs_e(gs_url($item['href'])) ?>"<?= $active ? ' aria-current="page"' : '' ?>><?= gs_e($item['label']) ?></a>
+        <a class="header__mobile-link<?= $active ? ' is-active' : '' ?>" href="<?= gs_e($item['href']) ?>"<?= $active ? ' aria-current="page"' : '' ?>><?= gs_e($item['label']) ?></a>
 <?php endforeach; ?>
         <?= gs_btn('Book a Demo', gs_page('index', 'book-demo'), [
             'variant' => 'lime',
