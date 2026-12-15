@@ -129,11 +129,11 @@ require __DIR__ . '/includes/head.php';
                   <i style="--h:12%"><span>64</span></i>
                 </div>
                 <div class="at-keeps__thumbs">
-                  <img src="assets/images/figma/20_img_a7ed_a836_f740b64cdc3e0bc775c3f45b118a5926.png" alt="" />
-                  <img src="assets/images/figma/21_img_26e5_f4f0_bc62886295088b82eea4a5e222658b61.png" alt="" />
-                  <img src="assets/images/figma/22_img_b8d8_fd43_a550d74927719ed29b9356af4b30f1fc.png" alt="" />
-                  <img src="assets/images/figma/04_img_1ee0_27ba_6a93eaee4c35b8c9f690244681e1fa03.png" alt="" />
-                  <img src="assets/images/figma/23_img_6684_0bda_4bead2eda0e345d828f652d93e6ab052.png" alt="" />
+                  <img src="assets/images/adtrace/keeps-thumb-1.png" alt="" />
+                  <img src="assets/images/adtrace/keeps-thumb-2.png" alt="" />
+                  <img src="assets/images/adtrace/keeps-thumb-3.png" alt="" />
+                  <img src="assets/images/adtrace/keeps-thumb-4.png" alt="" />
+                  <img src="assets/images/adtrace/keeps-thumb-5.png" alt="" />
                 </div>
               </div>
             </div>
@@ -370,19 +370,19 @@ require __DIR__ . '/includes/head.php';
           </div>
           <div class="at-lasted">
             <figure class="at-lasted__card">
-              <img src="assets/images/adtrace/lasted-1.png" alt="Operator A longest-running creative" />
+              <img src="assets/images/adtrace/lasted-1.png" alt="Operator A · 538 days · game on screen" />
             </figure>
             <figure class="at-lasted__card">
-              <img src="assets/images/adtrace/lasted-2.png" alt="Operator B longest-running creative" />
+              <img src="assets/images/adtrace/lasted-2.png" alt="Operator B · longest-running creative" />
             </figure>
             <figure class="at-lasted__card">
-              <img src="assets/images/adtrace/lasted-3.png" alt="Operator C longest-running creative" />
+              <img src="assets/images/adtrace/lasted-3.png" alt="Operator C · 119 days · Betty" />
             </figure>
             <figure class="at-lasted__card">
-              <img src="assets/images/adtrace/lasted-4.png" alt="Operator D longest-running creative" />
+              <img src="assets/images/adtrace/lasted-4.png" alt="Operator D · longest-running creative" />
             </figure>
             <figure class="at-lasted__card">
-              <img src="assets/images/adtrace/lasted-5.png" alt="Operator E longest-running creative" />
+              <img src="assets/images/adtrace/lasted-5.png" alt="Operator E · longest-running creative" />
             </figure>
           </div>
         </div>
@@ -488,16 +488,16 @@ require __DIR__ . '/includes/head.php';
             <h3 class="at-swipe__title">Swipe board: the 10 longest runners</h3>
             <p class="at-swipe__sub">In the client report every tile opens the stored creative and its copy.</p>
             <div class="at-swipe__grid">
-              <figure class="at-swipe__tile"><img src="assets/images/adtrace/swipe-01.jpg" alt="" /><span>538d</span></figure>
-              <figure class="at-swipe__tile"><img src="assets/images/adtrace/swipe-02.jpg" alt="" /><span>133d</span></figure>
-              <figure class="at-swipe__tile"><img src="assets/images/adtrace/swipe-03.jpg" alt="" /><span>119d</span></figure>
-              <figure class="at-swipe__tile"><img src="assets/images/adtrace/swipe-04.jpg" alt="" /><span>91d</span></figure>
-              <figure class="at-swipe__tile"><img src="assets/images/adtrace/swipe-05.jpg" alt="" /><span>64d</span></figure>
-              <figure class="at-swipe__tile"><img src="assets/images/adtrace/swipe-06.jpg" alt="" /><span>58d</span></figure>
-              <figure class="at-swipe__tile"><img src="assets/images/adtrace/swipe-07.jpg" alt="" /><span>51d</span></figure>
-              <figure class="at-swipe__tile"><img src="assets/images/adtrace/swipe-08.jpg" alt="" /><span>47d</span></figure>
-              <figure class="at-swipe__tile"><img src="assets/images/adtrace/swipe-09.jpg" alt="" /><span>42d</span></figure>
-              <figure class="at-swipe__tile"><img src="assets/images/adtrace/swipe-10.jpg" alt="" /><span>38d</span></figure>
+              <figure class="at-swipe__tile"><img src="assets/images/adtrace/swipe-01.png" alt="Longest-running creative · 538d" /></figure>
+              <figure class="at-swipe__tile"><img src="assets/images/adtrace/swipe-02.png" alt="Longest-running creative · 538d" /></figure>
+              <figure class="at-swipe__tile"><img src="assets/images/adtrace/swipe-03.png" alt="Longest-running creative · 495d" /></figure>
+              <figure class="at-swipe__tile"><img src="assets/images/adtrace/swipe-04.png" alt="Longest-running creative · 366d" /></figure>
+              <figure class="at-swipe__tile"><img src="assets/images/adtrace/swipe-05.png" alt="Longest-running creative · 366d" /></figure>
+              <figure class="at-swipe__tile"><img src="assets/images/adtrace/swipe-06.png" alt="Longest-running creative · 366d" /></figure>
+              <figure class="at-swipe__tile"><img src="assets/images/adtrace/swipe-07.png" alt="Longest-running creative · 203d" /></figure>
+              <figure class="at-swipe__tile"><img src="assets/images/adtrace/swipe-08.png" alt="Longest-running creative · 133d" /></figure>
+              <figure class="at-swipe__tile"><img src="assets/images/adtrace/swipe-09.png" alt="Longest-running creative · 119d" /></figure>
+              <figure class="at-swipe__tile"><img src="assets/images/adtrace/swipe-10.png" alt="Longest-running creative · 119d" /></figure>
             </div>
           </div>
           <div class="pd-strip">

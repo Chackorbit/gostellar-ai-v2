@@ -1326,16 +1326,18 @@
   margin: 0;
   border-radius: 12px;
   overflow: hidden;
-  background: #111;
+  background: transparent;
 }
 
 .at-swipe__tile img {
   width: 100%;
-  aspect-ratio: 0.72;
-  object-fit: cover;
+  height: auto;
+  display: block;
+  object-fit: contain;
 }
 
 .at-swipe__tile span {
+  display: none; /* day badge is baked into Figma tile exports */
   position: absolute;
   left: 10px;
   bottom: 10px;
