@@ -523,36 +523,21 @@ require __DIR__ . '/includes/head.php';
             <span class="at-pill">Then we create the ads.</span>
           </div>
           <div class="at-briefs">
-            <article class="at-brief">
-              <header><span>Brief 01</span><em class="is-strong">Strong</em></header>
-              <h3>Say it once</h3>
-              <p>Your verified payout promise in one line, on screen and spoken. No bonus stacks.</p>
-              <div class="at-brief__test"><span>Test</span> Run against your current trust static for 7 days.</div>
-            </article>
-            <article class="at-brief">
-              <header><span>Brief 02</span><em class="is-lead">A lead</em></header>
-              <h3>A creator names a frustration, then shows the fix</h3>
-              <p>Person to camera, 9:16, 20–35 s. One everyday complaint, then your product as proof.</p>
-              <div class="at-brief__test"><span>Test</span> Compare creator UGC vs polished studio cut.</div>
-            </article>
-            <article class="at-brief">
-              <header><span>Brief 03</span><em class="is-strong">Strong</em></header>
-              <h3>Game statics for rotation</h3>
-              <p>A set of 4–6 statics, 9:16 and 1:1, each built on one lasting competitor pattern.</p>
-              <div class="at-brief__test"><span>Test</span> Rotate weekly; kill anything under brand median by day 14.</div>
-            </article>
-            <article class="at-brief">
-              <header><span>Brief 04</span><em class="is-strong">Strong</em></header>
-              <h3>Pick the funnel, then one CTA</h3>
-              <p>“Download” for the app; “Sign up” or “Play now” for web. One path per ad family.</p>
-              <div class="at-brief__test"><span>Test</span> Split app vs web CTA on the same creative shell.</div>
-            </article>
-            <article class="at-brief">
-              <header><span>Brief 05</span><em class="is-lead">A lead</em></header>
-              <h3>Welcome lapsed players back</h3>
-              <p>“It’s been a while,” in your voice — welcome-back tone that few competitors use.</p>
-              <div class="at-brief__test"><span>Test</span> Retarget 30–90 day lapsed with this line only.</div>
-            </article>
+            <figure class="at-brief at-brief--plate">
+              <img src="assets/images/adtrace/brief-01.png" alt="Brief 01 · Say it once · Strong" />
+            </figure>
+            <figure class="at-brief at-brief--plate">
+              <img src="assets/images/adtrace/brief-02.png" alt="Brief 02 · A creator names a frustration, then shows the fix · A lead" />
+            </figure>
+            <figure class="at-brief at-brief--plate">
+              <img src="assets/images/adtrace/brief-03.png" alt="Brief 03 · Game statics for rotation · Strong" />
+            </figure>
+            <figure class="at-brief at-brief--plate">
+              <img src="assets/images/adtrace/brief-04.png" alt="Brief 04 · Pick the funnel, then one CTA · Strong" />
+            </figure>
+            <figure class="at-brief at-brief--plate">
+              <img src="assets/images/adtrace/brief-05.png" alt="Brief 05 · Welcome lapsed players back · A lead" />
+            </figure>
           </div>
         </div>
       </section>

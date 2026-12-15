@@ -1400,23 +1400,34 @@
 
 .at-chip-run {
   display: inline-flex;
-  padding: 6px 12px;
-  border-radius: 4px;
-  background: #c8f229;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 3px;
+  background: #c7f028;
   color: #17161e;
   font-family: var(--gs-font-mono);
-  font-size: 0.62rem;
+  font-size: 0.58rem;
   font-weight: 700;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
+  line-height: 1.2;
 }
 
+/* Figma: row1 = 3 equal; row2 = 2 equal half-width cards */
 .at-briefs {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
-  /* Row 2 (briefs 04–05) stays left-packed under cols 1–2 — no stretched gap */
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 19px;
+  align-items: start;
   justify-items: stretch;
+}
+
+.at-briefs > .at-brief--plate:nth-child(-n + 3) {
+  grid-column: span 2;
+}
+
+.at-briefs > .at-brief--plate:nth-child(n + 4) {
+  grid-column: span 3;
 }
 
 .at-brief {
@@ -1428,6 +1439,31 @@
   background: #fff;
   box-shadow: none;
   min-height: 240px;
+}
+
+/* Figma plate crops — no CSS card chrome */
+.at-brief--plate {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  min-height: 0;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.at-brief--plate img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+#briefs .pd-section__head {
+  margin-bottom: 28px;
+}
+
+#briefs .at-pill {
+  margin-top: 14px;
 }
 
 .at-brief header {
@@ -1821,9 +1857,17 @@
 
   .at-steps,
   .at-anatomy,
-  .at-briefs,
   .at-price__grid {
     grid-template-columns: 1fr;
+  }
+
+  .at-briefs {
+    grid-template-columns: 1fr;
+  }
+
+  .at-briefs > .at-brief--plate:nth-child(-n + 3),
+  .at-briefs > .at-brief--plate:nth-child(n + 4) {
+    grid-column: auto;
   }
 
   .at-hooks__head,
