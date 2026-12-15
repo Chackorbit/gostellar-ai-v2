@@ -345,29 +345,36 @@ Figma: **Lucky Days** (Desktop / 820 / 390)
 
 Composition / hierarchy / assets / CTAs vs refs: **PASS** на всіх 5 heroes + Home mid (how / bridge / cards).  
 Метрики: Home h1 `64px/900/lh70`, header `80`, CTAs `56×12r` purple/lime.  
-**Ще OPEN для human Design QA:** sub-pixel spacing, type scale @820/390, Figma frame-by-frame sign-off.
+**Ще OPEN для human Design QA:** sub-pixel spacing, Figma frame-by-frame sign-off.
+
+### Fonts fix (agent · 2026-12-15 · preview + /v2)
+
+- Archivo: тільки **woff2** subsets (TTF catch-all прибрано — ламав метрики)
+- Display: `font-variation-settings: "wdth" …, "wght" 900` + `font-synthesis: none`
+- Home H1 @1440: **64/900 / wdth 62 / ls -0.07em / lh 70** — перший рядок **886px** (= Figma)
+- How H2: **62/900 / wdth 75**; kickers IBM Plex Mono **500**
+- Loaded: `Archivo-Variable-latin.woff2` + Plex Mono 400–700
+- CSS cache: `global?v=12` `header?v=12` `home?v=102` (+ product/gallery/case bumps)
 
 ### Responsive visual smoke (agent · 820 / 390)
 
 | Viewport | Header | Home h1 | Notes |
 | --- | --- | --- | --- |
-| 820 | 68 · burger | ~41.6px | CTAs full-width stack; phones fan; marquee clipped (no doc overflow) |
-| 390 | 60 · burger | ~32px (AdTrace/LD) | sticky; Lucky Days `.cs-reel` scrollable (885>390) |
+| 820 | 68 · burger · logo 140 | ~41.6px/900/wdth75 | CTAs stack; Archivo+Plex loaded; 0 overflow |
+| 390 | 60 · sticky · burger | ~32px/900/wdth75 | subtitle ~15.7; how 27.3/900; caption mono 10.4/600 |
 
 **Intentional ≤991 (AdTrace):** `.at-report` float hidden; `.at-hooks` → 2 cols (median/beat hidden). Vs Figma Tablet OPEN.  
 **Fix (deployed):** `.at-hero__desc .btn` full-width @≤767 (`responsive.css?v=3`) — live verified **358px** @390.
 
-### Type scale + stack metrics (agent · live Home)
+### Type scale + stack metrics (agent · live Home · post font fix)
 
 | VW | Header | H1 | H2 (how) | Subtitle | Grids |
 | --- | --- | --- | --- | --- | --- |
-| 1440 | 80 · nav | 64px/900/lh70 | 62px/800 | 19px Archivo | how 3-col · pricing 3 · bridge 2 · aud 3 |
-| 991 | 68 · burger | 41.6px/800 | 52px/800 | 16.3px | all key grids **1-col** |
-| 820 | 68 · burger | 41.6px/800 | 52px/800 | 16.3px | 1-col |
-| 767 | 60 · burger | 38.4px/800 | 35.2px/800 | 15.7px | 1-col; hero CTAs 735 |
-| 390 | 60 · burger | 32px/800 | 27.3px/800 | 15.7px | 1-col; hero CTAs 358 |
+| 1440 | 80 · nav · SVG logo 160 | 64px/900/wdth62/lh70 · line1 886px | 62px/900/wdth75 | 19px Archivo | how 3-col · pricing 3 · bridge 2 · aud 3 |
+| 820 | 68 · burger · logo 140 | 41.6px/900/wdth75 | 52px/900/wdth75 | 16.3px | 1-col |
+| 390 | 60 · burger · logo 140 | 32px/900/wdth75 | 27.3px/900/wdth75 | 15.7px | 1-col; 0 overflow |
 
-Eyebrow/mono @1440: IBM Plex Mono 12px · ls 2.4px · uppercase. Soft-img check @390: **0**.
+Eyebrow/mono @1440: IBM Plex Mono 12px/500 · ls 2.4px · uppercase. Soft-img check @390: **0**.
 
 ---
 
@@ -376,7 +383,7 @@ Eyebrow/mono @1440: IBM Plex Mono 12px · ls 2.4px · uppercase. Soft-img check 
 | Роль | Ім’я | Дата | Вердикт |
 | --- | --- | --- | --- |
 | Design QA | | | Pass / Fail — потрібен human pixel sign-off |
-| Dev QA | Agent | 2026-12-14 | Structural Pass · Visual composition Pass · Pixel OPEN |
+| Dev QA | Agent | 2026-12-15 | Structural Pass · Fonts/header Pass · Visual composition Pass · Pixel OPEN |
 | Client | | | Pass / Fail |
 
 **Критичні відкриті пункти:**
