@@ -514,9 +514,9 @@ require __DIR__ . '/includes/head.php';
       <section class="pd-section pd-section--paper" id="briefs">
         <div class="container">
           <div class="pd-section__head">
-            <span class="pd-eyebrow">06 · What to make next</span>
-            <div class="at-chips">
-              <span>Sample run</span><span>Lucky Days</span><span>iGaming</span>
+            <div class="at-head-row">
+              <span class="pd-eyebrow">06 · What to make next</span>
+              <span class="at-chip-run">Sample run · Lucky Days · iGaming</span>
             </div>
             <h2 class="pd-h2">Five briefs your team<br /><em>can use tomorrow.</em></h2>
             <p class="pd-lede">Each brief names its evidence, how strong it is, a caveat and a test.</p>
@@ -590,14 +590,15 @@ require __DIR__ . '/includes/head.php';
       <section class="pd-section at-library" id="ads-created">
         <div class="container">
           <div class="at-gallery-head">
-            <div>
+            <div class="at-head-row">
               <span class="pd-eyebrow">05 · What to run</span>
-              <div class="at-chips">
-                <span>Sample run</span><span>Lucky Days</span><span>iGaming</span>
-              </div>
+              <span class="at-chip-run">Sample run · Lucky Days · iGaming</span>
+            </div>
+            <div class="at-library__title-row">
               <h2 class="pd-h2">The ads we created<br /><em>from this map.</em></h2>
               <p class="at-gallery-note">
-                Each ad is tagged to its brief. Hundreds of variations across formats and placements.
+                Each ad is tagged to its brief.
+                <strong>Hundreds of variations</strong> across formats and placements.
               </p>
             </div>
           </div>
