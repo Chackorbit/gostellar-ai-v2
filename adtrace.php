@@ -524,9 +524,9 @@ require __DIR__ . '/includes/head.php';
           </div>
           <figure class="at-briefs-plate">
             <img
-              src="assets/images/adtrace/briefs-grid.png"
+              src="assets/images/adtrace/briefs-grid.png?v=2"
               alt="Five briefs: Say it once; A creator names a frustration; Game statics for rotation; Pick the funnel, then one CTA; Welcome lapsed players back."
-              width="1160"
+              width="1159"
               height="547"
             />
           </figure>
