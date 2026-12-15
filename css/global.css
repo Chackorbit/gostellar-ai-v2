@@ -21,6 +21,17 @@ body {
   background: var(--gs-bg);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
+  font-synthesis: none;
+}
+
+/* Figma display: Archivo Black condensed (wdth axis — not faux-narrow) */
+.gs-display {
+  font-family: var(--gs-font);
+  font-weight: 900;
+  font-stretch: calc(var(--gs-display-wdth) * 1%);
+  font-variation-settings: 'wdth' var(--gs-display-wdth), 'wght' 900;
+  font-synthesis: none;
+  text-transform: uppercase;
 }
 
 img,

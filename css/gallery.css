@@ -50,7 +50,10 @@
   display: flex;
   flex-direction: column;
   font-size: clamp(2.1rem, 4.4vw, 3.9rem);
-  font-weight: 800;
+  font-weight: 900;
+  font-stretch: calc(var(--gs-display-wdth-soft) * 1%);
+  font-variation-settings: 'wdth' var(--gs-display-wdth-soft), 'wght' 900;
+  font-synthesis: none;
   line-height: 0.98;
   letter-spacing: -0.035em;
   text-transform: uppercase;

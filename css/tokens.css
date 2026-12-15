@@ -34,4 +34,8 @@
   /* Type */
   --gs-font: 'Archivo', system-ui, -apple-system, sans-serif;
   --gs-font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+  /* Archivo variable axes — Figma display uses condensed Black */
+  --gs-display-wdth: 62;
+  --gs-display-wdth-soft: 75;
 }

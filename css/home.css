@@ -50,10 +50,13 @@
   flex-direction: column;
   gap: 4px;
   font-size: clamp(2.1rem, 4.6vw, 3.55rem);
-  font-weight: 800;
+  font-weight: 900;
+  font-stretch: calc(var(--gs-display-wdth-soft) * 1%);
+  font-variation-settings: 'wdth' var(--gs-display-wdth-soft), 'wght' 900;
   line-height: 1.02;
   letter-spacing: -0.035em;
   text-transform: uppercase;
+  font-synthesis: none;
 }
 
 .hero__title-accent {
@@ -194,11 +197,13 @@
   .hero__title {
     display: block;
     max-width: 930px;
-    font-size: 4rem;
+    font-size: 4rem; /* Figma 64 */
     font-weight: 900;
-    font-stretch: 75%;
+    /* Figma: first line ~886px — needs min wdth + tracking */
+    font-stretch: calc(var(--gs-display-wdth) * 1%);
+    font-variation-settings: 'wdth' var(--gs-display-wdth), 'wght' 900;
     line-height: 70px;
-    letter-spacing: 0;
+    letter-spacing: -0.07em;
   }
 
   .hero__title-accent {
@@ -312,9 +317,10 @@
     max-width: 100%;
     font-size: clamp(2.6rem, 3.6vw, 3.5rem);
     font-weight: 900;
-    font-stretch: 75%;
+    font-stretch: calc(var(--gs-display-wdth-soft) * 1%);
+    font-variation-settings: 'wdth' var(--gs-display-wdth-soft), 'wght' 900;
     line-height: 1.08;
-    letter-spacing: 0;
+    letter-spacing: -0.04em;
   }
 
   .hero__title-accent {
@@ -459,7 +465,9 @@
 .stats__item strong {
   font-size: clamp(2.75rem, 4.8vw, 4.1875rem);
   font-weight: 900;
-  font-stretch: 75%;
+  font-stretch: calc(var(--gs-display-wdth-soft) * 1%);
+  font-variation-settings: 'wdth' var(--gs-display-wdth-soft), 'wght' 900;
+  font-synthesis: none;
   line-height: 1;
 }
 
@@ -516,7 +524,7 @@
   color: var(--how-ink);
   font-family: var(--gs-font-mono);
   font-size: 15px;
-  font-weight: 400;
+  font-weight: 500;
   line-height: 1.2;
   letter-spacing: 0.12em;
   margin-bottom: 33px;
@@ -531,10 +539,12 @@
   flex-direction: column;
   max-width: 780px;
   font-size: 62px;
-  font-weight: 800;
-  font-stretch: 75%;
+  font-weight: 900;
+  font-stretch: calc(var(--gs-display-wdth-soft) * 1%);
+  font-variation-settings: 'wdth' var(--gs-display-wdth-soft), 'wght' 900;
   line-height: 0.963;
   text-transform: uppercase;
+  font-synthesis: none;
 }
 
 .how__title-line--accent {

@@ -35,6 +35,8 @@ body.pd {
 .pd-display {
   font-weight: 900;
   font-stretch: 82%;
+  font-variation-settings: 'wdth' 82, 'wght' 900;
+  font-synthesis: none;
   text-transform: uppercase;
   letter-spacing: -0.02em;
   line-height: 0.92;
@@ -43,6 +45,8 @@ body.pd {
 .pd-h2 {
   font-weight: 900;
   font-stretch: 85%;
+  font-variation-settings: 'wdth' 85, 'wght' 900;
+  font-synthesis: none;
   text-transform: uppercase;
   letter-spacing: -0.02em;
   line-height: 0.98;
