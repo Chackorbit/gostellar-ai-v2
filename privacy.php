@@ -1,5 +1,5 @@
 <?php
-$page_key = '';
+$page_key = 'privacy';
 $page_title = 'Privacy — GoStellar AI';
 $page_description = 'GoStellar AI privacy policy.';
 $page_styles = [];

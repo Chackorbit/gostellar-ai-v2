@@ -47,7 +47,7 @@ if (!defined('GS_EXT')) {
 
 /** Cache-bust query for shared assets */
 const GS_CSS_V = [
-    'global' => '12',
+    'global' => '13',
     'header' => '12',
     'footer' => '16',
     'product' => '16',

@@ -1,5 +1,5 @@
 <?php
-$page_key = '';
+$page_key = 'terms';
 $page_title = 'Terms — GoStellar AI';
 $page_description = 'GoStellar AI terms of use.';
 $page_styles = [];

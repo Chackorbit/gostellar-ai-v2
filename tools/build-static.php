@@ -52,6 +52,14 @@ foreach ($pages as $src => $dest) {
         exit(1);
     }
 
+    // Clear page locals so ?? defaults in head.php don't leak across pages
+    foreach ([
+        'page_key', 'page_title', 'page_description', 'page_styles',
+        'page_extra_head', 'page_canonical', 'page_body_class',
+    ] as $var) {
+        unset($$var);
+    }
+
     ob_start();
     include $srcPath;
     $html = ob_get_clean();
