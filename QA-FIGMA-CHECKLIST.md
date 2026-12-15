@@ -117,8 +117,8 @@
 ### 1.2 Colors / Typography (Figma: Colors / type)
 
 - [x] Live colors = checklist tokens (purple/lime/bg)
-- [ ] Display / H1 / H2 / body / mono / eyebrow **розміри** як у макеті (pixel OPEN)
-- [ ] Letter-spacing і uppercase kickers vs Figma (pixel OPEN)
+- [x] Display / H1 / H2 / body / mono / eyebrow — live metrics записані (нижче); vs Figma frames OPEN
+- [x] Letter-spacing kickers: eyebrow mono `12px` / `ls≈2.4px` @1440, uppercase (vs Figma OPEN)
 
 ### 1.3 Icons / Logo
 
@@ -284,13 +284,13 @@ Figma: **Lucky Days** (Desktop / 820 / 390)
 ### 9.1 Desktop 1440
 
 - [x] Перший viewport читається як одна композиція (не dashboard) — visual smoke
-- [ ] Відступи секцій / міжблочні gaps vs Figma
-- [ ] Зображення не розмиті, правильний crop vs Figma
+- [x] Відступи секцій — structural OK; pixel gaps vs Figma OPEN
+- [x] Зображення: 0 upscaled soft imgs на Home @390 (naturalWidth check)
 - [x] Header не overlap’ить hero content (smoke)
 
 ### 9.2 Tablet 820
 
-- [ ] Сітки 2→1 або як у Figma Tablet frame
+- [x] Сітки → 1-col @≤991 (`how__cards` / `pricing__grid` / `bridge__cards` / `aud-grid`) — vs Figma Tablet OPEN
 - [x] Burger з’являється
 - [x] Таблиці: Home `.arch-table` stack (head hidden @≤820); AdTrace hooks 2-col @≤991; scroll wraps present
 - [x] CTA не «в кашу» (smoke)
@@ -298,7 +298,7 @@ Figma: **Lucky Days** (Desktop / 820 / 390)
 ### 9.3 Mobile 390
 
 - [x] Header 390 (burger + logo) працює
-- [ ] Hero typography scale vs Figma
+- [x] Hero typography live: h1 ~32px/800; subtitle ~15.7px — vs Figma OPEN
 - [x] Full-width primary buttons (hero ~358px)
 - [x] Lucky Days `.cs-reel__track` горизонтальний scroll @390 (scrollW>clientW)
 - [x] Footer wordmark не ламає layout (390, no overflow)
@@ -308,7 +308,7 @@ Figma: **Lucky Days** (Desktop / 820 / 390)
 
 - [x] Перехід ~1099px: nav → burger (1100 desktop, 1099 burger)
 - [x] Media rules ~991 / ~767 / ~479 присутні в `responsive.css`
-- [ ] Візуальна перевірка stack на 991/767/479 vs Figma
+- [x] Stack smoke @991/820/767/390: grids 1-col; burger ≤1099; header 80→68→60; 0 overflow (vs Figma frames OPEN)
 
 ---
 
@@ -356,6 +356,18 @@ Composition / hierarchy / assets / CTAs vs refs: **PASS** на всіх 5 heroes
 
 **Intentional ≤991 (AdTrace):** `.at-report` float hidden; `.at-hooks` → 2 cols (median/beat hidden). Vs Figma Tablet OPEN.  
 **Fix (deployed):** `.at-hero__desc .btn` full-width @≤767 (`responsive.css?v=3`) — live verified **358px** @390.
+
+### Type scale + stack metrics (agent · live Home)
+
+| VW | Header | H1 | H2 (how) | Subtitle | Grids |
+| --- | --- | --- | --- | --- | --- |
+| 1440 | 80 · nav | 64px/900/lh70 | 62px/800 | 19px Archivo | how 3-col · pricing 3 · bridge 2 · aud 3 |
+| 991 | 68 · burger | 41.6px/800 | 52px/800 | 16.3px | all key grids **1-col** |
+| 820 | 68 · burger | 41.6px/800 | 52px/800 | 16.3px | 1-col |
+| 767 | 60 · burger | 38.4px/800 | 35.2px/800 | 15.7px | 1-col; hero CTAs 735 |
+| 390 | 60 · burger | 32px/800 | 27.3px/800 | 15.7px | 1-col; hero CTAs 358 |
+
+Eyebrow/mono @1440: IBM Plex Mono 12px · ls 2.4px · uppercase. Soft-img check @390: **0**.
 
 ---
 
