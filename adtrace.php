@@ -25,7 +25,7 @@ require __DIR__ . '/includes/head.php';
               long it has run and where it sends people. We calculate what lasts, then brief what
               you should make next. Every month.
             </p>
-            <a class="btn btn--indigo btn--md pd-btn-chev" href="index.php#book-demo">Start AdTrace</a>
+            <a class="btn btn--indigo btn--md pd-btn-chev" href="<?= gs_e(gs_page('index', 'book-demo')) ?>">Start AdTrace</a>
           </div>
         </div>
 
@@ -184,8 +184,8 @@ require __DIR__ . '/includes/head.php';
           <div class="pd-strip">
             <h3>Get this read of your competitors every month.</h3>
             <div class="pd-strip__actions">
-              <a class="btn btn--indigo btn--md pd-btn-chev" href="index.php#book-demo">Start AdTrace</a>
-              <a class="btn btn--outline btn--md" href="index.php#book-demo">Book a demo</a>
+              <a class="btn btn--indigo btn--md pd-btn-chev" href="<?= gs_e(gs_page('index', 'book-demo')) ?>">Start AdTrace</a>
+              <a class="btn btn--outline btn--md" href="<?= gs_e(gs_page('index', 'book-demo')) ?>">Book a demo</a>
             </div>
           </div>
         </div>
@@ -291,8 +291,8 @@ require __DIR__ . '/includes/head.php';
               </p>
             </div>
             <div class="at-create__actions">
-              <a class="btn btn--indigo btn--md pd-btn-chev" href="index.php#book-demo">Order creatives</a>
-              <a class="btn btn--lime btn--md" href="creative-gallery.php">See the gallery</a>
+              <a class="btn btn--indigo btn--md pd-btn-chev" href="<?= gs_e(gs_page('index', 'book-demo')) ?>">Order creatives</a>
+              <a class="btn btn--lime btn--md" href="<?= gs_e(gs_page('creative-gallery')) ?>">See the gallery</a>
             </div>
           </div>
         </div>
@@ -349,8 +349,8 @@ require __DIR__ . '/includes/head.php';
           <div class="pd-strip">
             <h3>See who runs ads in your market.</h3>
             <div class="pd-strip__actions">
-              <a class="btn btn--indigo btn--md pd-btn-chev" href="index.php#book-demo">Start AdTrace</a>
-              <a class="btn btn--outline btn--md" href="index.php#book-demo">Book a demo</a>
+              <a class="btn btn--indigo btn--md pd-btn-chev" href="<?= gs_e(gs_page('index', 'book-demo')) ?>">Start AdTrace</a>
+              <a class="btn btn--outline btn--md" href="<?= gs_e(gs_page('index', 'book-demo')) ?>">Book a demo</a>
             </div>
           </div>
         </div>
@@ -436,8 +436,8 @@ require __DIR__ . '/includes/head.php';
           <div class="pd-strip">
             <h3>Find out what keeps running for your competitors.</h3>
             <div class="pd-strip__actions">
-              <a class="btn btn--indigo btn--md pd-btn-chev" href="index.php#book-demo">Start AdTrace</a>
-              <a class="btn btn--outline btn--md" href="index.php#book-demo">Book a demo</a>
+              <a class="btn btn--indigo btn--md pd-btn-chev" href="<?= gs_e(gs_page('index', 'book-demo')) ?>">Start AdTrace</a>
+              <a class="btn btn--outline btn--md" href="<?= gs_e(gs_page('index', 'book-demo')) ?>">Book a demo</a>
             </div>
           </div>
         </div>
@@ -503,8 +503,8 @@ require __DIR__ . '/includes/head.php';
           <div class="pd-strip">
             <h3>See what your competitors’ winners are made of.</h3>
             <div class="pd-strip__actions">
-              <a class="btn btn--indigo btn--md pd-btn-chev" href="index.php#book-demo">Start AdTrace</a>
-              <a class="btn btn--outline btn--md" href="index.php#book-demo">Book a demo</a>
+              <a class="btn btn--indigo btn--md pd-btn-chev" href="<?= gs_e(gs_page('index', 'book-demo')) ?>">Start AdTrace</a>
+              <a class="btn btn--outline btn--md" href="<?= gs_e(gs_page('index', 'book-demo')) ?>">Book a demo</a>
             </div>
           </div>
         </div>
@@ -601,21 +601,26 @@ require __DIR__ . '/includes/head.php';
               </p>
             </div>
             <div class="at-gallery-head__actions">
-              <a class="btn btn--indigo btn--md pd-btn-chev" href="index.php#book-demo">Order creatives like these</a>
-              <a class="btn btn--outline btn--md" href="creative-gallery.php">See the full gallery</a>
+              <a class="btn btn--indigo btn--md pd-btn-chev" href="<?= gs_e(gs_page('index', 'book-demo')) ?>">Order creatives like these</a>
+              <a class="btn btn--outline btn--md" href="<?= gs_e(gs_page('creative-gallery')) ?>">See the full gallery</a>
             </div>
           </div>
-          <div class="at-gallery at-gallery--10">
-            <figure class="at-tile"><img src="assets/images/adtrace/ad-01.jpg" alt="" /><span>9:16 · Video · Brief 01</span></figure>
-            <figure class="at-tile"><img src="assets/images/adtrace/ad-02.jpg" alt="" /><span>9:16 · Video · Brief 02</span></figure>
-            <figure class="at-tile"><img src="assets/images/adtrace/ad-03.jpg" alt="" /><span>1:1 · Static · Brief 03</span></figure>
-            <figure class="at-tile"><img src="assets/images/adtrace/ad-04.jpg" alt="" /><span>9:16 · Video · Brief 02</span></figure>
-            <figure class="at-tile"><img src="assets/images/adtrace/ad-05.jpg" alt="" /><span>1:1 · Static · Brief 03</span></figure>
-            <figure class="at-tile"><img src="assets/images/adtrace/ad-06.jpg" alt="" /><span>9:16 · Video · Brief 04</span></figure>
-            <figure class="at-tile"><img src="assets/images/adtrace/ad-07.jpg" alt="" /><span>9:16 · Static · Brief 05</span></figure>
-            <figure class="at-tile"><img src="assets/images/adtrace/ad-08.jpg" alt="" /><span>1:1 · Static · Brief 01</span></figure>
-            <figure class="at-tile"><img src="assets/images/adtrace/ad-09.jpg" alt="" /><span>9:16 · Video · Brief 02</span></figure>
-            <figure class="at-tile"><img src="assets/images/adtrace/ad-10.jpg" alt="" /><span>1:1 · Static · Brief 03</span></figure>
+          <div class="at-gallery at-gallery--created">
+            <figure class="at-tile at-tile--created">
+              <img src="assets/images/adtrace/created-01.png" alt="Lucky Days static: Candy or Thunder? — Brief 03 Game rotation" />
+            </figure>
+            <figure class="at-tile at-tile--created">
+              <img src="assets/images/adtrace/created-02.png" alt="Lucky Days static: Shuffle up and deal — Brief 03 Game rotation" />
+            </figure>
+            <figure class="at-tile at-tile--created">
+              <img src="assets/images/adtrace/created-03.png" alt="Lucky Days static: Play your ace — Brief 01 Say it once" />
+            </figure>
+            <figure class="at-tile at-tile--created">
+              <img src="assets/images/adtrace/created-04.png" alt="Lucky Days static: That slot feeling — Brief 01 Say it once" />
+            </figure>
+            <figure class="at-tile at-tile--created">
+              <img src="assets/images/adtrace/created-05.png" alt="Lucky Days static: You can almost hear it — Brief 01 Say it once" />
+            </figure>
           </div>
         </div>
       </section>
@@ -632,8 +637,8 @@ require __DIR__ . '/includes/head.php';
               ads from the briefs.
             </p>
             <div class="at-price__actions">
-              <a class="btn btn--indigo btn--md pd-btn-chev" href="index.php#book-demo">Order creatives</a>
-              <a class="btn btn--outline btn--md" href="index.php#book-demo">Book a Demo</a>
+              <a class="btn btn--indigo btn--md pd-btn-chev" href="<?= gs_e(gs_page('index', 'book-demo')) ?>">Order creatives</a>
+              <a class="btn btn--outline btn--md" href="<?= gs_e(gs_page('index', 'book-demo')) ?>">Book a Demo</a>
             </div>
           </div>
           <aside class="at-price__card">
@@ -648,7 +653,7 @@ require __DIR__ . '/includes/head.php';
               <li>Five briefs with evidence and tests</li>
               <li>Every creative stored for reuse</li>
             </ul>
-            <a class="btn btn--lime btn--md pd-btn-chev at-price__cta" href="index.php#book-demo">Start AdTrace</a>
+            <a class="btn btn--lime btn--md pd-btn-chev at-price__cta" href="<?= gs_e(gs_page('index', 'book-demo')) ?>">Start AdTrace</a>
           </aside>
         </div>
       </section>

@@ -31,12 +31,18 @@ if (!defined('GS_BASE')) {
 }
 
 /**
- * Page extension for generated links: php (local) or html (GitHub Pages build).
- * Override with env GS_EXT=html when exporting static files.
+ * Page extension for generated links:
+ * - php  → local / Apache (adtrace.php)
+ * - ''   → extensionless pretty URLs (adtrace) — GitHub Pages serves adtrace.html
+ * - html → legacy static (adtrace.html) — avoid; leaves .html in the URL
+ * Override with env GS_EXT when exporting static files.
  */
 if (!defined('GS_EXT')) {
     $ext = getenv('GS_EXT');
-    define('GS_EXT', ($ext === 'html' || $ext === 'php') ? $ext : 'php');
+    if ($ext === false) {
+        $ext = 'php';
+    }
+    define('GS_EXT', ($ext === 'html' || $ext === 'php' || $ext === '') ? $ext : 'php');
 }
 
 /** Cache-bust query for shared assets */
@@ -47,7 +53,7 @@ const GS_CSS_V = [
     'product' => '16',
     'home' => '103',
     'gapmap' => '79',
-    'adtrace' => '48',
+    'adtrace' => '49',
     'gallery' => '37',
     'case' => '34',
     'responsive' => '4',
@@ -55,19 +61,9 @@ const GS_CSS_V = [
 
 const GS_JS_V = [
     'components' => '2',
-    'site' => '10',
+    'site' => '11',
     'gallery' => '1',
 ];
-
-/** Primary nav — same on every page (Figma product nav) */
-define('GS_NAV', [
-    ['key' => 'home', 'label' => 'Home', 'href' => 'index.' . GS_EXT],
-    ['key' => 'adtrace', 'label' => 'AdTrace', 'href' => 'adtrace.' . GS_EXT],
-    ['key' => 'gapmap', 'label' => 'Gap Map', 'href' => 'gapmap.' . GS_EXT],
-    ['key' => 'gallery', 'label' => 'Creative Gallery', 'href' => 'creative-gallery.' . GS_EXT],
-    ['key' => 'case', 'label' => 'Case Study', 'href' => 'lucky-days.' . GS_EXT],
-    ['key' => 'pricing', 'label' => 'Pricing', 'href' => 'index.' . GS_EXT . '#pricing'],
-]);
 
 require_once __DIR__ . '/buttons.php';
 require_once __DIR__ . '/tokens.php';
@@ -109,17 +105,43 @@ function gs_url(string $path = ''): string
 }
 
 /**
- * Page filename with current GS_EXT (index.php / index.html).
+ * Page URL for current GS_EXT: index.php / adtrace / index.html
  */
 function gs_page(string $stem, string $hash = ''): string
 {
     $stem = preg_replace('/\.(php|html)$/', '', $stem) ?? $stem;
-    $url = $stem . '.' . GS_EXT;
+    $hash = ltrim($hash, '#');
+
+    // Extensionless home must stay path-qualified (./#id), or same-page hashes break off-home
+    if (GS_EXT === '' && $stem === 'index') {
+        $home = gs_url('');
+        if ($hash === '') {
+            return $home;
+        }
+        return ($home === './') ? './#' . $hash : rtrim($home, '/') . '/#' . $hash;
+    }
+
+    if (GS_EXT === '') {
+        $url = $stem;
+    } else {
+        $url = $stem . '.' . GS_EXT;
+    }
+
     if ($hash !== '') {
-        $url .= '#' . ltrim($hash, '#');
+        $url .= '#' . $hash;
     }
     return gs_url($url);
 }
+
+/** Primary nav — same on every page (Figma product nav) */
+define('GS_NAV', [
+    ['key' => 'home', 'label' => 'Home', 'href' => gs_page('index')],
+    ['key' => 'adtrace', 'label' => 'AdTrace', 'href' => gs_page('adtrace')],
+    ['key' => 'gapmap', 'label' => 'Gap Map', 'href' => gs_page('gapmap')],
+    ['key' => 'gallery', 'label' => 'Creative Gallery', 'href' => gs_page('creative-gallery')],
+    ['key' => 'case', 'label' => 'Case Study', 'href' => gs_page('lucky-days')],
+    ['key' => 'pricing', 'label' => 'Pricing', 'href' => gs_page('index', 'pricing')],
+]);
 
 /**
  * CSS href with version from GS_CSS_V when key matches filename stem.

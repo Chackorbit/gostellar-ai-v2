@@ -34,8 +34,8 @@ require __DIR__ . '/includes/head.php';
               comes with hooks ready to brief.
             </p>
             <div class="pd-hero__cta">
-              <a class="btn btn--indigo btn--md pd-btn-chev" href="index.php#book-demo">Order GapMap</a>
-              <a class="btn btn--outline btn--md" href="index.php#book-demo">Book a demo</a>
+              <a class="btn btn--indigo btn--md pd-btn-chev" href="<?= gs_e(gs_page('index', 'book-demo')) ?>">Order GapMap</a>
+              <a class="btn btn--outline btn--md" href="<?= gs_e(gs_page('index', 'book-demo')) ?>">Book a demo</a>
             </div>
             <p class="gm-hero__caption">Sample run · Lucky Days · iGaming</p>
           </div>
@@ -116,8 +116,8 @@ require __DIR__ . '/includes/head.php';
           <div class="pd-strip">
             <h3>See your own market mapped this way.</h3>
             <div class="pd-strip__actions">
-              <a class="btn btn--indigo btn--md pd-btn-chev" href="index.php#book-demo">Order GapMap</a>
-              <a class="btn btn--outline btn--md" href="index.php#book-demo">Book a Demo</a>
+              <a class="btn btn--indigo btn--md pd-btn-chev" href="<?= gs_e(gs_page('index', 'book-demo')) ?>">Order GapMap</a>
+              <a class="btn btn--outline btn--md" href="<?= gs_e(gs_page('index', 'book-demo')) ?>">Book a Demo</a>
             </div>
           </div>
         </div>
@@ -268,8 +268,8 @@ require __DIR__ . '/includes/head.php';
           <div class="pd-strip">
             <h3>Get your customers’ own words, ranked by theme.</h3>
             <div class="pd-strip__actions">
-              <a class="btn btn--indigo btn--md pd-btn-chev" href="index.php#book-demo">Order GapMap</a>
-              <a class="btn btn--outline btn--md" href="index.php#book-demo">Book a Demo</a>
+              <a class="btn btn--indigo btn--md pd-btn-chev" href="<?= gs_e(gs_page('index', 'book-demo')) ?>">Order GapMap</a>
+              <a class="btn btn--outline btn--md" href="<?= gs_e(gs_page('index', 'book-demo')) ?>">Book a Demo</a>
             </div>
           </div>
         </div>
@@ -341,8 +341,8 @@ require __DIR__ . '/includes/head.php';
             <p class="pd-eyebrow pd-eyebrow--lime">Your market, your customers</p>
             <h2><em>Want this map</em> for your brand?</h2>
             <div class="pd-hero__cta">
-              <a class="btn btn--indigo btn--md pd-btn-chev" href="index.php#book-demo">Order GapMap</a>
-              <a class="btn btn--outline btn--md" href="index.php#book-demo">Book a demo</a>
+              <a class="btn btn--indigo btn--md pd-btn-chev" href="<?= gs_e(gs_page('index', 'book-demo')) ?>">Order GapMap</a>
+              <a class="btn btn--outline btn--md" href="<?= gs_e(gs_page('index', 'book-demo')) ?>">Book a demo</a>
             </div>
           </div>
 
@@ -489,8 +489,8 @@ require __DIR__ . '/includes/head.php';
             <p>Get your own GapMap: customer demand, competitor ads and hooks ready to brief.</p>
           </div>
           <div class="pd-final__actions">
-            <a class="btn btn--lime btn--md pd-btn-chev" href="index.php#book-demo">Order GapMap</a>
-            <a class="btn btn--outline btn--md" href="index.php#book-demo">Book a demo</a>
+            <a class="btn btn--lime btn--md pd-btn-chev" href="<?= gs_e(gs_page('index', 'book-demo')) ?>">Order GapMap</a>
+            <a class="btn btn--outline btn--md" href="<?= gs_e(gs_page('index', 'book-demo')) ?>">Book a demo</a>
           </div>
         </div>
       </section>

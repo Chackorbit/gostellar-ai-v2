@@ -27,6 +27,7 @@
     var file = (window.location.pathname.split('/').pop() || 'index.php').toLowerCase()
     var isHome =
       file === '' ||
+      file === 'index' ||
       file === 'index.php' ||
       file === 'index.html'
     if (!isHome) return

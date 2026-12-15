@@ -213,7 +213,7 @@ require __DIR__ . '/includes/head.php';
             </article>
           </div>
 
-          <a class="cs-link" href="gapmap.php">Explore GapMap <span aria-hidden="true">›</span></a>
+          <a class="cs-link" href="<?= gs_e(gs_page('gapmap')) ?>">Explore GapMap <span aria-hidden="true">›</span></a>
         </div>
       </section>
 
@@ -251,7 +251,7 @@ require __DIR__ . '/includes/head.php';
             </div>
           </div>
 
-          <a class="cs-link cs-link--lime" href="adtrace.php">Explore AdTrace <span aria-hidden="true">›</span></a>
+          <a class="cs-link cs-link--lime" href="<?= gs_e(gs_page('adtrace')) ?>">Explore AdTrace <span aria-hidden="true">›</span></a>
         </div>
       </section>
 
@@ -264,7 +264,7 @@ require __DIR__ . '/includes/head.php';
               <span>FROM THE GAP</span>
               <span class="cs-title__accent">STRAIGHT TO THE ADS.</span>
             </h2>
-            <a class="btn btn--purple btn--md" href="creative-gallery.php">Open the gallery <span aria-hidden="true">›</span></a>
+            <a class="btn btn--purple btn--md" href="<?= gs_e(gs_page('creative-gallery')) ?>">Open the gallery <span aria-hidden="true">›</span></a>
           </div>
         </div>
 
@@ -365,7 +365,7 @@ require __DIR__ . '/includes/head.php';
               href="mailto:info@gostellarai.com?subject=Book%20a%20Demo%20Call"
               >Book a demo <span aria-hidden="true">›</span></a
             >
-            <a class="btn btn--lime btn--md" href="gapmap.php">Order GapMap</a>
+            <a class="btn btn--lime btn--md" href="<?= gs_e(gs_page('gapmap')) ?>">Order GapMap</a>
           </div>
         </div>
       </section>

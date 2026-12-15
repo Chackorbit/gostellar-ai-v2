@@ -22,8 +22,8 @@ require __DIR__ . '/includes/head.php';
               insights, ready-to-use <em>hooks and creative angles, in days.</em>
             </p>
             <div class="hero__cta">
-              <a class="btn btn--purple btn--md" href="gapmap.php">Discover Customer Wants</a>
-              <a class="btn btn--lime btn--md" href="adtrace.php">See What Ads Work</a>
+              <a class="btn btn--purple btn--md" href="<?= gs_e(gs_page('gapmap')) ?>">Discover Customer Wants</a>
+              <a class="btn btn--lime btn--md" href="<?= gs_e(gs_page('adtrace')) ?>">See What Ads Work</a>
             </div>
           </div>
 
@@ -74,7 +74,7 @@ require __DIR__ . '/includes/head.php';
               <span>Faster ad delivery</span>
             </div>
           </div>
-          <a class="stats__case" href="lucky-days.php">Lucky Days case study <span class="gs-chev" data-icon="icon-chevron-right" data-icon-size="12" aria-hidden="true"></span></a>
+          <a class="stats__case" href="<?= gs_e(gs_page('lucky-days')) ?>">Lucky Days case study <span class="gs-chev" data-icon="icon-chevron-right" data-icon-size="12" aria-hidden="true"></span></a>
         </div>
       </section>
 
@@ -198,7 +198,7 @@ require __DIR__ . '/includes/head.php';
               UNCOVER THE GAP. <em>BUILD THE</em><br />
               <em>HOOK.</em> TEST THE OPPORTUNITY.
             </h2>
-            <a class="btn btn--purple btn--md" href="gapmap.php">Find Customer Pain Points</a>
+            <a class="btn btn--purple btn--md" href="<?= gs_e(gs_page('gapmap')) ?>">Find Customer Pain Points</a>
           </div>
         </div>
       </section>
@@ -217,7 +217,7 @@ require __DIR__ . '/includes/head.php';
                   Uncover unmet customer needs, messaging gaps, and differentiated positioning
                   opportunities.
                 </p>
-                <a class="btn btn--lime btn--sm" href="gapmap.php"
+                <a class="btn btn--lime btn--sm" href="<?= gs_e(gs_page('gapmap')) ?>"
                   >Discover Customer Wants <span aria-hidden="true">›</span></a
                 >
               </div>
@@ -234,7 +234,7 @@ require __DIR__ . '/includes/head.php';
                   Analyze advertising patterns, creative hooks, campaign longevity, and emerging
                   competitive approaches.
                 </p>
-                <a class="btn btn--lime btn--sm" href="adtrace.php"
+                <a class="btn btn--lime btn--sm" href="<?= gs_e(gs_page('adtrace')) ?>"
                   >See What Ads Work <span aria-hidden="true">›</span></a
                 >
               </div>
@@ -381,7 +381,7 @@ require __DIR__ . '/includes/head.php';
               delivered high-performing ads in record time.”
             </blockquote>
             <p class="case-spot__attr">Marketing team · Lucky Days</p>
-            <a class="btn btn--purple case-spot__cta" href="lucky-days.php"
+            <a class="btn btn--purple case-spot__cta" href="<?= gs_e(gs_page('lucky-days')) ?>"
               >Read the Full Case Study <span aria-hidden="true">›</span></a
             >
           </div>
@@ -415,7 +415,7 @@ require __DIR__ . '/includes/head.php';
                 scored, then turned into hooks.
               </p>
             </div>
-            <a class="btn btn--purple btn--md sec-head__cta" href="gapmap.php"
+            <a class="btn btn--purple btn--md sec-head__cta" href="<?= gs_e(gs_page('gapmap')) ?>"
               >Explore The Gap Map <span aria-hidden="true">›</span></a
             >
           </div>
@@ -512,7 +512,7 @@ require __DIR__ . '/includes/head.php';
                 and what keeps running.
               </p>
             </div>
-            <a class="btn btn--purple btn--md sec-head__cta" href="adtrace.php"
+            <a class="btn btn--purple btn--md sec-head__cta" href="<?= gs_e(gs_page('adtrace')) ?>"
               >Explore AdTrace <span aria-hidden="true">›</span></a
             >
           </div>
@@ -604,7 +604,7 @@ require __DIR__ . '/includes/head.php';
                   Uncover unmet customer needs, messaging gaps, and differentiated positioning
                   opportunities.
                 </p>
-                <a class="btn btn--lime btn--sm" href="gapmap.php"
+                <a class="btn btn--lime btn--sm" href="<?= gs_e(gs_page('gapmap')) ?>"
                   >Discover Customer Wants <span class="gs-chev" data-icon="icon-chevron-right" data-icon-size="12" aria-hidden="true"></span></a
                 >
               </div>
@@ -620,7 +620,7 @@ require __DIR__ . '/includes/head.php';
                   Analyze advertising patterns, creative hooks, campaign longevity, and emerging
                   competitive approaches.
                 </p>
-                <a class="btn btn--lime btn--sm" href="adtrace.php"
+                <a class="btn btn--lime btn--sm" href="<?= gs_e(gs_page('adtrace')) ?>"
                   >See What Ads Work <span class="gs-chev" data-icon="icon-chevron-right" data-icon-size="12" aria-hidden="true"></span></a
                 >
               </div>
@@ -644,7 +644,7 @@ require __DIR__ . '/includes/head.php';
                 ready to launch, and brief the next round before fatigue sets in.
               </p>
             </div>
-            <a class="btn btn--purple btn--md" href="creative-gallery.php"
+            <a class="btn btn--purple btn--md" href="<?= gs_e(gs_page('creative-gallery')) ?>"
               >See Sample Ads <span class="gs-chev" data-icon="icon-chevron-right" data-icon-size="12" aria-hidden="true"></span></a
             >
           </div>
@@ -749,7 +749,7 @@ require __DIR__ . '/includes/head.php';
                 to brief.
               </p>
               <div class="sol__price"><strong>$3,500</strong><span>one-off</span></div>
-              <a class="btn btn--purple btn--sm" href="gapmap.php"
+              <a class="btn btn--purple btn--sm" href="<?= gs_e(gs_page('gapmap')) ?>"
                 >Explore The Gap Map <span class="gs-chev" data-icon="icon-chevron-right" data-icon-size="12" aria-hidden="true"></span></a
               >
             </article>
@@ -763,7 +763,7 @@ require __DIR__ . '/includes/head.php';
                 what's new and which angles nobody touches.
               </p>
               <div class="sol__price"><strong>$900</strong><span>/ month</span></div>
-              <a class="btn btn--lime btn--sm" href="adtrace.php"
+              <a class="btn btn--lime btn--sm" href="<?= gs_e(gs_page('adtrace')) ?>"
                 >Start Ad Trace <span class="gs-chev" data-icon="icon-chevron-right" data-icon-size="12" aria-hidden="true"></span></a
               >
             </article>
@@ -776,7 +776,7 @@ require __DIR__ . '/includes/head.php';
                 Fresh creative angles. Standout visuals. Video and static ads ready to launch.
               </p>
               <div class="sol__price"><strong>$5,000</strong><span>minimum pack</span></div>
-              <a class="btn btn--outline btn--sm sol__btn-light" href="creative-gallery.php"
+              <a class="btn btn--outline btn--sm sol__btn-light" href="<?= gs_e(gs_page('creative-gallery')) ?>"
                 >See Sample Ads <span class="gs-chev" data-icon="icon-chevron-right" data-icon-size="12" aria-hidden="true"></span></a
               >
             </article>

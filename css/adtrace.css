@@ -1525,6 +1525,23 @@
   grid-template-columns: repeat(5, minmax(0, 1fr));
 }
 
+/* Figma ads-created plate → 5 brief-tagged creatives */
+.at-gallery--created {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.at-tile--created {
+  gap: 0;
+}
+
+.at-tile--created img {
+  aspect-ratio: auto;
+  object-fit: contain;
+  background: transparent;
+  border-radius: 12px;
+}
+
 .at-price {
   position: relative;
   overflow: hidden;
@@ -1662,7 +1679,8 @@
 
   .at-lasted,
   .at-swipe__grid,
-  .at-gallery--10 {
+  .at-gallery--10,
+  .at-gallery--created {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
@@ -1698,7 +1716,8 @@
 
   .at-lasted,
   .at-swipe__grid,
-  .at-gallery--10 {
+  .at-gallery--10,
+  .at-gallery--created {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
@@ -1708,6 +1727,12 @@
 
   .at-gallery-head__actions {
     align-items: stretch;
+  }
+}
+
+@media (max-width: 479px) {
+  .at-gallery--created {
+    grid-template-columns: 1fr;
   }
 }
 

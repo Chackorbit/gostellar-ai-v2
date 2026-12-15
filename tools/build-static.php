@@ -19,7 +19,8 @@ if ($base === false) {
     $base = '';
 }
 putenv('GS_BASE=' . $base);
-putenv('GS_EXT=html');
+// Extensionless links (adtrace) — GitHub Pages still serves adtrace.html for /adtrace
+putenv('GS_EXT=');
 
 foreach ($argv as $arg) {
     if (str_starts_with($arg, '--out=')) {
@@ -55,8 +56,9 @@ foreach ($pages as $src => $dest) {
     include $srcPath;
     $html = ob_get_clean();
 
-    // Rewrite leftover .php links in page body content to .html
-    $html = preg_replace('/\b([a-z0-9\-]+)\.php(\b|#)/i', '$1.html$2', $html) ?? $html;
+    // Strip any leftover .php / .html in page links → extensionless
+    $html = preg_replace('/\b([a-z0-9\-]+)\.php(\b|#)/i', '$1$2', $html) ?? $html;
+    $html = preg_replace('/\b([a-z0-9\-]+)\.html(\b|#)/i', '$1$2', $html) ?? $html;
 
     file_put_contents($outDir . '/' . $dest, $html);
     echo "Wrote {$dest}\n";
@@ -78,5 +80,11 @@ foreach ($copyDirs as $dir) {
 
 // .nojekyll for GitHub Pages (allow folders starting with _)
 file_put_contents($outDir . '/.nojekyll', '');
+
+// Apache helper (ignored on GitHub Pages)
+$ht = $root . '/.htaccess';
+if (is_file($ht)) {
+    copy($ht, $outDir . '/.htaccess');
+}
 
 echo "\nStatic build ready in {$outDir} (GS_BASE={$base})\n";

@@ -1,13 +1,20 @@
-# GoStellar AI — prefer PHP entrypoints; keep old .html URLs working
+# GoStellar AI — PHP entrypoints; no .html in public URLs
 DirectoryIndex index.php index.html
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
-  # Legacy HTML → PHP
+  # Legacy .html → PHP
   RewriteRule ^index\.html$ index.php [R=301,L]
   RewriteRule ^gapmap\.html$ gapmap.php [R=301,L]
   RewriteRule ^adtrace\.html$ adtrace.php [R=301,L]
   RewriteRule ^creative-gallery\.html$ creative-gallery.php [R=301,L]
   RewriteRule ^lucky-days\.html$ lucky-days.php [R=301,L]
+  RewriteRule ^privacy\.html$ privacy.php [R=301,L]
+  RewriteRule ^terms\.html$ terms.php [R=301,L]
+
+  # Extensionless → PHP (adtrace → adtrace.php)
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^(index|gapmap|adtrace|creative-gallery|lucky-days|privacy|terms)/?$ $1.php [L]
 </IfModule>

@@ -36,7 +36,7 @@ require __DIR__ . '/includes/head.php';
                 href="mailto:info@gostellarai.com?subject=Order%20creatives"
                 >Order creatives <span aria-hidden="true">›</span></a
               >
-              <a class="btn btn--lime btn--md" href="gapmap.php">Start with GapMap</a>
+              <a class="btn btn--lime btn--md" href="<?= gs_e(gs_page('gapmap')) ?>">Start with GapMap</a>
             </div>
           </div>
         </div>
@@ -70,7 +70,7 @@ require __DIR__ . '/includes/head.php';
               <span>Variations from these concepts</span>
             </div>
           </div>
-          <a class="g-facts__case" href="lucky-days.php">Lucky Days case study ›</a>
+          <a class="g-facts__case" href="<?= gs_e(gs_page('lucky-days')) ?>">Lucky Days case study ›</a>
         </div>
       </section>
 
