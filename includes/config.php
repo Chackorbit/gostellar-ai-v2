@@ -41,15 +41,15 @@ if (!defined('GS_EXT')) {
 
 /** Cache-bust query for shared assets */
 const GS_CSS_V = [
-    'global' => '10',
-    'header' => '10',
-    'footer' => '15',
-    'product' => '13',
-    'home' => '100',
-    'gapmap' => '77',
-    'adtrace' => '45',
-    'gallery' => '35',
-    'case' => '32',
+    'global' => '11',
+    'header' => '11',
+    'footer' => '16',
+    'product' => '14',
+    'home' => '101',
+    'gapmap' => '78',
+    'adtrace' => '46',
+    'gallery' => '36',
+    'case' => '33',
     'responsive' => '3',
 ];
 

@@ -9,7 +9,9 @@ $page_key = $page_key ?? '';
 ?>
     <header class="header" id="site-header">
       <div class="container header__inner">
-        <a class="logo" href="<?= gs_e(gs_page('index')) ?>" aria-label="GoStellar AI home">GoStellar<span class="logo__ai">AI</span></a>
+        <a class="logo" href="<?= gs_e(gs_page('index')) ?>" aria-label="GoStellar AI home">
+          <img class="logo__img" src="<?= gs_e(gs_url('assets/logo/logo-wordmark-header.svg')) ?>" alt="" width="160" height="22" decoding="async" />
+        </a>
         <nav class="header__nav" aria-label="Primary">
 <?php foreach (GS_NAV as $item):
     $active = gs_nav_active($item['key'], $page_key);

@@ -7,7 +7,7 @@
   position: relative;
   overflow: visible;
   padding: calc(var(--gs-header-h) + 64px) 0 0;
-  background-color: #0b0b13;
+  background-color: var(--gs-bg);
   background-image: url('../assets/images/hero/hero-bg.png?v=4');
   background-repeat: no-repeat;
   background-position: center center;
@@ -18,15 +18,9 @@
   content: none;
 }
 
+/* Hairline lives on .header::after */
 .g-hero::after {
-  content: '';
-  position: absolute;
-  top: var(--gs-header-h);
-  left: 0;
-  right: 0;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(123, 108, 255, 0.55) 30%, rgba(123, 108, 255, 0.55) 70%, transparent);
-  pointer-events: none;
+  content: none;
 }
 
 .g-hero__top {
@@ -567,10 +561,6 @@
 @media (max-width: 991px) {
   .g-hero {
     padding-top: 48px;
-  }
-
-  .g-hero::after {
-    display: none;
   }
 
   .g-hero__top {

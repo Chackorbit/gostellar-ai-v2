@@ -5,17 +5,17 @@
   right: 0;
   z-index: 50;
   height: var(--gs-header-h);
-  /* Figma: solid #17161e bar — grid/glow from hero must not show through */
-  background: #17161e;
+  /* Figma Header: opaque #17161e bar + purple hairline (home-full / adtrace-01) */
+  background: var(--gs-bg);
   border-bottom: none;
 }
 
 .header__inner {
   height: 100%;
-  display: flex;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
   align-items: center;
-  justify-content: space-between;
-  gap: 24px;
+  column-gap: 24px;
 }
 
 .header__nav {
@@ -33,6 +33,15 @@
 
 .logo {
   flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  line-height: 0;
+}
+
+.logo__img {
+  display: block;
+  width: 160px;
+  height: 22px;
 }
 
 .header__link {
@@ -109,12 +118,6 @@
 }
 
 @media (min-width: 1200px) {
-  .header .logo {
-    font-size: 1.35rem;
-    font-weight: 800;
-    letter-spacing: -0.03em;
-  }
-
   .header__nav {
     gap: clamp(14px, 1.8vw, 32px);
   }
@@ -133,12 +136,17 @@
 @media (max-width: 1099px) {
   .header {
     position: sticky;
-    background: #17161e;
+    background: var(--gs-bg);
     backdrop-filter: none;
   }
 
   .header__inner {
     grid-template-columns: 1fr auto;
+  }
+
+  .logo__img {
+    width: 140px;
+    height: auto;
   }
 
   .header__nav,

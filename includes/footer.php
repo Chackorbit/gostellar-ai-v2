@@ -9,7 +9,9 @@ $year = (int) date('Y');
     <footer class="footer">
       <div class="container footer__top">
         <div class="footer__brand">
-          <a class="logo" href="<?= gs_e(gs_page('index')) ?>" aria-label="GoStellar AI home">GoStellar<span class="logo__ai">AI</span></a>
+          <a class="logo" href="<?= gs_e(gs_page('index')) ?>" aria-label="GoStellar AI home">
+            <img class="logo__img" src="<?= gs_e(gs_url('assets/logo/logo-wordmark-header.svg')) ?>" alt="" width="160" height="22" decoding="async" />
+          </a>
           <p class="footer__tagline">Evidence first, then the ads.</p>
         </div>
         <div class="footer__col">

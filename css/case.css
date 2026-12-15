@@ -20,16 +20,9 @@
 }
 
 /* header hairline */
+/* Hairline lives on .header::after */
 .ld-hero::before {
-  content: '';
-  position: absolute;
-  z-index: 3;
-  top: var(--gs-header-h);
-  left: 0;
-  right: 0;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(123, 108, 255, 0.55) 30%, rgba(123, 108, 255, 0.55) 70%, transparent);
-  pointer-events: none;
+  content: none;
 }
 
 /* fade into the page + floor glow */
@@ -928,10 +921,6 @@
 @media (max-width: 991px) {
   .ld-hero {
     padding: 40px 0 72px;
-  }
-
-  .ld-hero::before {
-    display: none;
   }
 
   .ld-deco {

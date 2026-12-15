@@ -3,7 +3,7 @@
   position: relative;
   padding: calc(var(--gs-header-h) + 48px) 0 64px;
   overflow: visible;
-  background-color: #0b0b13;
+  background-color: var(--gs-bg);
   background-image: url('../assets/images/hero/hero-bg.png?v=4');
   background-repeat: no-repeat;
   background-position: center center;
