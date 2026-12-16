@@ -344,28 +344,39 @@
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 8px;
+  align-items: stretch;
 }
 
 .at-creative {
-  padding: 4px 4px 6px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 4px;
   border: 1px solid #e8e8f0;
   border-radius: 5px;
   background: #fff;
+  min-width: 0;
 }
 
 .at-creative img {
   width: 100%;
   aspect-ratio: 1 / 1;
   object-fit: cover;
+  object-position: center center;
   border-radius: 3px;
+  flex: 0 0 auto;
 }
 
 .at-creative span {
   display: block;
+  flex: 0 0 auto;
+  height: 1.35em;
   margin-top: 5px;
-  padding-left: 14px;
+  margin-bottom: 1px;
+  padding-left: 2px;
   font-size: 0.5rem;
   font-weight: 500;
+  line-height: 1.35;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;

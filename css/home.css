@@ -54,8 +54,8 @@
   font-stretch: calc(var(--gs-display-wdth-soft) * 1%);
   font-variation-settings: 'wdth' var(--gs-display-wdth-soft), 'wght' 900;
   line-height: 1.02;
-  /* Soft tracking on mid/mobile — desktop ≥1440 uses tighter -0.07em */
   letter-spacing: -0.02em;
+  word-spacing: 0.12em;
   text-transform: uppercase;
   font-synthesis: none;
 }
@@ -200,11 +200,13 @@
     max-width: 930px;
     font-size: 4rem; /* Figma 64 */
     font-weight: 900;
-    /* Figma: first line ~886px — needs min wdth + tracking */
+    /* Figma: condensed Black — keep tight glyphs, restore word gaps */
     font-stretch: calc(var(--gs-display-wdth) * 1%);
     font-variation-settings: 'wdth' var(--gs-display-wdth), 'wght' 900;
     line-height: 70px;
-    letter-spacing: -0.07em;
+    letter-spacing: -0.05em;
+    /* -0.07em collapsed spaces to ~2px; word-spacing matches Figma gaps */
+    word-spacing: 0.22em;
   }
 
   .hero__title-accent {
@@ -322,6 +324,7 @@
     font-variation-settings: 'wdth' var(--gs-display-wdth-soft), 'wght' 900;
     line-height: 1.08;
     letter-spacing: -0.025em;
+    word-spacing: 0.14em;
   }
 
   .hero__title-accent {
