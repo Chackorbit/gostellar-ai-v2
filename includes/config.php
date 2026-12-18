@@ -47,22 +47,22 @@ if (!defined('GS_EXT')) {
 
 /** Cache-bust query for shared assets */
 const GS_CSS_V = [
-    'global' => '13',
+    'global' => '14',
     'header' => '18',
-    'footer' => '16',
+    'footer' => '17',
     'product' => '16',
-    'home' => '104',
-    'gapmap' => '80',
+    'home' => '127',
+    'gapmap' => '144',
     'adtrace' => '83',
-    'gallery' => '37',
-    'case' => '34',
+    'gallery' => '80',
+    'case' => '95',
     'responsive' => '4',
 ];
 
 const GS_JS_V = [
-    'components' => '2',
+    'components' => '3',
     'site' => '11',
-    'gallery' => '1',
+    'gallery' => '2',
 ];
 
 require_once __DIR__ . '/buttons.php';

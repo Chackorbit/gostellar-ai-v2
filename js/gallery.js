@@ -1,35 +1,23 @@
 (function () {
-  var grid = document.getElementById('gallery-grid')
-  if (!grid) return
-
-  var cards = Array.prototype.slice.call(grid.querySelectorAll('.g-card'))
   var chips = Array.prototype.slice.call(document.querySelectorAll('.g-chip'))
-  var empty = document.getElementById('gallery-empty')
+  if (!chips.length) return
 
-  function themesOf(card) {
-    return (card.getAttribute('data-themes') || '').split(/\s+/).filter(Boolean)
-  }
-
-  function matches(card, filter) {
-    return filter === 'all' || themesOf(card).indexOf(filter) !== -1
-  }
-
-  // Fill the counters on the chips
-  chips.forEach(function (chip) {
-    var filter = chip.getAttribute('data-filter')
-    var n = cards.filter(function (c) {
-      return matches(c, filter)
-    }).length
-    var badge = chip.querySelector('.g-chip__n')
-    if (badge) badge.textContent = String(n)
+  var tops = Array.prototype.slice.call(document.querySelectorAll('.g-topcard'))
+  var blocks = Array.prototype.slice.call(document.querySelectorAll('[data-kind]')).filter(function (el) {
+    return !el.classList.contains('g-topcard')
   })
+  var empty = document.getElementById('gallery-empty')
 
   function apply(filter) {
     var shown = 0
-    cards.forEach(function (card) {
-      var ok = matches(card, filter)
+    tops.forEach(function (card) {
+      var ok = filter === 'all' || card.getAttribute('data-kind') === filter
       card.hidden = !ok
       if (ok) shown += 1
+    })
+    blocks.forEach(function (block) {
+      var kind = block.getAttribute('data-kind')
+      block.hidden = !(filter === 'all' || kind === filter)
     })
     if (empty) empty.hidden = shown !== 0
   }

@@ -366,9 +366,9 @@ require __DIR__ . '/includes/head.php';
               How Lucky Days<br />found <em>new growth.</em>
             </h2>
             <p>
-              Figures are examples from one of our client projects: We analysed 11,000+ customer
-              comments and 500+ competitor ads, found the high-opportunity themes and delivered a
-              new set of ads.
+              <strong>Figures are examples from one of our client projects:</strong>
+              We analysed 11,000+ customer comments and 500+ competitor ads, found the
+              high-opportunity themes and delivered a new set of ads.
             </p>
             <div class="case-spot__stats">
               <div><strong>+30%</strong><span>Higher click-through rate</span></div>
@@ -523,8 +523,12 @@ require __DIR__ . '/includes/head.php';
                 <img src="assets/images/figma/07_img_2247_fe02_e7630bf0971e98e1f0bf6c6c60e6fd67.png" alt="Competitor video ad: Spirit of Mustang slot from Play Alberta" width="174" height="302" loading="lazy" />
               </div>
               <figcaption>
-                <p class="reel-card__quote">“Big wins, bigger vibes”</p>
-                <span class="reel-card__meta">Video · 0:28 · 23 days running</span>
+                <div class="reel-card__top">
+                  <p class="reel-card__quote">“Big wins, bigger vibes”</p>
+                  <span class="reel-card__active">ACTIVE</span>
+                </div>
+                <span class="reel-card__meta">Video · 0:28 · <span>23 days running</span></span>
+                <span class="reel-card__hook">HOOK · CREATOR TO CAMERA</span>
               </figcaption>
             </figure>
             <figure class="reel-card">
@@ -532,8 +536,12 @@ require __DIR__ . '/includes/head.php';
                 <img src="assets/images/figma/08_img_bc48_965f_597faba9b672a105b8474ee44e0b11df.png" alt="Competitor video ad: PlayOJO Big Bass Vegas Double Down Deluxe" width="200" height="355" loading="lazy" />
               </div>
               <figcaption>
-                <p class="reel-card__quote">“Your lucky day?”</p>
-                <span class="reel-card__meta">Video · 0:31 · 12 days running</span>
+                <div class="reel-card__top">
+                  <p class="reel-card__quote">“Your lucky day?”</p>
+                  <span class="reel-card__active">ACTIVE</span>
+                </div>
+                <span class="reel-card__meta">Video · 0:31 · <span>12 days running</span></span>
+                <span class="reel-card__hook">HOOK · CURIOSITY QUESTION</span>
               </figcaption>
             </figure>
             <figure class="reel-card">
@@ -541,8 +549,12 @@ require __DIR__ . '/includes/head.php';
                 <img src="assets/images/figma/09_img_23ec_a7ac_5de7ab0f24a9a4d39f959db8f00596af.png" alt="Competitor video ad: jester character holding a fireball" width="208" height="356" loading="lazy" />
               </div>
               <figcaption>
-                <p class="reel-card__quote">“Spin, win, repeat”</p>
-                <span class="reel-card__meta">Video · 0:20 · 8 days running</span>
+                <div class="reel-card__top">
+                  <p class="reel-card__quote">“Spin, win, repeat”</p>
+                  <span class="reel-card__active">ACTIVE</span>
+                </div>
+                <span class="reel-card__meta">Video · 0:20 · <span>8 days running</span></span>
+                <span class="reel-card__hook">HOOK · GAME ON SCREEN</span>
               </figcaption>
             </figure>
             <figure class="reel-card">
@@ -550,8 +562,12 @@ require __DIR__ . '/includes/head.php';
                 <img src="assets/images/figma/10_img_21f6_eb3c_08c1128b28d11c7630cd7eaf48f138fb.png" alt="Competitor video ad: PlayOJO creator saying Hold up" width="203" height="358" loading="lazy" />
               </div>
               <figcaption>
-                <p class="reel-card__quote">“Play anywhere”</p>
-                <span class="reel-card__meta">Video · 0:29 · 19 days running</span>
+                <div class="reel-card__top">
+                  <p class="reel-card__quote">“Play anywhere”</p>
+                  <span class="reel-card__active">ACTIVE</span>
+                </div>
+                <span class="reel-card__meta">Video · 0:29 · <span>19 days running</span></span>
+                <span class="reel-card__hook">HOOK · LIFESTYLE SETTING</span>
               </figcaption>
             </figure>
           </div>
@@ -569,21 +585,21 @@ require __DIR__ . '/includes/head.php';
               <span>6</span>
               <span>80</span>
               <span class="anatomy__pct">67%</span>
-              <span class="anatomy__badge anatomy__badge--lead">A LEAD · TEST IT</span>
+              <span class="anatomy__cell"><span class="anatomy__badge anatomy__badge--lead">A LEAD · TEST IT</span></span>
             </div>
             <div class="anatomy__row" role="row">
               <span class="anatomy__hook">Everyday-life creator video</span>
               <span>36</span>
               <span>42</span>
               <span class="anatomy__pct">49%</span>
-              <span class="anatomy__badge anatomy__badge--strong">STRONG · USE</span>
+              <span class="anatomy__cell"><span class="anatomy__badge anatomy__badge--strong">STRONG · USE</span></span>
             </div>
             <div class="anatomy__row" role="row">
               <span class="anatomy__hook">Game on screen · the most used</span>
               <span>43</span>
               <span>21</span>
               <span class="anatomy__pct">30%</span>
-              <span class="anatomy__badge anatomy__badge--skip">SKIP AS LEAD</span>
+              <span class="anatomy__cell"><span class="anatomy__badge anatomy__badge--skip">SKIP AS LEAD</span></span>
             </div>
             <p class="anatomy__note">
               Run time signals an advertiser's confidence, not proven results. “Outlasts its brand” =
@@ -640,8 +656,8 @@ require __DIR__ . '/includes/head.php';
                 CREATE ADS. <span>WE DO.</span>
               </h2>
               <p class="ai-prod__lead">
-                Most tools stop at a dashboard. We build video and static ads on the winning angles,
-                ready to launch, and brief the next round before fatigue sets in.
+                Most tools stop at a dashboard. We build video and static ads on<br />
+                the winning angles, ready to launch, and brief the next round before fatigue sets in.
               </p>
             </div>
             <a class="btn btn--purple btn--md" href="<?= gs_e(gs_page('creative-gallery')) ?>"
@@ -743,10 +759,11 @@ require __DIR__ . '/includes/head.php';
             <article class="sol sol--dark">
               <span class="sol__tag sol__tag--purple">FIND OPPORTUNITIES</span>
               <h3 class="sol__title">THE <em>GAP</em> MAP</h3>
-              <p class="sol__for">FOR: “WE DON'T KNOW WHAT OUR CUSTOMERS WANT.”</p>
+              <p class="sol__for">FOR: “WE DON'T KNOW WHAT OUR<br />CUSTOMERS WANT.”</p>
               <p class="sol__text">
-                Customers and competitors on one map. Every theme scored, with hooks and angles ready
-                to brief.
+                Customers and competitors on one<br />
+                map. Every theme scored, with<br />
+                hooks and angles ready to brief.
               </p>
               <div class="sol__price"><strong>$3,500</strong><span>one-off</span></div>
               <a class="btn btn--purple btn--sm" href="<?= gs_e(gs_page('gapmap')) ?>"
@@ -757,10 +774,12 @@ require __DIR__ . '/includes/head.php';
             <article class="sol sol--light">
               <span class="sol__tag sol__tag--lime">TRACK COMPETITORS</span>
               <h3 class="sol__title">AD<em>TRACE</em></h3>
-              <p class="sol__for">FOR: “WE'RE RUNNING OUT OF ANGLES TO TEST.”</p>
+              <p class="sol__for">FOR: “WE'RE RUNNING OUT OF<br />ANGLES TO TEST.”</p>
               <p class="sol__text">
-                Every competitor ad, kept even after it's deleted on Meta. See what runs longest,
-                what's new and which angles nobody touches.
+                Every competitor ad, kept even after<br />
+                it's deleted on Meta. See what runs<br />
+                longest, what's new and which angles<br />
+                nobody touches.
               </p>
               <div class="sol__price"><strong>$900</strong><span>/ month</span></div>
               <a class="btn btn--lime btn--sm" href="<?= gs_e(gs_page('adtrace')) ?>"
@@ -771,9 +790,11 @@ require __DIR__ . '/includes/head.php';
             <article class="sol sol--purple">
               <span class="sol__tag sol__tag--white">CREATE ADS</span>
               <h3 class="sol__title">AD PRODUCTION</h3>
-              <p class="sol__for">FOR: “WE KEEP MAKING ADS THAT ALL LOOK THE SAME.”</p>
+              <p class="sol__for">FOR: “WE KEEP MAKING ADS THAT ALL<br />LOOK THE SAME.”</p>
               <p class="sol__text">
-                Fresh creative angles. Standout visuals. Video and static ads ready to launch.
+                Fresh creative angles. Standout<br />
+                visuals. Video and static ads ready to<br />
+                launch.
               </p>
               <div class="sol__price"><strong>$5,000</strong><span>minimum pack</span></div>
               <a class="btn btn--outline btn--sm sol__btn-light" href="<?= gs_e(gs_page('creative-gallery')) ?>"

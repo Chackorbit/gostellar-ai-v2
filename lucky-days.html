@@ -14,13 +14,17 @@
         }
       })();
     </script>
-    <link rel="stylesheet" href="css/global.css?v=13" />
+    <link rel="stylesheet" href="css/global.css?v=14" />
     <link rel="stylesheet" href="css/header.css?v=18" />
-    <link rel="stylesheet" href="css/footer.css?v=16" />
-    <link rel="stylesheet" href="css/case.css?v=34" />
+    <link rel="stylesheet" href="css/footer.css?v=17" />
+    <link rel="stylesheet" href="css/product.css?v=16" />
+    <link rel="stylesheet" href="css/gapmap.css?v=144" />
+    <link rel="stylesheet" href="css/adtrace.css?v=83" />
+    <link rel="stylesheet" href="css/home.css?v=127" />
+    <link rel="stylesheet" href="css/case.css?v=95" />
     <link rel="stylesheet" href="css/responsive.css?v=4" />
   </head>
-  <body class="page-case">
+  <body class="page-case pd">
     <header class="header" id="site-header">
       <div class="container header__inner">
         <a class="logo" href="./" aria-label="GoStellar AI home">
@@ -54,8 +58,11 @@
 <main>
       <!-- Cinematic hero -->
       <section class="ld-hero">
+        <img class="ld-hero__deco ld-hero__deco--left" src="assets/images/figma/ld-hero-deco-left.png?v=2" alt="" width="644" height="1037" />
+        <img class="ld-hero__deco ld-hero__deco--right" src="assets/images/figma/ld-hero-deco-right.png?v=2" alt="" width="624" height="1037" />
+
         <!-- Left: chip stack + dice (pure CSS) -->
-        <div class="ld-deco ld-deco--left" aria-hidden="true">
+        <div class="ld-deco ld-deco--left" aria-hidden="true" hidden>
           <span class="ld-chip ld-chip--red ld-chip--float" style="--d: 92px; left: 12px; top: 18px; --rz: -24deg; --rx: 38deg"></span>
           <span class="ld-chip ld-chip--dark ld-chip--float ld-chip--blur" style="--d: 64px; left: 150px; top: 36px; --rz: 12deg; --rx: 50deg"></span>
           <span class="ld-chip ld-chip--red ld-chip--float ld-chip--blur" style="--d: 38px; left: 6px; top: 150px; --rz: 0deg; --rx: 55deg"></span>
@@ -75,7 +82,7 @@
         </div>
 
         <!-- Right: roulette wheel + chips (pure CSS) -->
-        <div class="ld-deco ld-deco--right" aria-hidden="true">
+        <div class="ld-deco ld-deco--right" aria-hidden="true" hidden>
           <span class="ld-chip ld-chip--dark ld-chip--float" style="--d: 112px; right: 30px; top: 8px; --rz: 20deg; --rx: 42deg"></span>
           <span class="ld-chip ld-chip--red ld-chip--float ld-chip--blur" style="--d: 56px; right: 190px; top: 0; --rz: -10deg; --rx: 50deg"></span>
           <span class="ld-chip ld-chip--cream ld-chip--float ld-chip--blur" style="--d: 36px; right: 118px; top: 96px; --rz: 0deg; --rx: 55deg"></span>
@@ -129,11 +136,53 @@
           </div>
           <h2 class="cs-headline">
             <span>HOW LUCKY DAYS FOUND</span>
-            <span class="cs-headline__accent">THE GAPS COMPETITORS MISSED</span>
+            <span class="cs-headline__accent">THE GAPS COMPETITORS</span>
+            <span class="cs-headline__accent">MISSED.</span>
           </h2>
-          <p class="cs-intro__lead">
-            One online casino, one crowded market. We read what customers ask for, mapped what
-            competitors run, and produced the ads that sit in the gap between the two.
+          <div class="cs-intro__cols">
+            <div>
+              <p class="cs-intro__lead">
+                We identified what players care about and where competitors fall short, turning those
+                insights into distinctive creative campaigns.
+              </p>
+              <a class="btn btn--purple btn--md" href="mailto:info@gostellarai.com?subject=Book%20a%20Demo%20Call">Book a demo <span aria-hidden="true">›</span></a>
+            </div>
+            <p class="cs-intro__lead">
+              GapMap uncovered what players want. AdTrace revealed how competitors advertise. We
+              combined both to identify untapped opportunities, develop creative concepts and produce
+              the ads.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="cs-stats" aria-label="Sample run in numbers">
+        <div class="container">
+          <div class="cs-stats__grid cs-stats__grid--four">
+            <div class="cs-stats__item"><strong>11,469</strong><span>Comments read</span></div>
+            <div class="cs-stats__item"><strong>584</strong><span>Competitor ads decoded</span></div>
+            <div class="cs-stats__item"><strong>20+</strong><span>Hooks in the bank</span></div>
+            <div class="cs-stats__item"><strong>100s</strong><span>Ad variations created</span><small>Video · Static · Social</small></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Ads created -->
+      <section class="cs-made" aria-labelledby="ads-created-title">
+        <div class="container cs-made__head">
+          <div>
+            <div class="cs-made__meta">
+              <p class="cs-meta">THE ADS · AI PRODUCTION</p>
+              <span class="cs-pill">SAMPLE RUN • LUCKY DAYS • IGAMING</span>
+            </div>
+            <h2 class="cs-made__title" id="ads-created-title">
+              <span>THE ADS WE CREATED</span>
+              <span>FOR LUCKY DAYS.</span>
+            </h2>
+          </div>
+          <p class="cs-made__aside">
+            Video ads, each tagged with the creative angle it answers.
+            <strong>Hundreds of variations</strong> came out of these concepts: video, static and social.
           </p>
         </div>
       </section>
@@ -142,24 +191,19 @@
       <section class="cs-reel" aria-label="Creatives produced for Lucky Days">
         <div class="cs-reel__track">
           <figure class="cs-reel__item">
-            <img src="assets/images/figma/20_img_a7ed_a836_f740b64cdc3e0bc775c3f45b118a5926.png" alt="" />
-            <figcaption><b>Slots</b><span>9:16 · Video</span></figcaption>
+            <img src="assets/images/case/reel-slots-card.png" alt="Lucky Days slots video ad" width="219" height="382" />
           </figure>
           <figure class="cs-reel__item">
-            <img src="assets/images/figma/24_img_5450_ffac_0a2ab627b356d4a09ab77363f17b8df4.png" alt="" />
-            <figcaption><b>Roulette</b><span>9:16 · Video</span></figcaption>
+            <img src="assets/images/case/reel-roulette-card.png" alt="Lucky Days roulette video ad" width="219" height="382" />
           </figure>
           <figure class="cs-reel__item">
-            <img src="assets/images/figma/22_img_b8d8_fd43_a550d74927719ed29b9356af4b30f1fc.png" alt="" />
-            <figcaption><b>Blackjack</b><span>9:16 · Video</span></figcaption>
+            <img src="assets/images/case/reel-blackjack-card.png" alt="Lucky Days blackjack video ad" width="219" height="382" />
           </figure>
           <figure class="cs-reel__item">
-            <img src="assets/images/figma/12_img_e821_92b4_43abd12a047de4739eb04d9dbee65bd6.png" alt="" />
-            <figcaption><b>Cash Out</b><span>9:16 · Video</span></figcaption>
+            <img src="assets/images/case/reel-cashout-card.png" alt="Lucky Days cash out video ad" width="219" height="382" />
           </figure>
           <figure class="cs-reel__item">
-            <img src="assets/images/figma/23_img_6684_0bda_4bead2eda0e345d828f652d93e6ab052.png" alt="" />
-            <figcaption><b>Waiting</b><span>9:16 · Video</span></figcaption>
+            <img src="assets/images/case/reel-waiting-card.png" alt="Lucky Days waiting video ad" width="219" height="382" />
           </figure>
         </div>
       </section>
@@ -182,233 +226,654 @@
             <p class="cs-kicker">01 · The problem</p>
             <h2 class="cs-title">
               <span>SAME MESSAGES.</span>
-              <span class="cs-title__accent">MISSED OPPORTUNITIES.</span>
+              <span class="cs-title__accent">MISSED</span>
+              <span class="cs-title__accent">OPPORTUNITIES.</span>
             </h2>
             <p class="cs-text">
-              Competitor advertising was dominated by free-play offers and jackpot spectacle. Lucky
-              Days needed a clearer way to stand out before spending another quarter of budget on
-              the same promises.
-            </p>
-            <p class="cs-text">
-              The team needed to know what players really care about, and where competitors were
-              leaving the door open.
+              Competitor advertising was dominated by free-play offers and game showcases, leaving
+              key player needs largely unaddressed. Lucky Days needed a way to stand out with
+              creative campaigns grounded in real customer insights, not assumptions.
             </p>
           </div>
 
           <aside class="cs-paid" aria-label="What competitors paid to say">
             <h3>What competitors paid to say</h3>
-            <div class="cs-paid__row"><span>Free play</span><i style="--w:100%" class="lime"></i><b>229 ads</b></div>
-            <div class="cs-paid__row"><span>Game-specific</span><i style="--w:78%" class="lime"></i><b>178 ads</b></div>
-            <div class="cs-paid__row"><span>Brand authority</span><i style="--w:62%" class="lime"></i><b>141 ads</b></div>
-            <div class="cs-paid__row"><span>Regional pride</span><i style="--w:18%"></i><b>26 ads</b></div>
-            <div class="cs-paid__row"><span>Trust / safety</span><i style="--w:6%" class="pain"></i><b>4 ads</b></div>
+            <div class="cs-paid__row"><span>Free play</span><span class="cs-paid__track"><i style="--w:100%" class="lime"></i></span><b>229 ads</b></div>
+            <div class="cs-paid__row"><span>Game-specific</span><span class="cs-paid__track"><i style="--w:78%" class="lime"></i></span><b>178 ads</b></div>
+            <div class="cs-paid__row"><span>Brand authority</span><span class="cs-paid__track"><i style="--w:62%" class="lime"></i></span><b>141 ads</b></div>
+            <div class="cs-paid__row"><span>Regional pride</span><span class="cs-paid__track"><i style="--w:18%"></i></span><b>26 ads</b></div>
+            <div class="cs-paid__row"><span>Trust / safety</span><span class="cs-paid__track"><i style="--w:6%" class="pain"></i></span><b>4 ads</b></div>
             <p class="cs-paid__foot">One operator runs nearly half of all casino ads.</p>
           </aside>
         </div>
-      </section>
-
-      <!-- 02 GapMap -->
-      <section class="cs-sec cs-sec--light" id="gapmap-findings">
         <div class="container">
-          <p class="cs-kicker">02 · GAPMAP FINDINGS</p>
-          <h2 class="cs-title">
-            <span>WHAT CUSTOMERS ASK FOR.</span>
-            <span class="cs-title__accent">WHAT NOBODY ANSWERS.</span>
-          </h2>
-          <p class="cs-lead">
-            GapMap read every customer comment on competitors' pages and scored where demand is
-            loud and competitor ads are silent.
-          </p>
-
-          <div class="cs-themes">
-            <article class="cs-theme">
-              <span class="cs-theme__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5H11L10 22l9-12h-6.5L13 2z" /></svg>
-              </span>
-              <h3 class="cs-theme__title">Fast withdrawals</h3>
-              <p class="cs-theme__text">
-                Players want winnings in their account without chasing support. A recurring theme in
-                customer comments, and one few competitor ads speak to.
-              </p>
-              <span class="cs-theme__tag">Gap · competitors silent</span>
-            </article>
-            <article class="cs-theme">
-              <span class="cs-theme__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5.5c0 4.6 3 7.7 7 9.5 4-1.8 7-4.9 7-9.5V6l-7-3z" /><path d="m9 12 2.2 2.2L15.5 10" /></svg>
-              </span>
-              <h3 class="cs-theme__title">Licensed &amp; approved</h3>
-              <p class="cs-theme__text">
-                Trust is the quiet worry behind every deposit. Customers ask who is behind the
-                site, and whether it is properly regulated.
-              </p>
-              <span class="cs-theme__tag">Gap · rarely shown</span>
-            </article>
-            <article class="cs-theme">
-              <span class="cs-theme__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9L12 3z" /></svg>
-              </span>
-              <h3 class="cs-theme__title">No drama</h3>
-              <p class="cs-theme__text">
-                Players want a relaxed break, not pressure. Calm, playful, human creative stands
-                out against a feed of flashing jackpots.
-              </p>
-              <span class="cs-theme__tag">Gap · open territory</span>
-            </article>
+          <div class="cs-problem-cta">
+            <p>Are your ads saying the same thing as everyone else’s?</p>
+            <div>
+              <a class="btn btn--purple btn--md" href="gapmap">Order GapMap <span aria-hidden="true">›</span></a>
+              <a class="btn btn--outline btn--md" href="mailto:info@gostellarai.com?subject=Book%20a%20Demo%20Call">Book a demo <span aria-hidden="true">›</span></a>
+            </div>
           </div>
-
-          <a class="cs-link" href="gapmap">Explore GapMap <span aria-hidden="true">›</span></a>
         </div>
       </section>
 
-      <!-- 03 AdTrace -->
-      <section class="cs-sec cs-sec--dark" id="adtrace-learnings">
+      <!-- 02 The solution -->
+      <section class="pd-section pd-section--paper ld-solution" id="solution">
         <div class="container">
-          <p class="cs-kicker">03 · ADTRACE LEARNINGS</p>
-          <h2 class="cs-title">
-            <span>WHAT COMPETITORS RUN.</span>
-            <span class="cs-title__accent">WHAT KEEPS RUNNING.</span>
-          </h2>
-          <p class="cs-lead cs-lead--dark">
-            500+ creatives read from five competitors' casino ads on Meta: what they're made of,
-            and which ones keep earning spend.
-          </p>
-
-          <div class="cs-compare">
-            <div class="cs-compare__col">
-              <h3 class="cs-compare__title">What competitors lean on</h3>
-              <ul class="cs-compare__list">
-                <li>Jackpot and big-win visuals</li>
-                <li>Bonus and free-spin offers in the headline</li>
-                <li>Flashing slot reels and coin showers</li>
-                <li>Urgent, loud, high-contrast copy</li>
+          <p class="pd-eyebrow">02 · The solution</p>
+          <h2 class="pd-h2">TWO PROPRIETARY ENGINES.<br /><em>ONE ANSWER.</em></h2>
+          <div class="ld-engines">
+            <article class="ld-engine">
+              <header>50% · What customers ask for</header>
+              <h3><span>GAP</span>MAP</h3>
+              <ul>
+                <li>AI read 11,469 comments on 7 competitors’ pages</li>
+                <li>1,679 genuine customer signals, spam removed</li>
+                <li>20 themes scored by demand and competition</li>
               </ul>
-            </div>
-            <div class="cs-compare__col cs-compare__col--gap">
-              <h3 class="cs-compare__title">What's missing</h3>
-              <ul class="cs-compare__list cs-compare__list--gap">
-                <li>Speed of payout, said plainly</li>
-                <li>Licensing and trust, shown not buried</li>
-                <li>A calm, human, lifestyle tone</li>
-                <li>One clear promise per creative</li>
+              <a href="gapmap">See the full GapMap demo <span aria-hidden="true">›</span></a>
+            </article>
+            <article class="ld-engine">
+              <header>50% · What competitors run</header>
+              <h3>AD<span>TRACE</span></h3>
+              <ul>
+                <li>AI read 451 casino ads and 205 distinct creatives</li>
+                <li>Run time, hooks, offers and funnels, brand by brand</li>
+                <li>Five briefs, each tied to its evidence</li>
               </ul>
+              <a href="adtrace">See the full AdTrace demo <span aria-hidden="true">›</span></a>
+            </article>
+          </div>
+          <div class="ld-steps">
+            <article><b>01</b><strong>AI READS</strong><span>comments and competitor ads</span></article>
+            <article><b>02</b><strong>WE CALCULATE</strong><span>demand × open space</span></article>
+            <article><b>03</b><strong>WE BRIEF</strong><span>hooks and angles</span></article>
+            <article class="is-lime"><b>04</b><strong>WE CREATE</strong><span>video, static, social</span></article>
+          </div>
+          <div class="pd-strip">
+            <h3>Run both engines on your market.</h3>
+            <div class="pd-strip__actions">
+              <a class="btn btn--indigo btn--md pd-btn-chev" href="gapmap">Order GapMap</a>
+              <a class="btn btn--lime btn--md pd-btn-chev" href="adtrace">Start AdTrace</a>
             </div>
           </div>
-
-          <a class="cs-link cs-link--lime" href="adtrace">Explore AdTrace <span aria-hidden="true">›</span></a>
         </div>
       </section>
 
-      <!-- 04 Creatives -->
-      <section class="cs-sec cs-sec--light cs-sec--strip" id="creatives">
+      <section class="pd-section pd-section--paper gm-ask" id="customers">
         <div class="container">
-          <p class="cs-kicker">04 · CREATIVES PRODUCED</p>
-          <div class="cs-sec__head">
-            <h2 class="cs-title">
-              <span>FROM THE GAP</span>
-              <span class="cs-title__accent">STRAIGHT TO THE ADS.</span>
+          <div class="gm-ask__meta">
+            <span class="pd-eyebrow">50% · What customers ask for</span>
+            <span class="gm-ask__chip">Sample run · Lucky Days · iGaming</span>
+          </div>
+          <h2 class="pd-h2">WHAT YOUR CUSTOMERS<br /><em>ACTUALLY CARE ABOUT.</em></h2>
+          <p class="gm-ask__pill">
+            <span aria-hidden="true">⌕</span> Their pains and needs that nobody addresses.
+          </p>
+          <p class="pd-lede gm-ask__lede">
+            AI analysed 11,469 comments, identifying 1,679 as genuine customer conversations rather
+            than spam. Of these, 207<br />
+            related to one of 20 key themes. Each theme is supported by
+            authentic customer quotes, ready to inspire copywriters.
+          </p>
+          <div class="gm-ask__stats">
+            <article class="gm-ask__stat">
+              <strong>11,469</strong>
+              <span>Comments read</span>
+            </article>
+            <article class="gm-ask__stat">
+              <strong>1,679</strong>
+              <span>Genuine signals</span>
+              <small>in scope, spam removed</small>
+            </article>
+            <article class="gm-ask__stat">
+              <strong>20</strong>
+              <span>Themes found</span>
+            </article>
+            <article class="gm-ask__stat gm-ask__stat--lime">
+              <strong>26%</strong>
+              <span>Free-play ritual</span>
+              <small>54 of 207 themed comments</small>
+            </article>
+          </div>
+          <div class="gm-sentiment" aria-label="Theme share by sentiment">
+            <div class="gm-sentiment__head">
+              <h3>Every theme, ranked</h3>
+              <span>Share of 207 themed comments</span>
+            </div>
+            <div class="gm-sentiment__scale" aria-hidden="true">
+              <span>Theme</span>
+              <div class="gm-sentiment__scale-track">
+                <span>0%</span><span>10%</span><span>20%</span><span>30%</span>
+              </div>
+              <b>Share</b>
+            </div>
+            <div class="gm-sentiment__row is-lead">
+              <span>Free-play ritual</span>
+              <i class="gm-sentiment__bar gm-sentiment__bar--pos" style="--w: 86.7%"></i>
+              <b>26%</b>
+            </div>
+            <div class="gm-sentiment__row">
+              <span>High-value prize interest</span>
+              <i class="gm-sentiment__bar gm-sentiment__bar--pos" style="--w: 53.3%"></i>
+              <b>16%</b>
+            </div>
+            <div class="gm-sentiment__row">
+              <span>Favourite game titles</span>
+              <i class="gm-sentiment__bar gm-sentiment__bar--neutral" style="--w: 46.7%"></i>
+              <b>14%</b>
+            </div>
+            <div class="gm-sentiment__row">
+              <span>Trust / no scams</span>
+              <i class="gm-sentiment__bar gm-sentiment__bar--pain" style="--w: 30%"></i>
+              <b>9%</b>
+            </div>
+            <div class="gm-sentiment__row">
+              <span>High-value prize proof</span>
+              <i class="gm-sentiment__bar gm-sentiment__bar--pos" style="--w: 26.7%"></i>
+              <b>8%</b>
+            </div>
+            <div class="gm-sentiment__row">
+              <span>Responsible-gambling loss</span>
+              <i class="gm-sentiment__bar gm-sentiment__bar--pain" style="--w: 23.3%"></i>
+              <b>7%</b>
+            </div>
+            <div class="gm-sentiment__row">
+              <span>Live table experience</span>
+              <i class="gm-sentiment__bar gm-sentiment__bar--pain" style="--w: 13.3%"></i>
+              <b>4%</b>
+            </div>
+            <div class="gm-sentiment__row">
+              <span>Promo fulfilment</span>
+              <i class="gm-sentiment__bar gm-sentiment__bar--pain" style="--w: 13.3%"></i>
+              <b>4%</b>
+            </div>
+            <div class="gm-sentiment__row">
+              <span>Game-specific hooks</span>
+              <i class="gm-sentiment__bar gm-sentiment__bar--neutral" style="--w: 10%"></i>
+              <b>3%</b>
+            </div>
+            <div class="gm-sentiment__row">
+              <span>Fast withdrawals</span>
+              <i class="gm-sentiment__bar gm-sentiment__bar--pain" style="--w: 3.3%"></i>
+              <b>1%</b>
+            </div>
+            <div class="gm-sentiment__row">
+              <span>Rewards programme</span>
+              <i class="gm-sentiment__bar gm-sentiment__bar--pos" style="--w: 3.3%"></i>
+              <b>1%</b>
+            </div>
+            <div class="gm-sentiment__row">
+              <span>Community / conversation</span>
+              <i class="gm-sentiment__bar gm-sentiment__bar--pos" style="--w: 3.3%"></i>
+              <b>1%</b>
+            </div>
+            <div class="gm-sentiment__foot">
+              <div class="gm-sentiment__legend">
+                <span><i class="pos"></i>Positive</span>
+                <span><i class="pain"></i>Pain / negative</span>
+                <span><i class="neu"></i>Neutral</span>
+              </div>
+              <p>+ 8 smaller themes under 1% each</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="pd-section pd-section--paper" id="what-you-get">
+        <div class="container">
+          <div class="pd-section__head">
+            <span class="pd-eyebrow">What you get</span>
+            <h2 class="pd-h2">EVERY COMPETITOR AD,<br /><em>READ AND EXPLAINED.</em></h2>
+            <p class="pd-lede at-chapters__lede">
+              Ten chapters, from the whole market down to one brief.
+              <span class="at-chapters__chip">Refreshed every month.</span>
+            </p>
+          </div>
+          <div class="at-chapters at-chapters--full">
+            <article class="at-chapter">
+              <header><span>01</span><h3>The market</h3></header>
+              <ul>
+                <li>Who runs ads</li>
+                <li>Ad formats</li>
+                <li>Where they run</li>
+              </ul>
+            </article>
+            <article class="at-chapter">
+              <header><span>02</span><h3>What has lasted</h3></header>
+              <ul>
+                <li>The shortlist: each brand’s longest&#8209;running creative</li>
+                <li>Run time per creative, by brand</li>
+              </ul>
+              <p class="at-chapter__note">
+                <strong>Run time is our measure.</strong> Ad libraries show no spend or results. So we use run time: an ad that keeps running is one its advertiser keeps paying for. A sign of confidence, measured fairly against each brand’s own habits.
+              </p>
+            </article>
+            <article class="at-chapter">
+              <header><span>03</span><h3>Creative anatomy</h3></header>
+              <ul>
+                <li>Opening hook × run so far</li>
+                <li>Video vs static</li>
+                <li>Video length &amp; format</li>
+                <li>The first 5 seconds of the video</li>
+                <li>What they show</li>
+                <li>Hook and copy trends</li>
+                <li>Does an offer, a call to action or the format help a creative last?</li>
+                <li>Production style</li>
+              </ul>
+            </article>
+            <article class="at-chapter">
+              <header><span>04</span><h3>The offer</h3></header>
+              <ul>
+                <li>Offer type, market-wide and by brand</li>
+                <li>Their offers, in their own words</li>
+              </ul>
+            </article>
+            <article class="at-chapter">
+              <header><span>05</span><h3>What they say</h3></header>
+              <ul>
+                <li>The words competitors put on screen, say out loud and write above the ad</li>
+                <li>Competitor scripts: how their videos open</li>
+                <li>Headline and primary-text families</li>
+              </ul>
+            </article>
+            <article class="at-chapter">
+              <header><span>06</span><h3>Where they send people</h3></header>
+              <ul>
+                <li>The CTA and its position</li>
+                <li>The words they use</li>
+                <li>Where the ad sends people: app store or website</li>
+              </ul>
+            </article>
+            <article class="at-chapter">
+              <header><span>07</span><h3>Brand by brand</h3></header>
+              <ul>
+                <li>Creative analysis per brand</li>
+                <li>Creative swipe board</li>
+                <li>Creative library: every ad stored, even after it stops</li>
+              </ul>
+            </article>
+            <article class="at-chapter">
+              <header><span>08</span><h3>Compliance phrasing radar</h3></header>
+              <ul>
+                <li>Age and safer-gambling lines seen, by brand</li>
+                <li>Claims to check before your ads go live</li>
+              </ul>
+            </article>
+            <article class="at-chapter">
+              <header><span>09</span><h3>What’s in it for your brand</h3></header>
+              <ul>
+                <li>Five briefs, each tied to its evidence</li>
+                <li>A caveat and a test for every brief</li>
+                <li>A brief template your team can reuse</li>
+              </ul>
+            </article>
+          </div>
+          <div class="at-create">
+            <div>
+              <h3>
+                <em>10.</em> Ad creation: <span>then we make the ads</span>
+              </h3>
+              <p>
+                The briefs go straight to production. We create video, static and social ads from
+                them, in 9:16, 1:1 and every placement, ready for your team to launch.
+              </p>
+            </div>
+            <div class="at-create__actions">
+              <a class="btn btn--indigo btn--md pd-btn-chev" href="./#book-demo">Order creatives</a>
+              <a class="btn btn--lime btn--md" href="creative-gallery">See the gallery</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="pd-section pd-section--paper" id="where-the-gap-is">
+        <div class="container">
+          <div class="pd-section__head" style="margin-bottom: 0">
+            <span class="pd-eyebrow">The two datasets, crossed</span>
+            <h2 class="pd-h2">WHERE <em>THE GAP IS.</em></h2>
+            <p class="pd-lede" style="max-width: 760px">
+              One answer to one question: <strong>where should we spend first?</strong><br />
+              We scored all 20 themes on how loudly customers ask and how much competitor creative
+              already answers.
+            </p>
+          </div>
+          <div class="gm-status">
+            <div class="gm-status__card gm-status__card--go"><strong>3</strong><span>Go zone</span></div>
+            <div class="gm-status__card gm-status__card--stakes"><strong>0</strong><span>High stakes</span></div>
+            <div class="gm-status__card"><strong>11</strong><span>Niche</span></div>
+            <div class="gm-status__card gm-status__card--skip"><strong>3</strong><span>Skip</span></div>
+            <div class="gm-status__card"><strong>3</strong><span>Kept out</span></div>
+          </div>
+          <h3 class="gm-chart-title">All 20 themes on one map</h3>
+          <p class="gm-chart-sub">
+            Higher up = customers ask for it more loudly. Further right = more competitor ad-days
+            already sit on it.<br />
+            Left of the line, nobody is answering yet. Numbers are ranks.
+          </p>
+          <div class="gm-plot" role="img" aria-label="Scatter plot of 20 themes by customer demand and competitor ad-days">
+            <div class="gm-plot__voice" aria-hidden="true">Customer voice</div>
+            <div class="gm-plot__rows">
+              <div class="gm-plot__row"><b>Very loud</b><small>demand 8–10</small></div>
+              <div class="gm-plot__row"><b>Loud</b><small>demand 6–8</small></div>
+              <div class="gm-plot__row"><b>Quiet</b><small>demand 4–6</small></div>
+              <div class="gm-plot__row"><b>Barely there</b><small>demand under 4</small></div>
+            </div>
+            <div class="gm-plot__area">
+              <div class="gm-plot__zone gm-plot__zone--go"></div>
+              <div class="gm-plot__zone gm-plot__zone--mid"></div>
+              <div class="gm-plot__zone gm-plot__zone--sat"></div>
+              <span class="gm-plot__zonelabel" style="left: 2%">Nobody’s ads ←</span>
+              <span class="gm-plot__zonelabel" style="left: 38%">0.20 · open | crowded →</span>
+              <span class="gm-plot__zonelabel" style="left: 72%">→ The busiest theme’s ad-days</span>
+              <span class="gm-dot gm-dot--go" style="--x: 4.0%; --y: 11.7%">1</span>
+              <span class="gm-dot gm-dot--go" style="--x: 9.5%; --y: 11.7%">2</span>
+              <span class="gm-dot gm-dot--go" style="--x: 4.0%; --y: 35.7%">3</span>
+              <span class="gm-dot" style="--x: 8.9%; --y: 59.4%">4</span>
+              <span class="gm-dot" style="--x: 3.8%; --y: 59.4%">5</span>
+              <span class="gm-dot" style="--x: 19.0%; --y: 80.0%">6</span>
+              <span class="gm-dot" style="--x: 3.8%; --y: 80.0%">7</span>
+              <span class="gm-dot" style="--x: 29.1%; --y: 80.0%">8</span>
+              <span class="gm-dot" style="--x: 8.9%; --y: 80.0%">9</span>
+              <span class="gm-dot" style="--x: 24.1%; --y: 80.0%">10</span>
+              <span class="gm-dot gm-dot--skip" style="--x: 67.9%; --y: 59.6%">11</span>
+              <span class="gm-dot gm-dot--skip" style="--x: 91.4%; --y: 85.8%">12</span>
+              <span class="gm-dot" style="--x: 8.9%; --y: 92.0%">13</span>
+              <span class="gm-dot" style="--x: 3.8%; --y: 92.0%">14</span>
+              <span class="gm-dot" style="--x: 13.9%; --y: 80.0%">15</span>
+              <span class="gm-dot" style="--x: 13.9%; --y: 92.0%">16</span>
+              <span class="gm-dot gm-dot--skip" style="--x: 96.4%; --y: 85.8%">17</span>
+            </div>
+            <div class="gm-plot__axis">
+              <span>Competitor activity</span>
+            </div>
+          </div>
+        </div>
+        <div class="ld-gap-lower">
+          <div class="container">
+          <div class="ld-gapstats">
+            <article>
+              <strong>48%</strong>
+              <span>Of player pain points are slow withdrawals</span>
+            </article>
+            <article>
+              <strong>24%</strong>
+              <span>Are fraud or scam worries</span>
+            </article>
+            <article>
+              <strong class="is-lime">0</strong>
+              <span>Competitors address withdrawal speed in their ads</span>
+            </article>
+          </div>
+          <article class="ld-play">
+            <div class="ld-play__top">
+              <div>
+                <p class="ld-play__id">#1 · H03</p>
+                <h3>FAST WITHDRAWALS.<br /><em>NO EXCUSES.</em></h3>
+                <p>Position Lucky Days as the fast-payout casino. Lead with speed, not bonuses. Show the withdrawal flow in real time.</p>
+              </div>
+              <div class="ld-play__score"><strong>9.00</strong><span>Go zone</span></div>
+            </div>
+            <div class="ld-play__metrics">
+              <div><span>Demand</span><b>9/10</b></div>
+              <div><span>Saturation</span><b>0.00</b></div>
+              <div><span>Format</span><b>Video (screen recording)</b></div>
+              <div><span>Trigger</span><b>Launch &amp; ongoing</b></div>
+              <div><span>Target</span><b>Experienced players</b></div>
+            </div>
+            <p class="ld-play__evidence"><strong>Evidence.</strong> 48% of player pain points (12 of 25 direct pain signals) mention withdrawal speed or payout frustration: the single<br />largest pain cluster in the data. On Operator C’s Facebook page, one player reports a 17-hour withdrawal delay with 5<br />unanswered emails. <strong>No competitor addresses withdrawal speed in its advertising.</strong></p>
+          </article>
+          <article class="ld-play">
+            <div class="ld-play__top">
+              <div>
+                <p class="ld-play__id">#4 · H23</p>
+                <h3>WE DON’T DO SPORTS.<br /><em>WE DO SLOTS.</em></h3>
+                <p>A bold, casino-first line. Works as a standalone tagline or as an answer<br />to competitor sports noise during NHL and NBA playoffs.</p>
+              </div>
+              <div class="ld-play__score"><strong>6.88</strong><span>Go zone</span></div>
+            </div>
+            <div class="ld-play__metrics">
+              <div><span>Demand</span><b>8/10</b></div>
+              <div><span>Saturation</span><b>0.14</b></div>
+              <div><span>Format</span><b>Static (bold type)</b></div>
+              <div><span>Trigger</span><b>Seasonal (playoff counter)</b></div>
+              <div><span>Target</span><b>Casino-first players</b></div>
+            </div>
+            <p class="ld-play__evidence"><strong>Evidence.</strong> Most competitors are sportsbooks first. Only one competitor, Operator E, has a genuine casino community, which<br />proves the casino-first audience exists and engages.</p>
+          </article>
+          <div class="pd-strip">
+            <h3>Find the gaps nobody answers in your market.</h3>
+            <div class="pd-strip__actions">
+              <a class="btn btn--indigo btn--md pd-btn-chev" href="gapmap">Order GapMap</a>
+              <a class="btn btn--lime btn--md pd-btn-chev" href="adtrace">Start AdTrace</a>
+            </div>
+          </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="pd-section pd-section--paper" id="angles">
+        <div class="container">
+          <p class="pd-eyebrow">04 · What we briefed</p>
+          <h2 class="pd-h2">FROM GAPS TO<br /><em>CREATIVE ANGLES.</em></h2>
+          <div class="ld-angles">
+            <article class="ld-angle ld-angle--purple">
+              <header><span>Angle A04</span><span>Hooks: H03 · H10 · H13</span></header>
+              <h3>NO FINE PRINT</h3>
+              <p>Attack the trust deficit. Lead with transparent terms, fast payouts and licensed play as brand values.</p>
+              <p class="ld-angle__label">Proof points</p>
+              <ul>
+                <li>48% of player pain = withdrawal speed</li>
+                <li>24% = fraud or scam concerns</li>
+                <li>Operator C’s Facebook page:<br />63% negative sentiment, 0% positive</li>
+                <li>No competitor proactively addresses the trust deficit</li>
+              </ul>
+            </article>
+            <article class="ld-angle ld-angle--dark">
+              <header><span>Angle A01</span><span>Hooks: H02 · H05 · H15 · H23</span></header>
+              <h3>THE CASINO-FIRST CASINO</h3>
+              <p>Position Lucky Days as the operator built for casino players. Contrast directly with sportsbook-first competitors.</p>
+              <p class="ld-angle__label">Proof points</p>
+              <ul>
+                <li>Operator D scores 1.0 / 5 on casino content focus</li>
+                <li>98% of competitor social engagement carries no genuine casino signal</li>
+                <li>47% of competitor posts are sports-first</li>
+              </ul>
+            </article>
+          </div>
+          <div class="pd-strip">
+            <h3>Get creative angles built on your customers.</h3>
+            <div class="pd-strip__actions">
+              <a class="btn btn--indigo btn--md pd-btn-chev" href="gapmap">Order GapMap</a>
+              <a class="btn btn--lime btn--md pd-btn-chev" href="adtrace">Start AdTrace</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="pd-section" id="hook-bank">
+        <div class="container">
+          <div class="gm-ask__meta">
+            <span class="pd-eyebrow">05 · Hook bank</span>
+            <span class="gm-ask__chip">Sample run · Lucky Days · iGaming</span>
+          </div>
+          <h2 class="pd-h2">20+ HOOKS, WRITTEN<br /><em>FROM REAL COMMENTS.</em></h2>
+          <p class="ld-hooks__lede">Every hook answers a want or need players wrote in their own words.<br /><mark>No guessing, no generic casino copy.</mark></p>
+          <div class="ld-hooks">
+            <article><span>Real customer comment</span><h3>“Fast Withdrawals. No Excuses.”</h3><p>“How do I get my money out?”</p><b>Need · Fast payouts</b></article>
+            <article><span>Real customer comment</span><h3>“Skip the Search. Play Your Favourite.”</h3><p>“The one I like is the crown exclusive...”</p><b>Need · Favourite games</b></article>
+            <article><span>Real customer comment</span><h3>“For Players Who Know Their Games.”</h3><p>“Blazing 7s 🔥🔥🔥”</p><b>Need · Favourite games</b></article>
+            <article><span>Real customer comment</span><h3>“No Fine-Print Games. Good Offers Don’t Need Decoding.”</h3><p>“Five percent chance at max win? You call that...”</p><b>Need · Clear terms</b></article>
+            <article><h3>“Live Tables, Your Pace, Your Stakes.”</h3><b class="is-lime">Need · Live tables</b></article>
+            <article><h3>“Baccarat Night?<br />You Know the Feeling.”</h3><b class="is-lime">Need · Live tables</b></article>
+            <article><h3>“Smooth Play, However You Like It.”</h3><b class="is-lime">Need · Easy play</b></article>
+            <article><h3>“From Sign-Up to Your Game, Keep It Moving.”</h3><b class="is-lime">Need · Easy play</b></article>
+            <article><h3>“Clear Terms Before You Commit.”</h3><b class="is-lime">Need · Clear terms</b></article>
+            <article><h3>“We Don’t Do Sports. We Do Slots.”</h3><b class="is-lime">Need · Casino-first</b></article>
+            <article><h3>“Your Money Shouldn’t Keep You Waiting.”</h3><b class="is-lime">Need · Fast payouts</b></article>
+            <article><h3>“Your Game’s Already Waiting.”</h3><b class="is-lime">Need · Favourite games</b></article>
+          </div>
+          <p class="ld-hooks__more">+8 more hooks in the bank, each tied to a customer want or need.</p>
+          <div class="pd-strip">
+            <h3>Get a hook bank built on your customers’ words.</h3>
+            <div class="pd-strip__actions">
+              <a class="btn btn--indigo btn--md pd-btn-chev" href="gapmap">Order GapMap</a>
+              <a class="btn btn--lime btn--md pd-btn-chev" href="adtrace">Start AdTrace</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="pd-section" id="result">
+        <div class="container">
+          <div class="gm-ask__meta">
+            <span class="pd-eyebrow">06 · The result</span>
+            <span class="gm-ask__chip">Sample run · Lucky Days · iGaming</span>
+          </div>
+          <h2 class="pd-h2">FROM DATA-BACKED INSIGHTS.<br /><em>TO LAUNCH-READY CREATIVES.</em></h2>
+          <div class="ld-result">
+            <article class="ld-result__intel">
+              <h3>CREATIVE INTELLIGENCE.</h3>
+              <p>Data-backed hooks, distinctive creative angles and clear campaign direction rooted in real customer insights.</p>
+            </article>
+            <article class="ld-result__prod">
+              <h3>CREATIVE PRODUCTION.</h3>
+              <p>Video and static ads, adapted to multiple formats and ready to launch.</p>
+            </article>
+          </div>
+          <div class="pd-strip">
+            <h3>Turn intelligence into creative advantage.</h3>
+            <div class="pd-strip__actions">
+              <a class="btn btn--indigo btn--md pd-btn-chev" href="creative-gallery">Explore AI Creative</a>
+              <a class="btn btn--outline btn--md" href="gapmap">Start with GapMap</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="pd-section" id="ads-from-map">
+        <div class="container">
+          <div class="cs-made__head ld-maphead">
+            <div>
+              <div class="cs-made__meta">
+                <p class="cs-meta">05 · WHAT TO RUN</p>
+                <span class="cs-pill">SAMPLE RUN • LUCKY DAYS • IGAMING</span>
+              </div>
+              <h2 class="cs-made__title">
+                <span>THE ADS WE CREATED</span>
+                <span>FROM THIS MAP.</span>
+              </h2>
+            </div>
+            <p class="cs-made__aside">
+              Each in 9:16 and 1:1, tagged with the angle it answers.
+              <strong>Hundreds of variations came out of these concepts.</strong>
+            </p>
+          </div>
+          <div class="ld-mapads">
+            <figure>
+              <img src="assets/images/case/map-farmer-card.png" alt="Lucky Days Farmer video ad" width="218" height="382" loading="lazy" />
+            </figure>
+            <figure>
+              <img src="assets/images/case/map-panther-card.png" alt="Lucky Days Panther video ad" width="218" height="382" loading="lazy" />
+            </figure>
+            <figure>
+              <img src="assets/images/case/map-queens-card.png" alt="Lucky Days Queens video ad" width="218" height="382" loading="lazy" />
+            </figure>
+            <figure>
+              <img src="assets/images/case/map-dogs-card.png" alt="Lucky Days Dogs video ad" width="219" height="382" loading="lazy" />
+            </figure>
+            <figure>
+              <img src="assets/images/case/map-retarget-card.png" alt="Lucky Days Retargeting video ad" width="219" height="382" loading="lazy" />
+            </figure>
+          </div>
+          <a class="btn btn--purple btn--md ld-mapcta" href="./#book-demo">Order creatives like these <span aria-hidden="true">›</span></a>
+        </div>
+      </section>
+
+      <section class="pricing" id="pricing">
+        <div class="container">
+          <p class="how__kicker"><span class="how__kicker-num">07</span> · PROPRIETARY SOLUTIONS &amp; PRICING</p>
+          <h2 class="how__title">
+            <span class="how__title-line">START WITH THE EVIDENCE.</span>
+            <span class="how__title-line how__title-line--accent">SCALE WITH THE ADS.</span>
+          </h2>
+          <p class="how__lead">Both solutions end in a brief. We turn that brief into ads.</p>
+          <div class="pricing__grid">
+            <article class="sol sol--dark">
+              <span class="sol__tag sol__tag--purple">FIND OPPORTUNITIES</span>
+              <h3 class="sol__title">THE <em>GAP</em> MAP</h3>
+              <p class="sol__for">FOR: “WE DON'T KNOW WHAT OUR CUSTOMERS WANT.”</p>
+              <p class="sol__text">
+                Customers and competitors on one map. Every theme scored, with hooks and angles ready
+                to brief.
+              </p>
+              <div class="sol__price"><strong>$3,500</strong><span>one-off</span></div>
+              <a class="btn btn--purple btn--sm" href="gapmap"
+                >Explore The Gap Map <span class="gs-chev" data-icon="icon-chevron-right" data-icon-size="12" aria-hidden="true"></span></a
+              >
+            </article>
+            <article class="sol sol--light">
+              <span class="sol__tag sol__tag--lime">TRACK COMPETITORS</span>
+              <h3 class="sol__title">AD<em>TRACE</em></h3>
+              <p class="sol__for">FOR: “WE'RE RUNNING OUT OF ANGLES TO TEST.”</p>
+              <p class="sol__text">
+                Every competitor ad, kept even after it's deleted on Meta. See what runs longest,
+                what's new and which angles nobody touches.
+              </p>
+              <div class="sol__price"><strong>$900</strong><span>/ month</span></div>
+              <a class="btn btn--lime btn--sm" href="adtrace"
+                >Start Ad Trace <span class="gs-chev" data-icon="icon-chevron-right" data-icon-size="12" aria-hidden="true"></span></a
+              >
+            </article>
+            <article class="sol sol--purple">
+              <span class="sol__tag sol__tag--white">CREATE ADS</span>
+              <h3 class="sol__title">AD PRODUCTION</h3>
+              <p class="sol__for">FOR: “WE KEEP MAKING ADS THAT ALL<br />LOOK THE SAME.”</p>
+              <p class="sol__text">
+                Fresh creative angles. Standout visuals. Video and static ads ready to launch.
+              </p>
+              <div class="sol__price"><strong>$5,000</strong><span>minimum pack</span></div>
+              <a class="btn btn--outline btn--sm sol__btn-light" href="creative-gallery"
+                >See Sample Ads <span class="gs-chev" data-icon="icon-chevron-right" data-icon-size="12" aria-hidden="true"></span></a
+              >
+            </article>
+          </div>
+          <p class="pricing__note">Prices in USD, excluding tax. Ad Trace runs on a 12-month contract.</p>
+          <div class="pricing__banner">
+            <div>
+              <h3 class="pricing__banner-title">
+                NOT SURE <span>WHERE TO START!</span>
+              </h3>
+              <p>
+                From understanding your customers and competitors to creating ads that stand out.
+                Let's explore what your brand needs.
+              </p>
+            </div>
+            <a class="btn btn--purple btn--md" href="#book-demo">Let's Discuss</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="demo" id="book-demo">
+        <div class="demo__grid">
+          <div class="demo__copy">
+            <p class="demo__eyebrow">LIVE DEMO</p>
+            <h2 class="demo__title">
+              <span>DON'T GUESS WHAT</span>
+              <span>CUSTOMERS WANT</span>
+              <span class="demo__title-accent">KNOW IT.</span>
             </h2>
-            <a class="btn btn--purple btn--md" href="creative-gallery">Open the gallery <span aria-hidden="true">›</span></a>
+            <p class="demo__sub">See how we find the Gaps and Create the Ads.</p>
+            <p class="demo__text">
+              Get a live walkthrough of GapMap and AdTrace, see how customer insights and competitor
+              analysis turn into creative opportunities, and explore our video and static ad
+              portfolio.
+            </p>
+            <a class="btn btn--purple demo__cta" href="mailto:info@gostellarai.com?subject=Book%20a%20Demo%20Call">Book a Demo Call</a>
+            <p class="demo__note">See the reports. Explore the creative. Ask us anything.</p>
           </div>
-        </div>
-
-        <div class="cs-strip" tabindex="0" aria-label="Creatives produced for Lucky Days">
-          <div class="cs-strip__track">
-            <figure class="cs-ad">
-              <img src="assets/images/figma/20_img_a7ed_a836_f740b64cdc3e0bc775c3f45b118a5926.png" alt="Lucky Days slot ad: You can almost hear this" width="327" height="484" loading="lazy" />
-              <figcaption><span>Fast withdrawals</span>You can almost hear this</figcaption>
-            </figure>
-            <figure class="cs-ad">
-              <img src="assets/images/figma/21_img_26e5_f4f0_bc62886295088b82eea4a5e222658b61.png" alt="Lucky Days live casino ad: Live now" width="326" height="483" loading="lazy" />
-              <figcaption><span>Live casino</span>Live now. The rest is up to you.</figcaption>
-            </figure>
-            <figure class="cs-ad">
-              <img src="assets/images/figma/22_img_b8d8_fd43_a550d74927719ed29b9356af4b30f1fc.png" alt="Lucky Days card table ad: Licensed and secure" width="328" height="489" loading="lazy" />
-              <figcaption><span>Licensed &amp; approved</span>Licensed &amp; secure.</figcaption>
-            </figure>
-            <figure class="cs-ad">
-              <img src="assets/images/figma/23_img_6684_0bda_4bead2eda0e345d828f652d93e6ab052.png" alt="Lucky Days mobile ad: Whenever you're ready" width="326" height="483" loading="lazy" />
-              <figcaption><span>No drama</span>Whenever you're ready</figcaption>
-            </figure>
-            <figure class="cs-ad">
-              <img src="assets/images/figma/13_img_afa4_70bf_8ee9bd8cf64c1ae1026aaa6a3bfe14cd.png" alt="Lucky Days video ad: white cat in sunglasses and a bathrobe" width="236" height="417" loading="lazy" />
-              <figcaption><span>No drama · Video</span>Poolside cat, more time for the good life</figcaption>
-            </figure>
-            <figure class="cs-ad">
-              <img src="assets/images/figma/14_img_4ec1_c86c_fe1211dba9e374fd51a19f620ea10a7c.png" alt="Lucky Days video ad: woman in green with a white tiger" width="234" height="421" loading="lazy" />
-              <figcaption><span>No drama · Video</span>Calm, confident, a tiger on the sofa</figcaption>
-            </figure>
-            <figure class="cs-ad">
-              <img src="assets/images/figma/04_img_1ee0_27ba_6a93eaee4c35b8c9f690244681e1fa03.png" alt="Lucky Days static ad: Play. Score. Cash Out." width="240" height="300" loading="lazy" />
-              <figcaption><span>Fast withdrawals</span>Play. Score. Cash Out.</figcaption>
-            </figure>
-            <figure class="cs-ad">
-              <img src="assets/images/figma/01_img_f634_4352_eaaf7860d4365d1adf383811a5f860b8.png" alt="Lucky Days video ad: moose in a pilot uniform" width="400" height="268" loading="lazy" />
-              <figcaption><span>Canadian moments · Video</span>Captain Moose takes off</figcaption>
-            </figure>
-          </div>
-        </div>
-      </section>
-
-      <!-- 05 Results -->
-      <section class="cs-sec cs-sec--dark" id="results">
-        <div class="container">
-          <p class="cs-kicker">05 · RESULTS</p>
-          <h2 class="cs-title">
-            <span>INSIGHT IN.</span>
-            <span class="cs-title__accent">ADS THAT PERFORM.</span>
-          </h2>
-          <p class="cs-lead cs-lead--dark">
-            Figures are examples from one of our client projects. Here is what moved, and why.
-          </p>
-
-          <div class="cs-results">
-            <article class="cs-result">
-              <strong class="cs-result__num">+30%</strong>
-              <h3 class="cs-result__title">Higher click-through rate</h3>
-              <p class="cs-result__text">
-                Hooks written from real customer themes answered what people were already asking, so
-                more of them clicked.
-              </p>
-            </article>
-            <article class="cs-result">
-              <strong class="cs-result__num">50%</strong>
-              <h3 class="cs-result__title">Lower production costs</h3>
-              <p class="cs-result__text">
-                AI production turned each insight into video, static and social ads without a
-                traditional shoot for every variation.
-              </p>
-            </article>
-            <article class="cs-result">
-              <strong class="cs-result__num">2.5x</strong>
-              <h3 class="cs-result__title">Faster ad delivery</h3>
-              <p class="cs-result__text">
-                With the brief already evidence-backed, concepts moved from idea to live creative in
-                days, not weeks.
-              </p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- CTA -->
-      <section class="cs-cta" id="book-demo">
-        <div class="container cs-cta__inner">
-          <p class="cs-cta__eyebrow">YOUR MARKET NEXT</p>
-          <h2 class="cs-cta__title">
-            <span>FIND THE GAPS</span>
-            <span><em>YOUR COMPETITORS MISSED.</em></span>
-          </h2>
-          <p class="cs-cta__text">
-            A 30-minute walkthrough of GapMap and AdTrace on a live project, or start with the
-            Gap Map for your own market.
-          </p>
-          <div class="cs-cta__buttons">
-            <a
-              class="btn btn--purple btn--md"
-              href="mailto:info@gostellarai.com?subject=Book%20a%20Demo%20Call"
-              >Book a demo <span aria-hidden="true">›</span></a
-            >
-            <a class="btn btn--lime btn--md" href="gapmap">Order GapMap</a>
+          <div class="demo__visual" aria-hidden="true">
+            <img src="assets/images/figma/demo-collage.png" alt="" loading="lazy" width="740" height="798" />
           </div>
         </div>
       </section>
@@ -456,8 +921,8 @@
         <img class="footer__wordmark" src="assets/images/figma/footer-wordmark.png" alt="" width="1440" height="322" />
       </div>
     </footer>
-    <script src="js/components.js?v=2"></script>
-    <script src="js/gallery.js?v=1"></script>
+    <script src="js/components.js?v=3"></script>
+    <script src="js/gallery.js?v=2"></script>
     <script src="js/site.js?v=11"></script>
   </body>
 </html>
