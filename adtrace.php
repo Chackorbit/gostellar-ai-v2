@@ -21,123 +21,22 @@ require __DIR__ . '/includes/head.php';
           </p>
           <div class="at-hero__desc">
             <p>
-              AI reads every creative in competitors’ Meta ads: what it shows, says and offers, how
-              long it has run and where it sends people. We calculate what lasts, then brief what
-              you should make next. Every month.
+              AI reads every creative in competitors’ Meta ads: what it<br />
+              shows, says and offers, how long it has run and where it sends<br />
+              people. We calculate what lasts, then brief what you should<br />
+              make next. Every month.
             </p>
             <a class="btn btn--indigo btn--md pd-btn-chev" href="<?= gs_e(gs_page('index', 'book-demo')) ?>">Start AdTrace</a>
           </div>
         </div>
 
-        <div class="container">
-          <div class="at-mock" aria-label="AdTrace workspace preview">
-            <div class="at-report">
-              <span class="at-report__tag">Research report</span>
-              <h3>Audit overview</h3>
-              <div class="at-report__stat">
-                <strong>10</strong>
-                <span>Swipe board ads</span>
-                <i class="at-report__bars" aria-hidden="true"></i>
-              </div>
-              <div class="at-report__stat at-report__stat--lime">
-                <strong>5</strong>
-                <span>Creative briefs</span>
-                <i class="at-report__bars" aria-hidden="true"></i>
-              </div>
-              <span class="at-report__link">View research report ↗</span>
-            </div>
-
-            <div class="at-window">
-              <div class="at-window__bar">
-                <span class="at-window__dots" aria-hidden="true"><i></i><i></i><i></i></span>
-                <b>ADTRACE</b>
-                <span>Creative workspace</span>
-              </div>
-              <div class="at-window__body">
-                <aside class="at-side" aria-hidden="true">
-                  <div class="at-side__brand"><i>AI</i>GOSTELLAR</div>
-                  <div class="at-side__group">Research</div>
-                  <div class="at-side__item">Overview</div>
-                  <div class="at-side__item">Competitor ads</div>
-                  <div class="at-side__item">Run time</div>
-                  <div class="at-side__item">Swipe board<em>10</em></div>
-                  <div class="at-side__group">Production</div>
-                  <div class="at-side__item">Creative briefs<em>5</em></div>
-                  <div class="at-side__item is-active">Creative library</div>
-                </aside>
-                <div class="at-lib">
-                  <div class="at-lib__head">
-                    <div>
-                      <h3>Creative library</h3>
-                      <p>Ads created from the briefs.</p>
-                    </div>
-                    <span class="at-lib__share">Share report ↗</span>
-                  </div>
-                  <div class="at-lib__filters" aria-hidden="true">
-                    <span>Lucky Days ⌄</span>
-                    <span>All formats ⌄</span>
-                    <small>8 shown</small>
-                  </div>
-                  <div class="at-lib__grid">
-                    <div class="at-creative">
-                      <img src="assets/images/figma/04_img_1ee0_27ba_6a93eaee4c35b8c9f690244681e1fa03.png" alt="Lucky Days creative: Play. Score. Cash Out." />
-                      <span>Candy or thunder?</span>
-                    </div>
-                    <div class="at-creative">
-                      <img src="assets/images/figma/24_img_5450_ffac_0a2ab627b356d4a09ab77363f17b8df4.png" alt="Lucky Days creative: slot reels" />
-                      <span>Roulette</span>
-                    </div>
-                    <div class="at-creative">
-                      <img src="assets/images/figma/22_img_b8d8_fd43_a550d74927719ed29b9356af4b30f1fc.png" alt="Lucky Days creative: playing cards" />
-                      <span>Shuffle up and deal</span>
-                    </div>
-                    <div class="at-creative">
-                      <img src="assets/images/figma/20_img_a7ed_a836_f740b64cdc3e0bc775c3f45b118a5926.png" alt="Lucky Days creative: you can almost hear this" />
-                      <span>That slot feeling</span>
-                    </div>
-                    <div class="at-creative">
-                      <img src="assets/images/figma/21_img_26e5_f4f0_bc62886295088b82eea4a5e222658b61.png" alt="Lucky Days creative: live now" />
-                      <span>Live now</span>
-                    </div>
-                    <div class="at-creative">
-                      <img src="assets/images/figma/23_img_6684_0bda_4bead2eda0e345d828f652d93e6ab052.png" alt="Lucky Days creative: whenever you’re ready" />
-                      <span>Whenever you’re ready</span>
-                    </div>
-                    <div class="at-creative">
-                      <img src="assets/images/figma/11_img_5bb5_bba8_987491acd924d9137ca696d9df65bd80.png" alt="Lucky Days creative: shattered glass slots" />
-                      <span>Break the glass</span>
-                    </div>
-                    <div class="at-creative">
-                      <img src="assets/images/figma/17_img_8f85_6060_873c47d4cc66c9c7e590d645178a6d04.png" alt="Lucky Days creative: app showcase" />
-                      <span>All games, one app</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="at-keeps">
-              <span class="at-keeps__tag">Competitor ads</span>
-              <h3>What keeps running.</h3>
-              <p>Days live for the five longest-running ads</p>
-              <div class="at-keeps__chart" aria-hidden="true">
-                <div class="at-keeps__bars">
-                  <i style="--h:100%"><span>538</span></i>
-                  <i style="--h:25%"><span>133</span></i>
-                  <i style="--h:22%"><span>119</span></i>
-                  <i style="--h:17%"><span>91</span></i>
-                  <i style="--h:12%"><span>64</span></i>
-                </div>
-                <div class="at-keeps__thumbs">
-                  <img src="assets/images/adtrace/keeps-thumb-1.png" alt="" />
-                  <img src="assets/images/adtrace/keeps-thumb-2.png" alt="" />
-                  <img src="assets/images/adtrace/keeps-thumb-3.png" alt="" />
-                  <img src="assets/images/adtrace/keeps-thumb-4.png" alt="" />
-                  <img src="assets/images/adtrace/keeps-thumb-5.png" alt="" />
-                </div>
-              </div>
-            </div>
-          </div>
+        <div class="at-mock">
+          <img
+            src="assets/images/adtrace/hero-mock.png"
+            alt="AdTrace workspace: audit overview, Lucky Days creative library, and competitor ads that keep running."
+            width="1066"
+            height="499"
+          />
         </div>
       </section>
 
@@ -150,7 +49,7 @@ require __DIR__ . '/includes/head.php';
             <h2 class="pd-h2">FROM AD LIBRARY<br /><em>TO BRIEF IN FIVE STEPS.</em></h2>
             <p class="pd-lede">
               AI scrapes and reads every competitor ad.
-              <span class="pd-mark">We store, analyse and turn insights into actionable recommendations.</span>
+              <span class="pd-mark">We store, analyse and turn insights into actionable recommendations.</span><br />
               From competitive intelligence to creative advantage.
             </p>
           </div>
@@ -214,11 +113,11 @@ require __DIR__ . '/includes/head.php';
             <article class="at-chapter">
               <header><span>02</span><h3>What has lasted</h3></header>
               <ul>
-                <li>The shortlist: each brand’s longest-running creative</li>
+                <li>The shortlist: each brand’s longest&#8209;running creative</li>
                 <li>Run time per creative, by brand</li>
               </ul>
               <p class="at-chapter__note">
-                Run time is our measure. Ad libraries show no spend or results. So we use run time: an ad that keeps running is one its advertiser keeps paying for. A sign of confidence, measured fairly against each brand’s own habits.
+                <strong>Run time is our measure.</strong> Ad libraries show no spend or results. So we use run time: an ad that keeps running is one its advertiser keeps paying for. A sign of confidence, measured fairly against each brand’s own habits.
               </p>
             </article>
             <article class="at-chapter">
@@ -231,6 +130,7 @@ require __DIR__ . '/includes/head.php';
                 <li>What they show</li>
                 <li>Hook and copy trends</li>
                 <li>Does an offer, a call to action or the format help a creative last?</li>
+                <li>Production style</li>
               </ul>
             </article>
             <article class="at-chapter">
@@ -244,7 +144,7 @@ require __DIR__ . '/includes/head.php';
               <header><span>05</span><h3>What they say</h3></header>
               <ul>
                 <li>The words competitors put on screen, say out loud and write above the ad</li>
-                <li>Competitor scripts</li>
+                <li>Competitor scripts: how their videos open</li>
                 <li>Headline and primary-text families</li>
               </ul>
             </article>
@@ -253,7 +153,7 @@ require __DIR__ . '/includes/head.php';
               <ul>
                 <li>The CTA and its position</li>
                 <li>The words they use</li>
-                <li>App store or website</li>
+                <li>Where the ad sends people: app store or website</li>
               </ul>
             </article>
             <article class="at-chapter">
@@ -312,7 +212,7 @@ require __DIR__ . '/includes/head.php';
                 <div class="at-bar"><span>Operator C</span><i style="--w: 100%"></i><b>218 · 48%</b></div>
                 <div class="at-bar"><span>Operator A</span><i style="--w: 48%"></i><b>105 · 23%</b></div>
                 <div class="at-bar"><span>Operator B</span><i style="--w: 34%"></i><b>74 · 16%</b></div>
-                <div class="at-bar"><span>Operator D</span><i style="--w: 14%"></i><b>30 · 7%</b></div>
+                <div class="at-bar"><span>Operator D</span><i style="--w: 16.5%"></i><b>36 · 7%</b></div>
                 <div class="at-bar"><span>Operator E</span><i style="--w: 10%"></i><b>23 · 5%</b></div>
               </div>
               <p class="at-market__foot">One operator runs nearly half of all ads.</p>
@@ -321,8 +221,8 @@ require __DIR__ . '/includes/head.php';
               <h3>Ad formats</h3>
               <div class="at-bars at-bars--dark">
                 <div class="at-bar"><span>Dynamic</span><i style="--w: 100%"></i><b>77%</b></div>
-                <div class="at-bar"><span>Single video</span><i style="--w: 26%"></i><b>20%</b></div>
-                <div class="at-bar"><span>Single image</span><i style="--w: 6%"></i><b>3%</b></div>
+                <div class="at-bar"><span>Single video</span><i style="--w: 60.5%"></i><b>20%</b></div>
+                <div class="at-bar"><span>Single image</span><i style="--w: 49%"></i><b>3%</b></div>
               </div>
               <p class="at-market__foot">Dynamic ads let Meta mix images, videos and texts.</p>
             </article>
@@ -455,32 +355,32 @@ require __DIR__ . '/includes/head.php';
             <article class="at-anatomy__card">
               <span class="at-anatomy__tag">Hook</span>
               <h3>Open on a person, not on the game.</h3>
-              <p>Creatives that start on a face or everyday moment hold attention longer than game-first opens.</p>
+              <p>105 of 131 videos open on a person; 53 talk to camera, 52 in a short scene.</p>
             </article>
             <article class="at-anatomy__card">
               <span class="at-anatomy__tag">Hook</span>
               <h3>Everyday creator video holds up.</h3>
-              <p>Lo-fi, person-to-camera clips keep running when polished casino montages fade.</p>
+              <p>36 creatives across three brands; 49% outlast their brand’s median.</p>
             </article>
             <article class="at-anatomy__card">
               <span class="at-anatomy__tag">Copy</span>
               <h3>One line, said many times.</h3>
-              <p>Winning ads repeat a single promise on screen and in speech instead of stacking offers.</p>
+              <p>Operator C runs 218 ads on 12 headlines; one of them sits on 101. The volume is in the pictures, not the words.</p>
             </article>
             <article class="at-anatomy__card">
               <span class="at-anatomy__tag">Copy</span>
               <h3>Spoken openers sound like a friend.</h3>
-              <p>Conversational voiceovers beat slogan-speak for both trust and run time.</p>
+              <p>108 of 131 videos carry speech. The longest runners open with a reaction or a question, not an offer.</p>
             </article>
             <article class="at-anatomy__card">
               <span class="at-anatomy__tag">Funnel</span>
               <h3>App store or web sign-up.</h3>
-              <p>CTA destination splits the market — pick one path and keep the language consistent.</p>
+              <p>A call to action shows on 142 of 205 creatives. Creatives with one outlast their brand 46% vs 38%.</p>
             </article>
             <article class="at-anatomy__card">
               <span class="at-anatomy__tag">Offer</span>
               <h3>An offer helps a creative last.</h3>
-              <p>Ads that name a concrete offer tend to outlast pure brand or gameplay spots.</p>
+              <p>With an offer shown, 49% beat their brand’s median; without, 37%.</p>
             </article>
           </div>
 
@@ -573,8 +473,8 @@ require __DIR__ . '/includes/head.php';
             <div class="at-library__title-row">
               <h2 class="pd-h2">The ads we created<br /><em>from this map.</em></h2>
               <p class="at-gallery-note">
-                Each ad is tagged to its brief.
-                <strong>Hundreds of variations</strong> across formats and placements.
+                Each ad is tagged with the angle or GO ZONE theme it answers.
+                <strong>Hundreds of variations</strong> came out of these concepts: video, static and social.
               </p>
             </div>
           </div>
@@ -624,9 +524,9 @@ require __DIR__ . '/includes/head.php';
             <p class="at-price__eyebrow">From insight to ads · AI production</p>
             <h2>Know what they run.<br /><em>Make what lasts.</em></h2>
             <p>
-              Every month: a fresh read of competitor ads, what changed since last time, and briefs
-              your team can use. Pair it with production and we create the video, static and social
-              ads from the briefs.
+              Every month: a fresh read of competitor ads, what changed since<br />
+              last time, and briefs your team can use. Pair it with production and<br />
+              we create the video, static and social ads from the briefs.
             </p>
             <div class="at-price__actions">
               <a class="btn btn--indigo btn--md pd-btn-chev" href="<?= gs_e(gs_page('index', 'book-demo')) ?>">Order creatives</a>
